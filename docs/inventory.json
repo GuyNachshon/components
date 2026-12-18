@@ -4612,5 +4612,64 @@
     "file": "ff8f1b5dfa_demo-BtJ5ReLf.css",
     "status": "supporting",
     "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "src/FileUpload.tsx",
+    "component": "FileUpload",
+    "exports": [
+      "UploadFile",
+      "FileUploadProps",
+      "FileUpload"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "New implementation for the library; not recovered from downloaded assets."
+  },
+  {
+    "file": "src/CommandMenu.tsx",
+    "component": "CommandMenu",
+    "exports": [
+      "CommandItem",
+      "CommandMenuProps",
+      "CommandMenu"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "New implementation for the library; not recovered from downloaded assets."
+  },
+  {
+    "file": "src/PromptComposer.tsx",
+    "component": "PromptComposer",
+    "exports": [
+      "PromptComposerProps",
+      "PromptComposer"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "New implementation for the library; not recovered from downloaded assets."
+  },
+  {
+    "file": "src/ActivityTimeline.tsx",
+    "component": "ActivityTimeline",
+    "exports": [
+      "ActivityEvent",
+      "ActivityTimelineProps",
+      "ActivityTimeline"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "New implementation for the library; not recovered from downloaded assets."
+  },
+  {
+    "file": "src/SourceList.tsx",
+    "component": "SourceList",
+    "exports": [
+      "SourceItem",
+      "SourceListProps",
+      "SourceList"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "New implementation for the library; not recovered from downloaded assets."
   }
 ]

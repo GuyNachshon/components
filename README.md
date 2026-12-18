@@ -1,6 +1,6 @@
 # @guynachshon/components
 
-75 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
+80 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
 
 ## Run the gallery
 
@@ -104,3 +104,23 @@ Package metadata targets `guynachshon/components` and `https://npm.pkg.github.co
 After creating/accessing the private repository and configuring package-write credentials, run the checks above, update the version, then publish deliberately with `npm publish`. Keep tokens in user configuration or CI secrets, never in this repository. GitHub documents its authentication requirements in [Working with the npm registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
 
 [LICENSE](LICENSE) retains the original MIT copyright and permission notice. [NOTICE.md](NOTICE.md) describes third-party material. Branding was removed from maintained component code; original reference downloads were not rewritten.
+
+### Workflow components
+
+Five new, standalone components share the existing `--oz-*` theme variables and accept `className` / `style`. Add them with the same CLI:
+
+```sh
+npx @guynachshon/components add FileUpload CommandMenu PromptComposer ActivityTimeline SourceList
+```
+
+The remote command requires the package to be published and your GitHub Packages registry authentication. Until then, use the local tarball command above after `npm pack`.
+
+| Component | App contract |
+| --- | --- |
+| `FileUpload` | Supply `files` and `onFiles(File[])`. The app owns uploading, IDs, progress, cancellation, and persistence. Optional `onRetry` / `onRemove` can return promises. The picker checks `accept` and `maxSize` for both drops and selection; validate again on your server. Failed batches add nothing automatically. |
+| `CommandMenu` | Supply `open`, `onOpenChange`, and items with unique IDs and `onSelect`. Search includes labels, groups, and keywords. Arrow keys skip disabled commands; Enter selects; Escape closes and returns focus. The menu stays open on failure. While a command is pending, selection and dismissal are locked to prevent duplicate actions. Group adjacent items with the same group label. Shortcut labels are display-only; opening shortcuts belong to the app. |
+| `PromptComposer` | Supply `value`, `onValueChange`, and `onSend`. Enter sends; Shift+Enter adds a line; IME composition does not send. The component never clears your controlled draft. After successful sending, the app decides whether to clear it, preserving any text typed while waiting. Use `running` / `onStop` for generation cancellation; `toolbar` and `attachments` accept your own controls. |
+| `ActivityTimeline` | Supply events with stable IDs, title, status, optional preformatted time / ISO `dateTime`, and expandable details. No simulated progress or timers. |
+| `SourceList` | Supply sources with stable IDs, title, optional link, metadata, and preview content. HTTP(S), root-relative, dot-relative, and fragment links are supported; unsupported schemes render as text. Links navigate in the same tab. |
+
+Examples are available in the gallery. These components do not require Tailwind, an AI SDK, an upload service, or any runtime dependency beyond React.

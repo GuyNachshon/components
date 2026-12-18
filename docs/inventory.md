@@ -133,3 +133,13 @@ These assets contain no embedded editable TSX and depend on missing original chu
 | f92674f874_component-DyRpp10P.js | ui-screen-onboarding-ready |
 | fa194455b8_component.clean-tDsirZcr.js | ui-source-map-clean |
 | fdec76cd80_component.clean-BqsbAWSF.js | ui-kpi-chart-clean |
+
+## Original additions
+
+The library now includes 80 modules: the 75 recovered modules above plus these five original implementations. They are marked `origin: original` in the JSON inventory and are not part of the 724 downloaded assets.
+
+- [FileUpload](../src/FileUpload.tsx)
+- [CommandMenu](../src/CommandMenu.tsx)
+- [PromptComposer](../src/PromptComposer.tsx)
+- [ActivityTimeline](../src/ActivityTimeline.tsx)
+- [SourceList](../src/SourceList.tsx)

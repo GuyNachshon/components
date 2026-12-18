@@ -1,5 +1,22 @@
 {
   "extends": "../tsconfig.json",
-  "compilerOptions": {"module": "ESNext", "moduleResolution": "Bundler", "noEmit": true, "types": ["vite/client"], "paths": {"@guynachshon/components/*": ["../src/*"]}},
-  "include": ["."]
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "types": [
+      "vite/client"
+    ],
+    "paths": {
+      "@guynachshon/components/*": [
+        "../src/*"
+      ],
+      "@guynachshon/components": [
+        "../src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "."
+  ]
 }

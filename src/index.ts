@@ -73,3 +73,8 @@ export { type HugeIcon as EmptyStateHugeIcon, type EmptyStateProps, EmptyState }
 export { type Region, type RegionDachProps, RegionDach } from './RegionDach.js';
 export { type SkeletonProps as SkeletonCleanProps, Skeleton as SkeletonClean, type LoadingProps, Loading } from './SkeletonClean.js';
 export { type ToolCallStatus, type ToolCallCardProps, type ToolCallGroupProps, ToolCallCard, ToolCallGroup } from './ToolCallCard.js';
+export { type UploadFile, type FileUploadProps, FileUpload } from './FileUpload.js';
+export { type CommandItem, type CommandMenuProps, CommandMenu } from './CommandMenu.js';
+export { type PromptComposerProps, PromptComposer } from './PromptComposer.js';
+export { type ActivityEvent, type ActivityTimelineProps, ActivityTimeline } from './ActivityTimeline.js';
+export { type SourceItem, type SourceListProps, SourceList } from './SourceList.js';

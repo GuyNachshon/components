@@ -1,4 +1,4 @@
-import { Component, lazy, Suspense, useState, type ComponentType, type ReactNode } from 'react';
+import { Component, lazy, Suspense, useEffect, useState, type ComponentType, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import inventory from '../docs/inventory.json';
 import './style.css';
@@ -7,9 +7,9 @@ const files = import.meta.glob<{ default: ComponentType }>('./examples/*.tsx');
 const sources = import.meta.glob<string>('./examples/*.tsx', { query: '?raw', import: 'default', eager: true });
 const examples = Object.fromEntries(Object.entries(files).map(([path, load]) => [path.split('/').pop()!.replace('.tsx', ''), lazy(load)]));
 const names = Object.keys(examples).sort();
-const controls = new Set(['Button', 'IconButton', 'TextField', 'TextArea', 'Checkbox', 'Switch', 'Select', 'NumberInput', 'DatePicker', 'TimePicker', 'ColorPicker', 'TagInput', 'OtpInput', 'Rating', 'ToggleGroup', 'SegmentedControl', 'FormField']);
+const controls = new Set(['FileUpload', 'PromptComposer', 'Button', 'IconButton', 'TextField', 'TextArea', 'Checkbox', 'Switch', 'Select', 'NumberInput', 'DatePicker', 'TimePicker', 'ColorPicker', 'TagInput', 'OtpInput', 'Rating', 'ToggleGroup', 'SegmentedControl', 'FormField']);
 const layout = new Set(['Card', 'Separator', 'ResizablePanelGroup', 'ScrollArea', 'Breadcrumb', 'Pagination', 'TreeView', 'Skeleton', 'SkeletonClean', 'EmptyState']);
-const overlays = new Set(['Dialog', 'Popover', 'Tooltip', 'HoverCard', 'DropdownMenu', 'ContextMenu', 'ProfileMenu', 'FilterMenu']);
+const overlays = new Set(['CommandMenu', 'Dialog', 'Popover', 'Tooltip', 'HoverCard', 'DropdownMenu', 'ContextMenu', 'ProfileMenu', 'FilterMenu']);
 const category = (name: string) => controls.has(name) ? 'Inputs & actions' : layout.has(name) ? 'Structure' : overlays.has(name) ? 'Menus & overlays' : 'Content & motion';
 const groups = ['All components', 'Inputs & actions', 'Structure', 'Menus & overlays', 'Content & motion'];
 const title = (name: string) => name.replace(/([a-z])([A-Z])/g, '$1 $2');
@@ -23,6 +23,11 @@ class PreviewBoundary extends Component<{ children: ReactNode }, { error: string
 function App() {
   const initial = decodeURIComponent(location.hash.slice(1));
   const [selected, setSelected] = useState(names.includes(initial) ? initial : 'Button');
+  useEffect(() => {
+    const update = () => { const name = decodeURIComponent(location.hash.slice(1)); if (names.includes(name)) setSelected(name); };
+    window.addEventListener('hashchange', update);
+    return () => window.removeEventListener('hashchange', update);
+  }, []);
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState('All components');
   const [revision, setRevision] = useState(0);

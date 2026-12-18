@@ -13,6 +13,9 @@ test('CLI adds standalone source and license, refusing overwrites and invalid ba
   let result=run(cwd,'add','button','text-field');assert.equal(result.status,0,result.stderr);
   assert.equal(await readFile(join(cwd,'src/components/ui/Button.tsx'),'utf8'),await readFile('src/Button.tsx','utf8'));
   assert.equal(await readFile(join(cwd,'src/components/ui/components-LICENSE.txt'),'utf8'),await readFile('LICENSE','utf8'));
+  const additions=['FileUpload','CommandMenu','PromptComposer','ActivityTimeline','SourceList'];
+  result=run(cwd,'add',...additions);assert.equal(result.status,0,result.stderr);
+  for(const name of additions) assert.equal(await readFile(join(cwd,'src/components/ui',name+'.tsx'),'utf8'),await readFile('src/'+name+'.tsx','utf8'));
   await writeFile(join(cwd,'src/components/ui/Button.tsx'),'local changes');
   result=run(cwd,'add','Badge','Button');assert.equal(result.status,1);assert.match(result.stderr,/already exists/);
   assert.equal(await readFile(join(cwd,'src/components/ui/Button.tsx'),'utf8'),'local changes');
