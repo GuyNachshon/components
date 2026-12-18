@@ -4671,5 +4671,75 @@
     "status": "included",
     "origin": "original",
     "reason": "New implementation for the library; not recovered from downloaded assets."
+  },
+  {
+    "file": "src/AgentPlan.tsx",
+    "component": "AgentPlan",
+    "exports": [
+      "AgentPlanStep",
+      "AgentPlanProps",
+      "AgentPlan"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "Agent interaction component; original implementation."
+  },
+  {
+    "file": "src/ApprovalRequest.tsx",
+    "component": "ApprovalRequest",
+    "exports": [
+      "ApprovalRequestProps",
+      "ApprovalRequest"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "Agent interaction component; original implementation."
+  },
+  {
+    "file": "src/AssumptionReview.tsx",
+    "component": "AssumptionReview",
+    "exports": [
+      "AgentAssumption",
+      "AssumptionReviewProps",
+      "AssumptionReview"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "Agent interaction component; original implementation."
+  },
+  {
+    "file": "src/AgentRunControls.tsx",
+    "component": "AgentRunControls",
+    "exports": [
+      "AgentRunStatus",
+      "AgentRunControlsProps",
+      "AgentRunControls"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "Agent interaction component; original implementation."
+  },
+  {
+    "file": "src/AgentHandoff.tsx",
+    "component": "AgentHandoff",
+    "exports": [
+      "AgentHandoffProps",
+      "AgentHandoff"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "Agent interaction component; original implementation."
+  },
+  {
+    "file": "src/AgentResult.tsx",
+    "component": "AgentResult",
+    "exports": [
+      "AgentResultCheck",
+      "AgentResultProps",
+      "AgentResult"
+    ],
+    "status": "included",
+    "origin": "original",
+    "reason": "Agent interaction component; original implementation."
   }
 ]

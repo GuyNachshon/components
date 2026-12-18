@@ -136,10 +136,19 @@ These assets contain no embedded editable TSX and depend on missing original chu
 
 ## Original additions
 
-The library now includes 80 modules: the 75 recovered modules above plus these five original implementations. They are marked `origin: original` in the JSON inventory and are not part of the 724 downloaded assets.
+The library now includes 86 modules: the 75 recovered modules above plus eleven original implementations. They are marked `origin: original` in the JSON inventory and are not part of the 724 downloaded assets.
 
 - [FileUpload](../src/FileUpload.tsx)
 - [CommandMenu](../src/CommandMenu.tsx)
 - [PromptComposer](../src/PromptComposer.tsx)
 - [ActivityTimeline](../src/ActivityTimeline.tsx)
 - [SourceList](../src/SourceList.tsx)
+
+- [AgentPlan](../src/AgentPlan.tsx)
+- [ApprovalRequest](../src/ApprovalRequest.tsx)
+- [AssumptionReview](../src/AssumptionReview.tsx)
+- [AgentRunControls](../src/AgentRunControls.tsx)
+- [AgentHandoff](../src/AgentHandoff.tsx)
+- [AgentResult](../src/AgentResult.tsx)
+
+The six agent components share `src/agent-shared.ts` for styles and request state. It is a helper, not a gallery component. The CLI includes it automatically.

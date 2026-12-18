@@ -41,6 +41,16 @@ async function main(args) {
     catch (error) { if (error.code !== 'ENOENT') throw error; }
   }
   const copies = requested.map(name => [join(packageRoot, 'src', `${name}.tsx`), join(destination, `${name}.tsx`)]);
+  // Agent components share a small helper; keep copied components usable without the package.
+  const needsAgentShared = (await Promise.all(copies.map(([source]) => readFile(source, 'utf8')))).some(source => source.includes("from './agent-shared.js'"));
+  if (needsAgentShared) {
+    const source = join(packageRoot, 'src', 'agent-shared.ts');
+    const target = join(destination, 'agent-shared.ts');
+    try {
+      const info = await lstat(target);
+      if (!info.isFile() || await readFile(target, 'utf8') !== await readFile(source, 'utf8')) throw new Error(`Shared helper differs: ${target}. Choose another --dir or reconcile it manually.`);
+    } catch (error) { if (error.code === 'ENOENT') copies.push([source, target]); else throw error; }
+  }
   const notice = join(destination, 'components-LICENSE.txt');
   const license = join(packageRoot, 'LICENSE');
   try {

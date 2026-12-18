@@ -10,8 +10,9 @@ const names = Object.keys(examples).sort();
 const controls = new Set(['FileUpload', 'PromptComposer', 'Button', 'IconButton', 'TextField', 'TextArea', 'Checkbox', 'Switch', 'Select', 'NumberInput', 'DatePicker', 'TimePicker', 'ColorPicker', 'TagInput', 'OtpInput', 'Rating', 'ToggleGroup', 'SegmentedControl', 'FormField']);
 const layout = new Set(['Card', 'Separator', 'ResizablePanelGroup', 'ScrollArea', 'Breadcrumb', 'Pagination', 'TreeView', 'Skeleton', 'SkeletonClean', 'EmptyState']);
 const overlays = new Set(['CommandMenu', 'Dialog', 'Popover', 'Tooltip', 'HoverCard', 'DropdownMenu', 'ContextMenu', 'ProfileMenu', 'FilterMenu']);
-const category = (name: string) => controls.has(name) ? 'Inputs & actions' : layout.has(name) ? 'Structure' : overlays.has(name) ? 'Menus & overlays' : 'Content & motion';
-const groups = ['All components', 'Inputs & actions', 'Structure', 'Menus & overlays', 'Content & motion'];
+const agents = new Set(['AgentPlan', 'ApprovalRequest', 'AssumptionReview', 'AgentRunControls', 'AgentHandoff', 'AgentResult', 'AgentTeam', 'ToolCallCard', 'PromptComposer', 'DecisionInbox']);
+const category = (name: string) => agents.has(name) ? 'Agents & AI' : controls.has(name) ? 'Inputs & actions' : layout.has(name) ? 'Structure' : overlays.has(name) ? 'Menus & overlays' : 'Content & motion';
+const groups = ['All components', 'Agents & AI', 'Inputs & actions', 'Structure', 'Menus & overlays', 'Content & motion'];
 const title = (name: string) => name.replace(/([a-z])([A-Z])/g, '$1 $2');
 
 class PreviewBoundary extends Component<{ children: ReactNode }, { error: string | null }> {

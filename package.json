@@ -10,7 +10,8 @@
     "NOTICE.md",
     "bin",
     "src",
-    "LICENSE"
+    "LICENSE",
+    "docs/agent-components.md"
   ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

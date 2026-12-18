@@ -78,3 +78,9 @@ export { type CommandItem, type CommandMenuProps, CommandMenu } from './CommandM
 export { type PromptComposerProps, PromptComposer } from './PromptComposer.js';
 export { type ActivityEvent, type ActivityTimelineProps, ActivityTimeline } from './ActivityTimeline.js';
 export { type SourceItem, type SourceListProps, SourceList } from './SourceList.js';
+export { type AgentPlanStep, type AgentPlanProps, AgentPlan } from './AgentPlan.js';
+export { type ApprovalRequestProps, ApprovalRequest } from './ApprovalRequest.js';
+export { type AgentAssumption, type AssumptionReviewProps, AssumptionReview } from './AssumptionReview.js';
+export { type AgentRunStatus, type AgentRunControlsProps, AgentRunControls } from './AgentRunControls.js';
+export { type AgentHandoffProps, AgentHandoff } from './AgentHandoff.js';
+export { type AgentResultCheck, type AgentResultProps, AgentResult } from './AgentResult.js';

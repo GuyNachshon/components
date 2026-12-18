@@ -1,6 +1,6 @@
 # @guynachshon/components
 
-80 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
+86 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
 
 ## Run the gallery
 
@@ -13,7 +13,7 @@ Open the local URL printed by Vite. Every module has an editable, type-checked e
 
 ## Add editable components with npx
 
-The CLI copies standalone `.tsx` files into your app. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
+The CLI copies editable `.tsx` files into your app, plus `agent-shared.ts` when an agent component needs it. Keep that helper beside the copied components. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
 
 Once the package is published to GitHub Packages:
 
@@ -124,3 +124,22 @@ The remote command requires the package to be published and your GitHub Packages
 | `SourceList` | Supply sources with stable IDs, title, optional link, metadata, and preview content. HTTP(S), root-relative, dot-relative, and fragment links are supported; unsupported schemes render as text. Links navigate in the same tab. |
 
 Examples are available in the gallery. These components do not require Tailwind, an AI SDK, an upload service, or any runtime dependency beyond React.
+
+### Agents and AI
+
+Six additional components support reviewing and directing an agent's work. They share the existing visual tokens and do not depend on an AI provider or SDK.
+
+| Component | Behavior and app contract |
+| --- | --- |
+| `AgentPlan` | A reviewable sequence with expandable details and optional steps. `onStart` receives the plan ID and included step IDs. Required steps are always included. The app owns selection and execution status. |
+| `ApprovalRequest` | Shows the destination/scope, consequences, optional acknowledgement, and approve-once/deny actions. Supply a new `requestId` whenever the requested action or scope changes. Authorization must still be enforced by your backend. |
+| `AssumptionReview` | Confirm or correct inferred requirements. Failed saves preserve the draft; successful resolution is rendered from app-owned assumptions. Changing an assumption's ID, value, or status replaces that row's editor with the new authoritative data. |
+| `AgentRunControls` | Pause/resume/stop/retry controls appropriate to the supplied run status. `canPause` defaults to false. Callback completion means the request was sent, not that the run stopped. Update `status` from backend acknowledgement. |
+| `AgentHandoff` | Shows the source, destination, reason, and exact context being transferred. Accept/decline callbacks receive the handoff ID; the app confirms the resulting status. Use a new ID when the handoff context changes. |
+| `AgentResult` | Separates the outcome, checks, evidence, and limitations. No confidence scores or inferred success. Artifact and action slots accept your application's links and controls. |
+
+All decision callbacks may be synchronous or asynchronous. Failed requests remain retryable; successful requests lock until the app supplies the appropriate new identity/status. Components do not repeatedly send requests while awaiting acknowledgement. Run controls remount their request state when `runId` or `status` changes. Plans reset when `planId` changes; approvals and handoffs reset when their IDs change. Remount a component to retry an acknowledged request if your backend reports that no state transition occurred. Unmounting or replacing an identity does not cancel an already-dispatched backend request.
+
+The CLI automatically copies `agent-shared.ts` beside these six components. A matching existing helper is reused; a modified helper is never overwritten. For a manual copy, include the helper too. The helper contains the common styles and async request handling, keeping those behaviors consistent across the agent components.
+
+Research rationale and limitations: [Agent component design notes](docs/agent-components.md).
