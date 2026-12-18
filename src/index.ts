@@ -84,3 +84,4 @@ export { type AgentAssumption, type AssumptionReviewProps, AssumptionReview } fr
 export { type AgentRunStatus, type AgentRunControlsProps, AgentRunControls } from './AgentRunControls.js';
 export { type AgentHandoffProps, AgentHandoff } from './AgentHandoff.js';
 export { type AgentResultCheck, type AgentResultProps, AgentResult } from './AgentResult.js';
+export { type ComponentAppearance } from './appearance.js';

@@ -13,7 +13,7 @@ Open the local URL printed by Vite. Every module has an editable, type-checked e
 
 ## Add editable components with npx
 
-The CLI copies editable `.tsx` files into your app, plus `agent-shared.ts` when an agent component needs it. Keep that helper beside the copied components. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
+The CLI copies editable `.tsx` files into your app, plus any required local helpers (`appearance.ts` and, for agent controls, `agent-shared.ts`). Keep those helpers beside the copied components. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
 
 Once the package is published to GitHub Packages:
 
@@ -107,7 +107,7 @@ After creating/accessing the private repository and configuring package-write cr
 
 ### Workflow components
 
-Five new, standalone components share the existing `--oz-*` theme variables and accept `className` / `style`. Add them with the same CLI:
+Five workflow components share the existing `--oz-*` theme variables and accept `className` / `style`. Add them with the same CLI:
 
 ```sh
 npx @guynachshon/components add FileUpload CommandMenu PromptComposer ActivityTimeline SourceList
@@ -140,6 +140,28 @@ Six additional components support reviewing and directing an agent's work. They 
 
 All decision callbacks may be synchronous or asynchronous. Failed requests remain retryable; successful requests lock until the app supplies the appropriate new identity/status. Components do not repeatedly send requests while awaiting acknowledgement. Run controls remount their request state when `runId` or `status` changes. Plans reset when `planId` changes; approvals and handoffs reset when their IDs change. Remount a component to retry an acknowledged request if your backend reports that no state transition occurred. Unmounting or replacing an identity does not cancel an already-dispatched backend request.
 
-The CLI automatically copies `agent-shared.ts` beside these six components. A matching existing helper is reused; a modified helper is never overwritten. For a manual copy, include the helper too. The helper contains the common styles and async request handling, keeping those behaviors consistent across the agent components.
+The CLI automatically copies `agent-shared.ts` and `appearance.ts` beside these six components. A matching existing helper is reused; a modified helper is never overwritten. For a manual copy, include the helper too. The helper contains the common styles and async request handling, keeping those behaviors consistent across the agent components.
 
 Research rationale and limitations: [Agent component design notes](docs/agent-components.md).
+
+### Visual base and configuration
+
+The 75 recovered modules retain their source CSS (with the upstream token prefix renamed). `npm run audit:visual` compares every recovered CSS block against the local originals in `components/` and writes `docs/visual-audit.json`. This checks styles, not pixel equivalence: gallery content, fonts, viewport, and interaction state also affect appearance.
+
+All eleven original additions now default to a richer treatment inspired by the original illustrations: layered paper and tiles, fine connectors, soft depth, restrained accent color, and short entrance/press motion. Their functional base remains available:
+
+```tsx
+<AgentPlan
+  {...planProps}
+  appearance="rich"           // or "minimal"
+  accentColor="#6774e8"
+  motion={true}               // false disables decorative animation
+  illustration={false}        // omit for default artwork, or pass your own ReactNode
+/>
+```
+
+These optional props apply to `AgentPlan`, `ApprovalRequest`, `AssumptionReview`, `AgentRunControls`, `AgentHandoff`, `AgentResult`, `FileUpload`, `CommandMenu`, `PromptComposer`, `ActivityTimeline`, and `SourceList`. Compact controls keep their primary task prominent: the command menu, composer, and timeline show artwork only when you supply it. `ComponentAppearance` is exported as a TypeScript type. System reduced-motion preferences always override decorative animation. Artwork never represents backend progress or completion.
+
+The recovered components keep their own APIs and existing motion behavior. Customize their documented props and CSS variables through `style`; the gallery's **Customize source variables** panel lists the variables found in each original. Motion in those components follows their existing reduced-motion handling; the new `motion` prop is not silently added to those APIs. The panel applies preview-only CSS overrides; copy those variables into your component's `style` prop when using them in an app.
+
+Source installation includes `appearance.ts` whenever needed and also `agent-shared.ts` for agent controls. Keep helpers beside the copied components. The CLI discovers helper imports, reuses identical files, and refuses to overwrite edited helpers. All appearance configuration remains local; no font, icon, or image CDN is required.

@@ -27,7 +27,7 @@ test('all examples render on the server through the public package exports', asy
   const directory = await mkdtemp(resolve('.test-examples-'));
   try {
     for (const item of included) {
-      const source = await readFile(`gallery/examples/${item.component}.tsx`, 'utf8');
+      const source = (await readFile(`gallery/examples/${item.component}.tsx`, 'utf8')).replace("import { usePreviewAppearance } from '../appearance';\n", '').replace('usePreviewAppearance()', '{}');
       const output = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2022 } }).outputText;
       const file = `${directory}/${item.component}.mjs`;
       await writeFile(file, output);

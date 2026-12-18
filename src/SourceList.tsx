@@ -1,13 +1,15 @@
 "use client";
+import { appearanceAttributes, appearanceCss, SurfaceArtwork, type ComponentAppearance } from './appearance.js';
 import type { CSSProperties, ReactNode } from 'react';
 
 export type SourceItem = { id: string; title: string; href?: string; description?: ReactNode; meta?: string };
-export type SourceListProps = { sources: SourceItem[]; label?: string; emptyMessage?: ReactNode; className?: string; style?: CSSProperties };
+export type SourceListProps = ComponentAppearance & { sources: SourceItem[]; label?: string; emptyMessage?: ReactNode; className?: string; style?: CSSProperties };
 
-export function SourceList({ sources, label = 'Sources', emptyMessage = 'No sources yet.', className, style }: SourceListProps) {
-  return <section aria-label={label} className={['oz-sources', className].filter(Boolean).join(' ')} style={style}>
+export function SourceList({ sources, label = 'Sources', emptyMessage = 'No sources yet.', className, style, appearance, motion, accentColor, illustration }: SourceListProps) {
+  return <section aria-label={label} className={['oz-sources', className].filter(Boolean).join(' ')} {...appearanceAttributes({ appearance, motion, accentColor, style })}>
+    <style href="oz-component-appearance" precedence="default">{appearanceCss}</style>
     <style href="oz-source-list" precedence="default">{css}</style>
-    <header>{label}<span>{sources.length}</span></header>
+    <SurfaceArtwork kind="sources" illustration={illustration} /><header>{label}<span>{sources.length}</span></header>
     {sources.length ? <ol>{sources.map((source, index) => {
       // Only web URLs and local paths are navigable; other schemes render as plain text.
       const href = source.href && /^(https?:\/\/|\/(?!\/)|#|\.\.?\/)/i.test(source.href) && !/[\u0000-\u0020\\]/.test(source.href) ? source.href : undefined;

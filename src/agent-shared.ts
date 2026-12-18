@@ -1,7 +1,8 @@
 "use client";
+import type { ComponentAppearance } from './appearance.js';
 import { useRef, useState, type CSSProperties } from 'react';
 
-export type AgentSurfaceProps = { className?: string; style?: CSSProperties };
+export type AgentSurfaceProps = ComponentAppearance & { className?: string; style?: CSSProperties };
 export type AgentAction = () => void | Promise<void>;
 
 /** One request per mounted decision; rejection keeps it retryable. Key the owner by decision identity. */

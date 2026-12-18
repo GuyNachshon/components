@@ -1,4 +1,5 @@
 "use client";
+import { appearanceAttributes, appearanceCss, SurfaceArtwork, type ComponentAppearance } from './appearance.js';
 import type { CSSProperties, ReactNode } from 'react';
 
 export type ActivityEvent = {
@@ -10,7 +11,7 @@ export type ActivityEvent = {
   dateTime?: string;
   detail?: ReactNode;
 };
-export type ActivityTimelineProps = {
+export type ActivityTimelineProps = ComponentAppearance & {
   events: ActivityEvent[];
   label?: string;
   emptyMessage?: ReactNode;
@@ -18,9 +19,11 @@ export type ActivityTimelineProps = {
   style?: CSSProperties;
 };
 
-export function ActivityTimeline({ events, label = 'Activity', emptyMessage = 'No activity yet.', className, style }: ActivityTimelineProps) {
-  return <section className={['oz-timeline', className].filter(Boolean).join(' ')} style={style} aria-label={label}>
+export function ActivityTimeline({ events, label = 'Activity', emptyMessage = 'No activity yet.', className, style, appearance, motion, accentColor, illustration }: ActivityTimelineProps) {
+  return <section className={['oz-timeline', className].filter(Boolean).join(' ')} {...appearanceAttributes({ appearance, motion, accentColor, style })} aria-label={label}>
+    <style href="oz-component-appearance" precedence="default">{appearanceCss}</style>
     <style href="oz-activity-timeline" precedence="default">{css}</style>
+    {illustration != null && <SurfaceArtwork kind="plan" illustration={illustration} />}
     {events.length ? <ol>{events.map(event => <li key={event.id} data-status={event.status}>
       <span className="oz-timeline__dot" aria-hidden="true" />
       <div className="oz-timeline__body"><div className="oz-timeline__heading"><strong>{event.title}</strong><span className="oz-timeline__status">{event.status}</span>{event.time && <time dateTime={event.dateTime}>{event.time}</time>}</div>

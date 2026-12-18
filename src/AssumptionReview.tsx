@@ -1,4 +1,5 @@
 "use client";
+import { appearanceAttributes, appearanceCss, SurfaceArtwork } from './appearance.js';
 import { useLayoutEffect, useRef, useState } from 'react';
 import { agentCss, useAgentAction, type AgentSurfaceProps } from './agent-shared.js';
 
@@ -8,7 +9,7 @@ export type AssumptionReviewProps = AgentSurfaceProps & {
   assumptions: AgentAssumption[];
   onResolve?: (id: string, resolution: { status: 'confirmed' | 'corrected'; value: string }) => void | Promise<void>;
 };
-export function AssumptionReview({ title = 'Check my assumptions', assumptions, onResolve, className, style }: AssumptionReviewProps) {
+export function AssumptionReview({ title = 'Check my assumptions', assumptions, onResolve, className, style, appearance, motion, accentColor, illustration }: AssumptionReviewProps) {
   const list = useRef<HTMLUListElement>(null);
   const focused = useRef<{ element: HTMLElement; id: string } | null>(null);
   useLayoutEffect(() => {
@@ -17,9 +18,10 @@ export function AssumptionReview({ title = 'Check my assumptions', assumptions, 
     const row = Array.from(list.current?.children ?? []).find(node => node instanceof HTMLElement && node.dataset.assumptionId === previous.id);
     row?.querySelector<HTMLButtonElement>('button:not(:disabled)')?.focus();
   }, [assumptions]);
-  return <section className={['oz-agent', className].filter(Boolean).join(' ')} style={style} aria-label={title}>
+  return <section className={['oz-agent', className].filter(Boolean).join(' ')}  {...appearanceAttributes({ appearance, motion, accentColor, style })} aria-label={title}>
+    <style href="oz-component-appearance" precedence="default">{appearanceCss}</style>
     <style href="oz-agent-surfaces" precedence="default">{agentCss}</style>
-    <header><div className="oz-agent__eyebrow">Shared understanding</div><h3>{title}</h3><p className="oz-agent__muted">{assumptions.filter(item => item.status === 'unreviewed').length} awaiting review</p></header>
+    <header><SurfaceArtwork kind="assumptions" illustration={illustration} /><div className="oz-agent__eyebrow">Shared understanding</div><h3>{title}</h3><p className="oz-agent__muted">{assumptions.filter(item => item.status === 'unreviewed').length} awaiting review</p></header>
     <ul ref={list} onFocusCapture={event => { const element = event.target; const id = element.closest<HTMLElement>('[data-assumption-id]')?.dataset.assumptionId; if (id) focused.current = { element, id }; }}>{assumptions.map(item => <Assumption key={JSON.stringify([item.id, item.value, item.status])} item={item} onResolve={onResolve} />)}</ul>
     {!assumptions.length && <div className="oz-agent__content">No assumptions to review.</div>}
   </section>;

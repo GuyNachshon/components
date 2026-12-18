@@ -1,8 +1,9 @@
 "use client";
+import { appearanceAttributes, appearanceCss, SurfaceArtwork, type ComponentAppearance } from './appearance.js';
 import { useId, useRef, useState, type CSSProperties } from 'react';
 
 export type UploadFile = { id: string; name: string; status: 'queued' | 'uploading' | 'complete' | 'error'; progress?: number; error?: string };
-export type FileUploadProps = {
+export type FileUploadProps = ComponentAppearance & {
   files: UploadFile[];
   /** Accept or upload the selected files. The app owns progress and the file list. */
   onFiles: (files: File[]) => void | Promise<void>;
@@ -18,7 +19,7 @@ export type FileUploadProps = {
   style?: CSSProperties;
 };
 
-export function FileUpload({ files, onFiles, onRemove, onRetry, accept, multiple = true, maxSize, disabled = false, label = 'Add files', hint = 'Drop files here or choose files', className, style }: FileUploadProps) {
+export function FileUpload({ files, onFiles, onRemove, onRetry, accept, multiple = true, maxSize, disabled = false, label = 'Add files', hint = 'Drop files here or choose files', className, style, appearance, motion, accentColor, illustration }: FileUploadProps) {
   const id = useId();
   const input = useRef<HTMLInputElement>(null);
   const busy = useRef(false);
@@ -43,10 +44,11 @@ export function FileUpload({ files, onFiles, onRemove, onRetry, accept, multiple
       await onFiles(selected);
     });
   }
-  return <section aria-label={label} aria-busy={pending} className={['oz-upload', className].filter(Boolean).join(' ')} style={style}>
+  return <section aria-label={label} aria-busy={pending} className={['oz-upload', className].filter(Boolean).join(' ')} {...appearanceAttributes({ appearance, motion, accentColor, style })}>
+    <style href="oz-component-appearance" precedence="default">{appearanceCss}</style>
     <style href="oz-file-upload" precedence="default">{css}</style>
     <div className="oz-upload__drop" data-dragging={dragging || undefined} onDragOver={event => { event.preventDefault(); if (!disabled && !pending) setDragging(true); }} onDragLeave={() => setDragging(false)} onDrop={event => { event.preventDefault(); setDragging(false); receive(Array.from(event.dataTransfer.files)); }}>
-      <span aria-hidden="true" className="oz-upload__icon">↑</span><strong>{label}</strong><p id={`${id}-hint`}>{hint}</p>
+      <SurfaceArtwork kind="upload" illustration={illustration} /><span aria-hidden="true" className="oz-upload__icon">↑</span><strong>{label}</strong><p id={`${id}-hint`}>{hint}</p>
       <input ref={input} id={id} type="file" aria-label={label} aria-describedby={`${id}-hint`} accept={accept} multiple={multiple} disabled={disabled || pending} onChange={event => { receive(Array.from(event.currentTarget.files ?? [])); event.currentTarget.value = ''; }} />
       <button type="button" disabled={disabled || pending} onClick={() => input.current?.click()}>{pending ? 'Working…' : 'Choose files'}</button>
     </div>

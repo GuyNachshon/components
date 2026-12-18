@@ -1,6 +1,2 @@
-"use client";
 import { EnrichmentOrbit } from '@guynachshon/components/EnrichmentOrbit';
-
-export default function Example() {
-  return (<EnrichmentOrbit />);
-}
+export default function Example() { return <EnrichmentOrbit mark={<path d="M3 3h7v7H3V3Zm11 0h7v7h-7V3ZM3 14h7v7H3v-7Zm11 0h7v7h-7v-7Z" fill="#6475d9" />} />; }

@@ -1,7 +1,8 @@
 "use client";
+import { appearanceAttributes, appearanceCss, SurfaceArtwork, type ComponentAppearance } from './appearance.js';
 import { useRef, useState, type CSSProperties, type ReactNode } from 'react';
 
-export type PromptComposerProps = {
+export type PromptComposerProps = ComponentAppearance & {
   value: string;
   onValueChange: (value: string) => void;
   onSend: (value: string) => void | Promise<void>;
@@ -18,7 +19,7 @@ export type PromptComposerProps = {
   style?: CSSProperties;
 };
 
-export function PromptComposer({ value, onValueChange, onSend, running = false, onStop, disabled = false, label = 'Message', placeholder = 'Write a message…', attachments, toolbar, className, style }: PromptComposerProps) {
+export function PromptComposer({ value, onValueChange, onSend, running = false, onStop, disabled = false, label = 'Message', placeholder = 'Write a message…', attachments, toolbar, className, style, appearance, motion, accentColor, illustration }: PromptComposerProps) {
   const busy = useRef(false);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState('');
@@ -29,8 +30,10 @@ export function PromptComposer({ value, onValueChange, onSend, running = false, 
     catch (cause) { setError(cause instanceof Error ? cause.message : 'Could not complete the request. Try again.'); }
     finally { busy.current = false; setPending(false); }
   }
-  return <form aria-label="Prompt composer" className={['oz-composer', className].filter(Boolean).join(' ')} style={style} onSubmit={event => { event.preventDefault(); void act(); }} aria-busy={pending}>
+  return <form aria-label="Prompt composer" className={['oz-composer', className].filter(Boolean).join(' ')} {...appearanceAttributes({ appearance, motion, accentColor, style })} onSubmit={event => { event.preventDefault(); void act(); }} aria-busy={pending}>
+    <style href="oz-component-appearance" precedence="default">{appearanceCss}</style>
     <style href="oz-prompt-composer" precedence="default">{css}</style>
+    {illustration != null && <SurfaceArtwork kind="plan" illustration={illustration} />}
     {attachments != null && <div className="oz-composer__attachments">{attachments}</div>}
     <textarea aria-label={label} placeholder={placeholder} value={value} disabled={disabled} rows={3} onChange={event => onValueChange(event.target.value)} onKeyDown={event => {
       if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing && event.keyCode !== 229) {

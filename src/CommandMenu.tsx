@@ -1,8 +1,9 @@
 "use client";
+import { appearanceAttributes, appearanceCss, SurfaceArtwork, type ComponentAppearance } from './appearance.js';
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 
 export type CommandItem = { id: string; label: string; keywords?: string; group?: string; icon?: ReactNode; shortcut?: string; disabled?: boolean; onSelect: () => void | Promise<void> };
-export type CommandMenuProps = {
+export type CommandMenuProps = ComponentAppearance & {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   items: CommandItem[];
@@ -13,7 +14,7 @@ export type CommandMenuProps = {
   style?: CSSProperties;
 };
 
-export function CommandMenu({ open, onOpenChange, items, label = 'Commands', placeholder = 'Search commands…', emptyMessage = 'No matching commands.', className, style }: CommandMenuProps) {
+export function CommandMenu({ open, onOpenChange, items, label = 'Commands', placeholder = 'Search commands…', emptyMessage = 'No matching commands.', className, style, appearance, motion, accentColor, illustration }: CommandMenuProps) {
   const id = useId();
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
@@ -45,8 +46,10 @@ export function CommandMenu({ open, onOpenChange, items, label = 'Commands', pla
     catch (cause) { if (session.current === currentSession) setError(cause instanceof Error ? cause.message : 'Command failed. Try again.'); }
     finally { busy.current = false; setPending(false); }
   }
-  return <dialog ref={dialog} aria-label={label} className={['oz-command', className].filter(Boolean).join(' ')} style={style} onCancel={event => { event.preventDefault(); if (!busy.current) onOpenChange(false); }}>
+  return <dialog ref={dialog} aria-label={label} className={['oz-command', className].filter(Boolean).join(' ')} {...appearanceAttributes({ appearance, motion, accentColor, style })} onCancel={event => { event.preventDefault(); if (!busy.current) onOpenChange(false); }}>
+    <style href="oz-component-appearance" precedence="default">{appearanceCss}</style>
     <style href="oz-command-menu" precedence="default">{css}</style>
+    {illustration != null && <SurfaceArtwork kind="plan" illustration={illustration} />}
     <div className="oz-command__search"><input ref={input} role="combobox" aria-label={label} aria-expanded={open} aria-autocomplete="list" aria-controls={`${id}-list`} aria-activedescendant={active ? `${id}-${active.id}` : undefined} placeholder={placeholder} value={query} readOnly={pending} aria-disabled={pending || undefined} onChange={event => { setQuery(event.target.value); setActiveId(undefined); }} onKeyDown={event => {
       if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
         event.preventDefault(); const index = enabled.findIndex(item => item.id === active?.id);

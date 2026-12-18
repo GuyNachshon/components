@@ -41,11 +41,20 @@ async function main(args) {
     catch (error) { if (error.code !== 'ENOENT') throw error; }
   }
   const copies = requested.map(name => [join(packageRoot, 'src', `${name}.tsx`), join(destination, `${name}.tsx`)]);
-  // Agent components share a small helper; keep copied components usable without the package.
-  const needsAgentShared = (await Promise.all(copies.map(([source]) => readFile(source, 'utf8')))).some(source => source.includes("from './agent-shared.js'"));
-  if (needsAgentShared) {
-    const source = join(packageRoot, 'src', 'agent-shared.ts');
-    const target = join(destination, 'agent-shared.ts');
+  // Discover local helpers before checking destinations, including already-installed helpers.
+  const pending = copies.map(([source]) => source);
+  const helpers = new Set();
+  for (let index = 0; index < pending.length; index++) {
+    const source = await readFile(pending[index], 'utf8');
+    for (const match of source.matchAll(/from ['"]\.\/([a-z][a-z0-9-]*)\.js['"]/g)) {
+      const file = match[1] + '.ts';
+      if (helpers.has(file)) continue;
+      helpers.add(file);
+      pending.push(join(packageRoot, 'src', file));
+    }
+  }
+  for (const file of helpers) {
+    const source = join(packageRoot, 'src', file), target = join(destination, file);
     try {
       const info = await lstat(target);
       if (!info.isFile() || await readFile(target, 'utf8') !== await readFile(source, 'utf8')) throw new Error(`Shared helper differs: ${target}. Choose another --dir or reconcile it manually.`);

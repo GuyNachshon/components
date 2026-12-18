@@ -1,6 +1,6 @@
 # Agent component design notes
 
-This batch adds six practical interaction components, not an agent runtime. They extend the library's white surfaces, hairline separators, restrained status colors, compact type, and native disclosure controls. No new animation or runtime dependency is required.
+This batch adds six practical interaction components, not an agent runtime. They extend the library's white surfaces, hairline separators, restrained status colors, compact type, and native disclosure controls. The rich appearance adds configurable decorative entrance/press motion, with reduced-motion support. No new runtime dependency is required.
 
 ## Research used
 
@@ -22,7 +22,7 @@ These are targeted HCI references, not a systematic literature review or a psych
 
 ## Implementation constraints
 
-The shared helper centralizes appearance and single-submit/retry behavior. Source installation copies the helper and rejects conflicting edits. Each component accepts `className` and `style`; the existing `--oz-*` variables customize appearance.
+The appearance helper centralizes configurable artwork and styling; the agent helper centralizes single-submit/retry behavior. Source installation copies the helper and rejects conflicting edits. Each component accepts `className` and `style`; the existing `--oz-*` variables customize appearance.
 
 Parents must change identity when a proposal changes scope, and enforce authorization, idempotency, cancellation, and request validity on the server. Rendering an approval UI is not an authorization mechanism. A stale server request must be rejected there even if a newer request is already shown here.
 

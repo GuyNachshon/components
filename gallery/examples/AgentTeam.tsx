@@ -1,7 +1,4 @@
-"use client";
 import { AgentTeam } from '@guynachshon/components/AgentTeam';
-
-export default function Example() {
-  const portrait = 'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23d2dfd5%22%2F%3E%3Ccircle%20cx%3D%2240%22%20cy%3D%2230%22%20r%3D%2215%22%20fill%3D%22%234c6b5b%22%2F%3E%3Cpath%20d%3D%22M10%2080a30%2030%200%200%201%2060%200%22%20fill%3D%22%234c6b5b%22%2F%3E%3C%2Fsvg%3E';
-  return (<AgentTeam prompt="Prepare the weekly project summary" members={[{role: 'Researcher', avatar: portrait}, {role: 'Writer', avatar: portrait}, {role: 'Reviewer', avatar: portrait}]} />);
-}
+const portrait = (background: string, shirt: string) => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="${background}"/><path d="M8 80c0-36 64-36 64 0" fill="${shirt}"/><ellipse cx="40" cy="33" rx="15" ry="18" fill="#e8ba9d"/><path d="M24 30c-4-27 34-27 32 0-9-2-15-7-19-11-2 6-6 9-13 11" fill="#35313e"/></svg>`);
+const tool = (name: string, color: string) => ({ name, logo: <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5V4Zm3 4v2h8V8H8Zm0 5v2h6v-2H8Z" fill={color}/></svg> });
+export default function Example() { return <AgentTeam prompt="Prepare a project brief" members={[{role:'Researcher',avatar:portrait('#e3e9fa','#6c7dce'),tools:[tool('Search','#7285dc'),tool('Sources','#d4a05f')]},{role:'Writer',avatar:portrait('#f5e4e3','#b57d89'),tools:[tool('Notes','#ba85cb')]},{role:'Reviewer',avatar:portrait('#e0ece8','#74a58e'),tools:[tool('Review','#61a788'),tool('Checks','#629abe')]}]} />; }

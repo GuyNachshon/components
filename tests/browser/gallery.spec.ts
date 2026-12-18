@@ -1,9 +1,10 @@
 import { test, expect } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, mkdirSync } from 'node:fs';
 const inventory: {status: string; component?: string}[] = JSON.parse(readFileSync(new URL('../../docs/inventory.json', import.meta.url), 'utf8'));
 
 test('every gallery example mounts without runtime errors', async ({page}) => {
-  test.setTimeout(120_000);
+  test.setTimeout(process.env.COMPONENT_SCREENSHOTS ? 240_000 : 120_000);
+  if (process.env.COMPONENT_SCREENSHOTS) { mkdirSync(process.env.COMPONENT_SCREENSHOTS, {recursive:true}); await page.emulateMedia({reducedMotion:'reduce'}); }
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
@@ -15,6 +16,7 @@ test('every gallery example mounts without runtime errors', async ({page}) => {
     await expect(preview.getByText('Loading example…', {exact:true})).toHaveCount(0);
     await expect(preview).not.toContainText('could not render');
     await expect(preview.locator(':scope > :not(style)').first()).toBeVisible();
+    if (process.env.COMPONENT_SCREENSHOTS) await preview.screenshot({path: `${process.env.COMPONENT_SCREENSHOTS}/${name}.png`, animations:'disabled'});
   }
   expect(errors).toEqual([]);
 });

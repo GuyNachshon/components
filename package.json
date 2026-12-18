@@ -11,7 +11,9 @@
     "bin",
     "src",
     "LICENSE",
-    "docs/agent-components.md"
+    "docs/agent-components.md",
+    "docs/visual-fidelity.md",
+    "docs/visual-audit.json"
   ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -45,7 +47,8 @@
     "test": "node --test tests/*.test.mjs",
     "prepack": "npm run build",
     "test:browser": "playwright test",
-    "test:consumers": "node scripts/verify-consumers.mjs"
+    "test:consumers": "node scripts/verify-consumers.mjs",
+    "audit:visual": "node scripts/audit-visuals.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",

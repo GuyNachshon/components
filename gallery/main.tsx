@@ -1,7 +1,10 @@
-import { Component, lazy, Suspense, useEffect, useState, type ComponentType, type ReactNode } from 'react';
+import { Component, lazy, Suspense, useEffect, useRef, useState, type ComponentType, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import inventory from '../docs/inventory.json';
 import './style.css';
+import { PreviewAppearance } from './appearance';
+import { usePreviewTokens } from './preview-tokens';
+import visualAudit from '../docs/visual-audit.json';
 
 const files = import.meta.glob<{ default: ComponentType }>('./examples/*.tsx');
 const sources = import.meta.glob<string>('./examples/*.tsx', { query: '?raw', import: 'default', eager: true });
@@ -33,10 +36,25 @@ function App() {
   const [group, setGroup] = useState('All components');
   const [revision, setRevision] = useState(0);
   const [copyStatus, setCopyStatus] = useState('');
+  const [appearance, setAppearance] = useState<'rich' | 'minimal'>('rich');
+  const [motion, setMotion] = useState(true);
+  const [artwork, setArtwork] = useState(true);
+  const [accentColor, setAccentColor] = useState('#5268ed');
+  const [tokens, setTokens] = useState<Record<string, string>>({});
+  const [tokenName, setTokenName] = useState('');
+  const [tokenValue, setTokenValue] = useState('');
+  const previewRef = useRef<HTMLDivElement>(null);
+  usePreviewTokens(previewRef, tokens, selected);
+  useEffect(() => { setTokens({}); setTokenName(''); setTokenValue(''); }, [selected]);
+  const visual = visualAudit.find(item => item.component === selected);
+  const configurable = visual?.origin === 'original';
+  const appearanceProps = { appearance, motion, accentColor, ...(artwork ? {} : { illustration: false as const }) };
   const shown = names.filter(name => (group === 'All components' || category(name) === group) && title(name).toLowerCase().includes(query.toLowerCase()));
   const Preview = examples[selected];
   const entry = inventory.find(item => item.component === selected && item.status === 'included');
-  const source = sources[`./examples/${selected}.tsx`];
+  const source = sources[`./examples/${selected}.tsx`]
+    .replace("import { usePreviewAppearance } from '../appearance';\n", '')
+    .replace('usePreviewAppearance()', JSON.stringify(appearanceProps, null, 2) + ' as const');
   function select(name: string) { setSelected(name); setCopyStatus(''); history.replaceState(null, '', `#${name}`); }
   async function copy() { try { await navigator.clipboard.writeText(source); setCopyStatus('Copied'); } catch { setCopyStatus('Copy unavailable. Select the code below.'); } }
   return <div className="shell">
@@ -54,11 +72,22 @@ function App() {
       <div className="page-body">
         <div className="eyebrow">DESIGNED TO BE USED</div>
         <div className="heading-row"><h1>{title(selected)}</h1><span className="type-pill">React component</span></div>
-        <p className="intro">Original design. Real interactions. Ready for your next project.</p>
+        <p className="intro">{configurable ? 'Layered artwork and real interactions. Start with the rich design, then make it yours.' : 'Recovered source styling, with configurable content and component-level design tokens.'}</p>
         <section className="preview-section" aria-label="Live example">
           <div className="panel-toolbar"><span><i className="status-dot" /> Live preview</span><button onClick={() => setRevision(revision + 1)}>Reset example ↻</button></div>
-          <div className="preview-stage"><div className="example-content" data-example={selected}><PreviewBoundary key={`${selected}-${revision}`}><Suspense fallback={<p role="status">Loading example…</p>}><Preview /></Suspense></PreviewBoundary></div></div>
-          <div className="preview-caption">Try it out <span>Interactive example · Original styling</span></div>
+          <div className="preview-stage"><div ref={previewRef} className="example-content" data-example={selected}><PreviewBoundary key={`${selected}-${revision}`}><Suspense fallback={<p role="status">Loading example…</p>}><PreviewAppearance value={appearanceProps}><Preview /></PreviewAppearance></Suspense></PreviewBoundary></div></div>
+          {configurable && <div className="preview-controls" aria-label="Appearance settings">
+            <label>Style <select aria-label="Visual style" value={appearance} onChange={event => setAppearance(event.target.value as 'rich' | 'minimal')}><option value="rich">Rich</option><option value="minimal">Minimal</option></select></label>
+            <label>Accent <input type="color" aria-label="Accent color" value={accentColor} onChange={event => setAccentColor(event.target.value)} /></label>
+            <label><input type="checkbox" checked={motion} onChange={event => setMotion(event.target.checked)} /> Motion</label>
+            <label><input type="checkbox" checked={artwork} onChange={event => setArtwork(event.target.checked)} /> Artwork</label>
+          </div>}
+          {!!visual?.tokens.length && <details className="token-controls"><summary>Customize source variables · {visual.tokens.length}</summary><div>
+            <select aria-label="Design variable" value={tokenName} onChange={event => setTokenName(event.target.value)}><option value="">Choose a CSS variable</option>{visual.tokens.map(name => <option key={name}>{name}</option>)}</select>
+            <input aria-label="Variable value" placeholder="CSS value, e.g. #6478ed or 14px" value={tokenValue} onChange={event => setTokenValue(event.target.value)} />
+            <button disabled={!tokenName || !tokenValue.trim()} onClick={() => setTokens(current => ({ ...current, [tokenName]: tokenValue }))}>Apply</button><button onClick={() => setTokens({})}>Clear overrides</button>
+          </div><p>Preview-only overrides. In your app, pass these CSS variables through the component’s style prop.</p>{Object.entries(tokens).map(([name, value]) => <p key={name}><code>{name}: {value}</code></p>)}</details>}
+          <div className="preview-caption">Try it out <span>{configurable ? 'Rich design · Configurable layers' : 'Original component CSS preserved'}</span></div>
         </section>
         <section className="usage" aria-labelledby="usage-heading"><div className="section-heading"><h2 id="usage-heading">Use in your project</h2><button onClick={copy}>Copy example</button></div><p className="copy-status" role="status">{copyStatus}</p><pre tabIndex={0}><code>{source}</code></pre></section>
         <details className="exports"><summary>Included exports <span>{entry?.exports?.length ?? 0}</span></summary><div>{entry?.exports?.map(name => <code key={name}>{name}</code>)}</div></details>
