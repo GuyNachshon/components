@@ -1,0 +1,15 @@
+node_modules/
+dist/
+gallery-dist/
+*.tgz
+.env*
+!.env.example
+test-results/
+playwright-report/
+fixtures/*/.next/
+fixtures/*/node_modules/
+fixtures/*/dist/
+.recovered/
+.test-examples-*/
+components/
+main.py

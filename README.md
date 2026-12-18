@@ -1,0 +1,106 @@
+# @guynachshon/components
+
+75 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
+
+## Run the gallery
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. Every module has an editable, type-checked example and a copyable usage snippet. `npm run build:gallery` outputs a static site to `gallery-dist/`.
+
+## Add editable components with npx
+
+The CLI copies standalone `.tsx` files into your app. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
+
+Once the package is published to GitHub Packages:
+
+```sh
+# Configure once, using an account with read access to the private package.
+npm config set @guynachshon:registry https://npm.pkg.github.com --location=user
+npm login --scope=@guynachshon --registry=https://npm.pkg.github.com
+
+# Run in your React app.
+npx @guynachshon/components list
+npx @guynachshon/components add Button TextField
+npx @guynachshon/components add date-picker --dir components/ui
+```
+
+The default output is `src/components/ui`. Import the copied source:
+
+```tsx
+import { Button } from './components/ui/Button';
+```
+
+**Before the first publication**, use the local archive. In this library run `npm pack`, then in your app:
+
+```sh
+npx --yes --package /absolute/path/to/guynachshon-components-0.1.0.tgz components add Button TextField
+```
+
+The CLI does not install or change your app's dependencies. Your app needs React 19 and its React TypeScript types. Node 22.12+ is required for the tooling.
+
+## Install the shared library instead
+
+After the same private registry setup:
+
+```sh
+npm install @guynachshon/components
+```
+
+```tsx
+'use client';
+
+import { Button } from '@guynachshon/components/Button';
+import { TextField } from '@guynachshon/components/TextField';
+
+export function ProjectForm() {
+  return (
+    <form onSubmit={event => event.preventDefault()}>
+      <TextField label="Project name" name="name" required />
+      <Button type="submit">Save</Button>
+    </form>
+  );
+}
+```
+
+Root named exports are also available. Per-module imports keep related components together, e.g. `Card`, `CardHeader`, `CardContent`, and `CardFooter` from `/Card`. The two skeleton variants live in `/Skeleton` and `/SkeletonClean`; root exports call the second variant `SkeletonClean`.
+
+React remains a peer dependency. CSS is embedded and hoisted by React 19 when a component renders; there is no global stylesheet or reset to import. Client directives remain in the published JavaScript. In Next.js, callbacks and local state belong in a client component; server components may render the library's client components with serializable props.
+
+## Content and customization
+
+App-specific data belongs in props: contacts, email bodies, messages, agent prompts, model lists, integration logos, and layer labels. Examples live in `gallery/examples/`, outside the published component code. SVG illustrations are decorative scenes, not backend integrations or calendar applications.
+
+Use `className` and `style` overrides. Composite controls may apply these to their wrapper or overlay; native input props retain their native targets. Shared CSS variables use `--oz-*`, including `--oz-font`, `--oz-ink`, `--oz-muted`, `--oz-surface`, and `--oz-blue`; component-specific `--ui-*` variables offer finer control. Defaults preserve the original styles. Components that include dark styles respond to `.dark` or `[data-theme="dark"]` on an ancestor.
+
+Action callbacks are real application boundaries. Email sending/discarding, decisions, recommendations, tips, and reactions await their callbacks, keep failed actions retryable, and disable actions without handlers. Message playback is controlled by `speaking` and `onSpeak`; the component does not simulate audio. The gallery explicitly labels simulated outcomes.
+
+`CommentThread.onReply(text, message)` provides a stable ID: persist that message ID when updating `messages` to avoid duplicate replies. Incoming messages take precedence over matching local replies. `ProgressTracker` accepts updated step completion values while preserving local changes across equivalent parent rerenders. Use a React `key` when switching between different drafts or independent component sessions so local editing state resets intentionally.
+
+Design geometry, motion timing, icon paths, and ordinary English UI labels remain implementation defaults. This is not a full localization framework or a newly unified design system.
+
+## Development and checks
+
+```sh
+npm run typecheck
+npm run build
+npm test
+npm run test:browser
+npm run build:gallery
+npm run test:consumers
+```
+
+Browser tests use installed Google Chrome locally and Playwright Chromium in CI. Run `npx playwright install chromium` for CI. The tests cover all gallery modules, representative keyboard controls, mobile overflow, failed actions, clipboard failure, source extraction, CLI overwrite protection, and server rendering. Consumer fixtures install the actual archive before building Vite and Next.js.
+
+The original downloads remain untouched locally under `components/`. See [the inventory](docs/inventory.md) for the 47 compiled-only candidates excluded from the library. `node scripts/recover.mjs` extracts into a new `.recovered/` directory and refuses an existing output directory; it cannot overwrite maintained sources. Raw downloads and the original acquisition script are excluded from Git and the npm archive.
+
+## Private release
+
+Package metadata targets `guynachshon/components` and `https://npm.pkg.github.com`. No package has been published by this implementation. The repository lookup returned 404; it must exist and be accessible before release.
+
+After creating/accessing the private repository and configuring package-write credentials, run the checks above, update the version, then publish deliberately with `npm publish`. Keep tokens in user configuration or CI secrets, never in this repository. GitHub documents its authentication requirements in [Working with the npm registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
+
+[LICENSE](LICENSE) retains the original MIT copyright and permission notice. [NOTICE.md](NOTICE.md) describes third-party material. Branding was removed from maintained component code; original reference downloads were not rewritten.

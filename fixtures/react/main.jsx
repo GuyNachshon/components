@@ -1,0 +1,6 @@
+import React, {useState} from 'react';
+import {createRoot} from 'react-dom/client';
+import {Button, TextField, Badge} from '@guynachshon/components';
+import {Card} from '@guynachshon/components/Card';
+function App(){const [count,setCount]=useState(0);return <Card><Badge>React consumer</Badge><TextField label="Project" /><Button onClick={()=>setCount(count+1)}>Count {count}</Button></Card>}
+createRoot(document.getElementById('root')).render(<App/>);

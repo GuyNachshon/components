@@ -1,0 +1,66 @@
+{
+  "name": "@guynachshon/components",
+  "version": "0.1.0",
+  "description": "React 19 components with their original styles",
+  "type": "module",
+  "license": "UNLICENSED",
+  "files": [
+    "dist",
+    "README.md",
+    "NOTICE.md",
+    "bin",
+    "src",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "import": "./dist/*.js"
+    }
+  },
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guynachshon/components.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p gallery/tsconfig.json",
+    "build": "tsc -p tsconfig.build.json",
+    "build:gallery": "vite build",
+    "test": "node --test tests/*.test.mjs",
+    "prepack": "npm run build",
+    "test:browser": "playwright test",
+    "test:consumers": "node scripts/verify-consumers.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  },
+  "bin": {
+    "components": "./bin/components.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

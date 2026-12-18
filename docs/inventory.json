@@ -1,0 +1,4616 @@
+[
+  {
+    "file": "002677c249_demo-NNL-uiFz.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "00ec268eda_demo.clean-QrZXP6Xz.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "010d4f51fa_demo.clean-BdSibCJQ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "01491519e4_demo-ev33bVj-.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "015a5d05d2_demo-dZiY7rPt.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "01c447f40f_demo.clean-Dxk4Qru0.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "02176d41a0_demo.clean-kyipw6Qu.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0261441987_demo-DZ4DQtKG.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "02950caeb7_demo.clean-CuJcZPW8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "02b52fb71d_demo-yLglQlH0.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "035f9eda9a_demo-BZf9hsuF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "036e1ec119_demo-C0huakYH.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "044d3bc455_component.clean-BUGUtXIN.js",
+    "status": "included",
+    "component": "ProgressTracker",
+    "exports": [
+      "ProgressStep",
+      "ProgressTrackerProps",
+      "ProgressTracker"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-progress-tracker-clean"
+    ]
+  },
+  {
+    "file": "04dd3a8f37_component.clean-CdaIWyRi.js",
+    "status": "included",
+    "component": "SmartRecommendation",
+    "exports": [
+      "Recommendation",
+      "SmartRecommendationProps",
+      "SmartRecommendation"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-smart-recommendation-clean"
+    ]
+  },
+  {
+    "file": "04fda76306_component.clean-qCyiXRXe.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-stat-card-clean"
+    ]
+  },
+  {
+    "file": "051ae9c495_component-Bx4z70oX.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-screen-agent-thread"
+    ]
+  },
+  {
+    "file": "056dc2b5b6_demo-BRb4XxkZ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "059a377565_component-CsU2zNUK.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-screen-onboarding-website"
+    ]
+  },
+  {
+    "file": "05fa5d100b_component.clean-DgoP83Ct.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: FilterMenu. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "060941b32b_demo.clean-jN3TCamo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "06128c1c30_demo-BB1-M7Zs.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0620d3d514_demo.clean-BCULBkXz.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0647927ddb_demo-Bdl4gtlY.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "067fc76efd_demo.clean-Dda2zC7n.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "071cbe7279_demo-COpoZX85.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "08037c5494_component.clean-Q_3QLoPf.js",
+    "status": "included",
+    "component": "Kbd",
+    "exports": [
+      "KbdPlatform",
+      "KbdProps",
+      "Kbd"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-kbd-clean"
+    ]
+  },
+  {
+    "file": "0879f7f14e_demo.clean-C4cgsV8F.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0891c22c3b_demo-Dk_f6h2I.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "08a7c31f4f_demo-DaCE-JsF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "095fa771b6_component.clean-YDPid-Vo.js",
+    "status": "included",
+    "component": "ThinkingLoader",
+    "exports": [
+      "ThinkingLoaderProps",
+      "ThinkingLoader"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-thinking-loader-clean"
+    ]
+  },
+  {
+    "file": "0a0cceb214_component.clean-C6FeCzel.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: TextArea. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "0b31e41f77_demo.clean-CKIa4cmC.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0b4c2365cd_component.clean-B6409zdy.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-setup-guide-clean"
+    ]
+  },
+  {
+    "file": "0b9e8b7135_demo-Bq-1BMwJ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0bfb95fc99_demo-CZta6kRg.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0c958ccabc_demo.clean-Iyd1HMem.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0cc22ec50c_demo.clean-CEOG9ya4.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0e4c77e701_component-uPxKLCdA.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-settings-profile",
+      "ui-settings-skeleton"
+    ]
+  },
+  {
+    "file": "0e5fc14d64_component.clean-77sYCdP5.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-breakdown-chart-clean"
+    ]
+  },
+  {
+    "file": "0ef106011e_demo.clean-DFHT9P3x.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0f0f13a4e2_demo-BH465McH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0f25a3b7c9_demo-wGEnoeVf.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "0f431a87c3_component-gqOywWPD.js",
+    "status": "included",
+    "component": "ModelWheel",
+    "exports": [
+      "WheelModel",
+      "ModelWheelProps",
+      "ModelWheel"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-model-wheel"
+    ]
+  },
+  {
+    "file": "0ff0cb9afa_demo.clean-B8fY1ijK.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1026e7f235_component.clean-CopAd5RG.js",
+    "status": "included",
+    "component": "Rating",
+    "exports": [
+      "StarRatingProps",
+      "ThumbsRatingProps",
+      "RatingProps",
+      "Rating"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-rating-clean"
+    ]
+  },
+  {
+    "file": "10b4fc0766_demo.clean-q4t6qyOi.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "10d0009f68_demo-30obl2dA.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "10e18f63cb_demo-BAdRVCYb.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "10f3e85946_component.clean-Dwd8_5e8.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Popover. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "112f1ac8ac_demo-CzCHqeY2.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "11594e0c9c_demo-mnLd1S2N.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "119c50b944_component.clean-Dn04MkQd.js",
+    "status": "included",
+    "component": "Card",
+    "exports": [
+      "CardProps",
+      "Card",
+      "CardHeaderProps",
+      "CardHeader",
+      "CardContentProps",
+      "CardContent",
+      "CardFooterProps",
+      "CardFooter"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-card-clean"
+    ]
+  },
+  {
+    "file": "11b7c29cfa_component.clean-BJVC9q3R.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: TextField. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "11e1df758a_component.clean-DbXzSD18.js",
+    "status": "included",
+    "component": "ResizablePanelGroup",
+    "exports": [
+      "ResizablePanelGroupProps",
+      "ResizablePanelProps",
+      "ResizableHandleProps",
+      "ResizablePanelGroup",
+      "ResizablePanel",
+      "ResizableHandle"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-resizable-clean"
+    ]
+  },
+  {
+    "file": "12251b035c_demo.clean-D0BTyExG.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1267a89c13_demo.clean-CT3k--YW.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1284b88593_demo-K9mT1y99.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "12ee167f6d_demo-Cg0kADHx.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "13278396f1_demo.clean-BqTyPVEk.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1392a7af7f_demo-Cm2FVMWj.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "140bd1fb8c_demo.clean-CT7AujeT.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "142bcee660_demo.clean-Pv4Z9Zrc.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "147be6e913_demo.clean-Cn6T2WNV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "14f3be3c6c_demo-CzFC8oZl.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "154bd68591_demo.clean-CAYdb2p3.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "15725b33c1_demo-B4ogzsRn.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "159cbdded7_demo.clean-B0K-_2AY.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "15f2fee3bb_demo-0-qyOf6s.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1609d8501d_demo-BS3B1wQU.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1617f07a9b_demo-CQoJKBzs.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "168d3bb434_component.clean-CTEi95x9.js",
+    "status": "included",
+    "component": "TextField",
+    "exports": [
+      "TextFieldProps",
+      "TextField"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-text-field-clean"
+    ]
+  },
+  {
+    "file": "17fba54eca_demo-B-TgH1P-.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1898b36842_demo.clean-BtQku89Q.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "19caf39e60_component.clean-ejxc8eNO.js",
+    "status": "included",
+    "component": "Checkbox",
+    "exports": [
+      "CheckboxProps",
+      "Checkbox"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-checkbox-clean"
+    ]
+  },
+  {
+    "file": "19eed5dd51_demo-BmG1Xg6W.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1a5dc49334_demo-CeS5eV_E.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1a72f6838a_demo-BmnaKgzv.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1ae819dfcb_demo-CQKLr5Xz.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1aec67a8a5_demo-CbCO9TS3.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1b42cf47f9_demo-BeWyOZSS.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1b7b6d0570_demo-DDFh_kyW.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1bb15a9b82_demo.clean-BlKpL6q_.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1bc42103ea_demo-k3gcwYCx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1c0907461e_demo.clean-BCcAKUyJ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1c3772b90e_component.clean-CmUo2sPf.js",
+    "status": "included",
+    "component": "TextArea",
+    "exports": [
+      "TextAreaProps",
+      "TextArea"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-text-area-clean"
+    ]
+  },
+  {
+    "file": "1c497851bb_demo.clean-DUpUcmz5.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1c9e4de45d_demo-BNbA9YGj.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1d10b7f28c_component.clean-CzeSLA__.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-latency-range-clean"
+    ]
+  },
+  {
+    "file": "1d45d8d0da_demo-S1hMjDCH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1d70295a0e_demo-OgalpMYX.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1e6c076fa6_demo-D-Ap0KU9.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1ecdc75e81_demo-CV0ABVQo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1ed3a51cb2_demo-C6Vvs2ob.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1f2e1850a9_demo-DnclpPxd.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1fb04c32f8_demo-kC3pQNq3.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "1fcc5a9b1c_demo-CU49Fdlm.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2025dcce84_demo-CCoLk-Jx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2044de8928_component.clean-CjA7w2hF.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: SkeletonClean. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "20946b635b_demo-DT0UlCV-.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "20bb0b132e_demo-CcvgMHx_.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "216724c7b7_demo.clean-EDvoTTtf.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "216d31d881_component.clean-D0lvYL_e.js",
+    "status": "included",
+    "component": "TimePicker",
+    "exports": [
+      "TimePickerProps",
+      "TimePicker"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-time-picker-clean"
+    ]
+  },
+  {
+    "file": "21ba2d2914_component-CIl7yz5m.js",
+    "status": "included",
+    "component": "IntegrationGrid",
+    "exports": [
+      "IntegrationGridLogo",
+      "IntegrationGridProps",
+      "IntegrationGrid"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-integration-grid"
+    ]
+  },
+  {
+    "file": "21c485fadb_demo.clean-DRFPU4Aa.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "223aaae152_demo-B_Ua7zhz.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "223b8a1e51_component.clean-Ajal-_Hm.js",
+    "status": "included",
+    "component": "Avatar",
+    "exports": [
+      "AvatarSize",
+      "AvatarProps",
+      "Avatar",
+      "AvatarGroupProps",
+      "AvatarGroup"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-avatar-clean",
+      "ui-avatar-clean"
+    ]
+  },
+  {
+    "file": "226bb854cd_component-DKl1mEra.js",
+    "status": "included",
+    "component": "LeadSourcing",
+    "exports": [
+      "LeadSourcingProps",
+      "LeadSourcing"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-lead-sourcing"
+    ]
+  },
+  {
+    "file": "22a4eaad28_demo-DXSICi2M.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "22a9aeee55_demo.clean-Nn-qY6d6.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "23db74c8a0_demo-BqZ_5z82.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "23ed4de125_demo.clean-Do5vsUO2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "242eaae2d8_component-CbQpviBc.js",
+    "status": "included",
+    "component": "ModelOrbit",
+    "exports": [
+      "OrbitModel",
+      "ModelOrbitProps",
+      "ModelOrbit"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-model-orbit"
+    ]
+  },
+  {
+    "file": "2434a348f9_demo.clean-DX0VwD7m.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "25cc67a559_component.clean-BBbZ3CSR.js",
+    "status": "included",
+    "component": "Tooltip",
+    "exports": [
+      "TooltipProps",
+      "Tooltip"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-tooltip-clean"
+    ]
+  },
+  {
+    "file": "2626a8002a_demo-C3146Vn5.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2646675438_demo-CG8W-oPE.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "26649a262a_demo-CtLeN6GG.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "26ecdd98ab_demo-Cux4Gukb.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "26f40bb1c7_demo.clean-BwTcSjTx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "27097fd1e0_demo-DODr7COF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "274e382b05_demo-CkkSZhS9.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2849404b03_demo-BnwY8MiO.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "286ba2802b_demo.clean-CNueuK9s.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "28c56d2536_demo-C8RkVAZ5.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "294ea8f2ab_demo-BuT5UpWM.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "295bd32055_demo-DpB5eiFa.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "29a60029bb_demo-BsWSSdSp.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "29af896a2f_demo-D18DiQ25.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "29cfe29c6f_component.clean-DV_cdhxU.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Switch. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "2a2aa83213_component.clean-D3Nsa5gf.js",
+    "status": "included",
+    "component": "ScrollArea",
+    "exports": [
+      "ScrollAreaProps",
+      "ScrollArea"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-scroll-area-clean"
+    ]
+  },
+  {
+    "file": "2a60ef8940_demo.clean-CXJA99Sq.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2a876653a5_demo.clean-BSAt2R9H.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2acb33633f_component-C1n5EDAf.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-toaster"
+    ]
+  },
+  {
+    "file": "2accc4f492_demo-Q0wmIwEm.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2af50ef67c_demo-xBkdAeQm.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2b3535138a_demo-CW0kyWxi.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2b582c584f_demo.clean-CM_9mFhI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2b813adf72_demo-Cu2N5YvS.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2b89617d32_demo-Ci6RIQmr.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2b967928f8_demo.clean-XYelOp25.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2c04f43e8e_demo.clean-Q7_9h-Pr.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2c49a45752_demo-DsiVsikb.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2c7b18fbf4_component.clean-CVLCmDdA.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-branches-clean",
+      "ui-agent-branches-clean"
+    ]
+  },
+  {
+    "file": "2c8b215856_demo.clean-CajQ3ENT.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2d238121dc_demo.clean-DmCwST4T.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2e59f3cf22_demo-w8HemkFL.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2e6f8b8181_component.clean-DJcXxqkX.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: DropdownMenu. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "2eba84246f_demo-8KzChizB.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2ed8fe0e8f_component.clean-CPUCNiUo.js",
+    "status": "included",
+    "component": "ChangeSummary",
+    "exports": [
+      "MetricChange",
+      "ChangeSummaryProps",
+      "ChangeSummary"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-change-summary-clean"
+    ]
+  },
+  {
+    "file": "2f759115d2_demo-fCatWsFs.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2f7746c659_demo.clean-BEEFAfFR.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "2f9be384fb_demo-AKbBxXPA.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "31f164e951_component-g83vfS-Y.js",
+    "status": "included",
+    "component": "LayerStack",
+    "exports": [
+      "LayerStackItem",
+      "LayerIcon",
+      "LayerStackProps",
+      "LayerStack"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-layer-stack"
+    ]
+  },
+  {
+    "file": "31f565fb39_component.clean-sI3ZniUy.js",
+    "status": "included",
+    "component": "Spinner",
+    "exports": [
+      "SpinnerProps",
+      "Spinner"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-spinner-clean"
+    ]
+  },
+  {
+    "file": "322385cd1b_demo-DUclMU8z.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "33e5a86072_demo-C0JSy6GE.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3403f8e22b_demo-D7p-GDl0.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3441bccc8b_demo-CNgL4wQX.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3481f83642_component-DsiX6REC.js",
+    "status": "included",
+    "component": "FrostCloud",
+    "exports": [
+      "FrostCloudProps",
+      "FrostCloud"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-frost-cloud"
+    ]
+  },
+  {
+    "file": "352cc6d5f6_component.clean-EMqItOty.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-roadmap-clean",
+      "ui-agent-roadmap-clean"
+    ]
+  },
+  {
+    "file": "36e40237e3_demo.clean-D-XSZgLL.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "383397eae3_demo-aOXhhcGV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3853f5367f_demo.clean-BJQaI9TT.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "387fbab486_demo-DFvtknob.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "38ca07ed43_demo.clean-D7K-mPh2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "39a989c536_component.clean-DW8JXUe9.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-handoff-swimlanes-clean"
+    ]
+  },
+  {
+    "file": "3a73727fc9_demo-BB8FVQZ4.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3a7a53e192_demo.clean-gUhb_Bq2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3ace0c8a8d_component.clean-CCc7CIWF.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Dialog. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "3af6182e6f_demo-aMEnBgQR.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3b62ab1c53_demo-BZlN1VRO.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3b9e367759_demo.clean-C5ZPlQ_W.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3c226600e7_demo-CrzkFw__.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3d29906e09_demo-CEWDYID4.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3d57d061cf_demo-Dj3y4aDS.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3d6e13e9c7_demo-Ck_fiGAf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "3e01501b78_demo-CoyEPxlG.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4022dc5c68_demo-CFZvfdGo.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "40587537b6_demo.clean-Bfn_cDeV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "40d5a2f04f_demo-v4RpBBnY.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "410e35eb26_demo.clean-CcgYFDL7.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "41480235b4_demo-BcMMrWXQ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "41bbd9cfe0_demo-Bk7Us5KG.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "41e5e903cf_demo-N-vhrRIo.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "41fc6c6efa_demo-3fgOHrxN.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "42015a5ba9_demo.clean-D9MKPYW6.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "420a6c9f34_demo-CQWtNkGk.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4230b41407_demo.clean-PK236kiq.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "42ae8dd190_demo-BTqRZzPf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "42af345032_demo-D0twRsuR.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "42f99f9c50_component.clean-2u58lF6m.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: IconButton. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "4359209aca_demo-2AtWtkPv.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "43f26d6262_demo.clean-BXhf2rHv.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "43f2ae84d3_demo-CyIj6-vH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "443b67fe88_demo.clean-BKYN534v.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "44582488f6_demo.clean-CdVPxKrg.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "44668fafad_demo-DbFf27oi.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "446c4ee556_demo-JjGFA5yw.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "44dff7ba41_demo-CJ4z72Ej.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4506801b16_demo-4qf089Hm.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4576e75e23_component.clean-Dy3vj-Lg.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-context-window-clean"
+    ]
+  },
+  {
+    "file": "4580c603c9_component.clean-ZKHsXwue.js",
+    "status": "included",
+    "component": "Separator",
+    "exports": [
+      "SeparatorProps",
+      "Separator"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-separator-clean"
+    ]
+  },
+  {
+    "file": "458ce19456_demo.clean-3JwZstn1.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "45ba7bd3b3_demo-CTTiXRUG.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "45fb2b0bde_demo-dd76Zv_A.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "461fd295bc_demo-BeLPlr80.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "46f0e92c66_component.clean-Ds5Z0MsF.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-recap-clean"
+    ]
+  },
+  {
+    "file": "4738564175_component.clean-IkgftBG9.js",
+    "status": "included",
+    "component": "TagInput",
+    "exports": [
+      "TagInputProps",
+      "TagInput"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-tag-input-clean"
+    ]
+  },
+  {
+    "file": "4757ce781a_demo.clean-DDvYUMTx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "47ea05f702_demo-DX6xN4by.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "48171c6331_demo.clean-CtNokjWZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "48b2d82e9f_demo.clean-BuDjpk-a.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "48d30662c1_demo.clean-6qiXjV6m.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "48e0056863_demo.clean-DUmEKRq1.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "49142e8742_demo-sV4fMbhy.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4914db4db4_demo.clean-BVtrxcZz.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "49eedb7097_component.clean-zGXwgdM3.js",
+    "status": "included",
+    "component": "Button",
+    "exports": [
+      "ButtonProps",
+      "Button"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-button-clean"
+    ]
+  },
+  {
+    "file": "4a868d1b71_demo-DK1OlewG.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4ba92c2ce8_demo-wOsPf_vV.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4c033880e9_component-CmcRiz0v.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-screen-onboarding-tone"
+    ]
+  },
+  {
+    "file": "4c4fd09006_component.clean-te4sO33u.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-context-map-clean"
+    ]
+  },
+  {
+    "file": "4caa0ed1fb_demo-Ct0hTa3E.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4cb42d862b_demo-Q9oFRcw9.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4e1929e668_demo-C4F6bNr4.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4e6ab7911b_component.clean-DADZnjld.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-model-usage-clean"
+    ]
+  },
+  {
+    "file": "4ec09eb748_component.clean-DXoJ44jW.js",
+    "status": "included",
+    "component": "CodeBlock",
+    "exports": [
+      "CodeBlockProps",
+      "CodeBlock"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-code-block-clean"
+    ]
+  },
+  {
+    "file": "4f4f9b08e9_demo-BHo1vGGt.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "4f8c4a6098_demo-Bgi1xh5q.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "50a3fbf708_component.clean--ZMrNFgq.js",
+    "status": "included",
+    "component": "HoverCard",
+    "exports": [
+      "HoverCardProps",
+      "HoverCard"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-hover-card-clean"
+    ]
+  },
+  {
+    "file": "5172ec90a9_demo-Cq9Jvjc6.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "524c4fbb46_demo-CuoPUw-k.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "525000366d_component.clean-DVcXsAHF.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: ProgressTracker. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "526c734534_demo-0LKx_ImL.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "52f1897ecd_demo-DCbdGJBf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "533bec2e24_demo.clean-ChOxoGil.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5383ab7cc0_demo-BiHvyvIV.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "53a10bad25_demo-B0BsYMMp.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "53be360dee_demo-C2jhifRj.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "53e43bdb9b_demo-DKojG6iN.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "53fac30ed3_demo.clean-CovbvhzF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "543b58ee6c_demo.clean-Cj16OBtC.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "54a5d0f082_demo.clean-ISZMbrOo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5505e154c8_demo.clean-DKxKkWdc.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5541893585_demo.clean-DHCFGpJH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "55e9ab2b3a_demo.clean-V1GURW0n.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "56122ec786_component-fYpYKcvB.js",
+    "status": "included",
+    "component": "TabOverload",
+    "exports": [
+      "TabOverloadProps",
+      "TabOverload"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-tab-overload"
+    ]
+  },
+  {
+    "file": "56124b5bda_demo-DeplEzVC.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "564d4de86e_demo-DuVLGtwD.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5676f7d71d_component-TP4TgZIS.js",
+    "status": "included",
+    "component": "CoverFlow",
+    "exports": [
+      "CoverFlowItem",
+      "CoverFlowProps",
+      "CoverFlow"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-cover-flow"
+    ]
+  },
+  {
+    "file": "57a1649c60_demo.clean-U-JpF4Kw.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "582bc7e993_demo.clean-CkISDCt0.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "587e609cd0_demo-ClUxDNiT.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "58f2d4e288_demo-qXbimIgy.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "59048107af_demo-BGQwbKVm.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "590decd32e_component.clean-DwtofGSR.js",
+    "status": "included",
+    "component": "MessageText",
+    "exports": [
+      "MessageActionKey",
+      "FeedbackKind",
+      "MessageActionsProps",
+      "MessageText",
+      "MessageActions"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-message-actions-clean",
+      "ui-message-actions-clean"
+    ]
+  },
+  {
+    "file": "5a4bd14c34_demo-CvNERqxW.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5ab7c28035_demo-CAfP4WGg.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5b3908374d_demo-Bhc1_-bS.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5b4b5da6c4_demo.clean-DwUM3Nfm.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5c284e96cc_component.clean-CkJW1bHb.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-data-table-clean"
+    ]
+  },
+  {
+    "file": "5c96707feb_demo.clean-BpUXBHNo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5d51a6faee_component.clean-BBIEoRJz.js",
+    "status": "included",
+    "component": "TreeView",
+    "exports": [
+      "TreeNode",
+      "TreeViewProps",
+      "TreeView"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-tree-view-clean"
+    ]
+  },
+  {
+    "file": "5d5b982d3d_demo-CGdNq_NO.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5d80d81408_demo-hIWRKKZx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5de13d5525_demo-DGheOaXw.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5f0b5432c9_demo.clean-CKFaiRuQ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "5f4c89e6ab_demo-DU0pIcNJ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "60519a7643_demo.clean-D08RwgwY.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "605f2a17e5_demo-Dcdtba_V.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6094d3e59f_demo-CGt8WNHl.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "609df1897c_demo.clean-CDtASK-U.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "60fcde9f27_demo.clean-DrVyIBW0.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "61a4d60d4d_demo-BItQQrdO.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "61b775d023_component.clean-BJ7RQyU4.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-steering-clean"
+    ]
+  },
+  {
+    "file": "61bb1ea81f_demo-uGZUtFfT.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "61dcad00fd_demo-DjJBUmvE.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "621f81c0d5_demo-CLn6KcT0.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6270cb8a3f_demo.clean-Ff3Mh9yy.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "62731caf83_demo-BSqe7XTn.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "630dac92e6_demo-BdYaCd87.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "636be8c427_demo-DSzFpjk6.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "63a9dc6219_demo-GQ5xk6T9.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "641698adfb_component-DI7rMa6d.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-screen-assistant-home",
+      "ui-screen-chat",
+      "ui-screen-composer"
+    ]
+  },
+  {
+    "file": "64b145ac3b_demo.clean-BAlqqqm8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "64da6fb998_demo-CAkO0n8M.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "64f49b3a08_demo-DePpTxno.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "650188e1df_demo.clean-WWQvJiPH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "655ac3ed0b_component.clean-BICBBliQ.js",
+    "status": "included",
+    "component": "Select",
+    "exports": [
+      "SelectOption",
+      "SelectProps",
+      "Select"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-select-clean"
+    ]
+  },
+  {
+    "file": "66311e3173_component.clean-xgc5Ke9E.js",
+    "status": "included",
+    "component": "ReactionBar",
+    "exports": [
+      "ReactionKey",
+      "ReactionState",
+      "ReactionBarProps",
+      "ReactionBar"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-reaction-bar-clean"
+    ]
+  },
+  {
+    "file": "664bd96cd9_component-BRzshyKS.js",
+    "status": "included",
+    "component": "AgentTeam",
+    "exports": [
+      "AgentTool",
+      "AgentTeamMember",
+      "AgentTeamProps",
+      "AgentTeam"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-agent-team"
+    ]
+  },
+  {
+    "file": "66f2ff7eff_demo.clean-T4NhElhL.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6719a4f7b5_demo-CpyT95f-.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6751e55fb7_component-CZTmDgOG.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-settings-general",
+      "ui-settings-security",
+      "ui-settings-models"
+    ]
+  },
+  {
+    "file": "679b11f71e_demo-C9hSvZpF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "67df514df0_demo.clean-B1VUQ60c.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6813d245e6_demo.clean-BYou8rRu.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6814d829ef_demo.clean-BWxXF9za.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6860119602_demo-DDpGLgqD.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "699f5bfd09_demo.clean-B0JwxE0Y.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6a117472b0_demo-BxRQGBHL.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6a31fb7343_demo-zvJZGXdB.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6a59a38b19_demo.clean-C177Gc_y.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6ab48261da_component.clean-BSNeCr0b.js",
+    "status": "included",
+    "component": "Popover",
+    "exports": [
+      "PopoverProps",
+      "Popover"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-popover-clean"
+    ]
+  },
+  {
+    "file": "6abb522c59_demo.clean-lq9gjld8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6ac4786df9_demo-C0IXn0BJ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6ad1448dc1_component.clean-DOxBNZjv.js",
+    "status": "included",
+    "component": "Dialog",
+    "exports": [
+      "DialogProps",
+      "Dialog",
+      "AlertDialogProps",
+      "AlertDialog"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-dialog-clean"
+    ]
+  },
+  {
+    "file": "6ae8bd8331_component-PJ290Npx.js",
+    "status": "included",
+    "component": "EmptyCalendar",
+    "exports": [
+      "EmptyCalendarProps",
+      "EmptyCalendar"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-empty-calendar"
+    ]
+  },
+  {
+    "file": "6b099002ca_demo-DYA-Dznp.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6b2b2c8438_component-Bswo_Nl2.js",
+    "status": "included",
+    "component": "GridBackground",
+    "exports": [
+      "GridDirection",
+      "GridBackgroundProps",
+      "GridBackground"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-grid-background"
+    ]
+  },
+  {
+    "file": "6b42d4f846_demo-B4cVhjop.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6b66c725c3_demo.clean-BEXLseac.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6b74bfb517_demo-DhMZCSa9.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6bde8a8a6c_demo-DzCUK-yR.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6c6a10941c_demo-B06w883p.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6c7494fc12_demo-BtHWe6AK.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6c8486942a_demo-YJNU2W1Y.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6ccb369f05_demo.clean-9YnFOCiP.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6d6bd39e2e_demo.clean-IvddJAUX.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6e4baf633b_demo-BvLFdvAl.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6f0b70ebbf_demo.clean-DPekUcFi.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6f175f6adc_demo.clean-BVRY-Gry.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6f45c9e753_demo-D1kccRKn.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6fc2a22176_demo-KZDye-yt.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "6fcf81d341_demo-Bbghmeaf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7080600aef_demo-Dkfi2BM9.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "70830f8deb_demo-DGpllZpr.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "709206d339_demo.clean-C9DeseCI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "70ddfd12af_demo-BSQdEBaZ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "70df4b22f6_demo.clean-CJf6epFp.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "70e2fe5ca4_demo-D8mqXIMN.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "71504bc754_demo.clean-Dhm4X0Lr.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "71ca2f9769_component.clean-Bm0fjvIO.js",
+    "status": "included",
+    "component": "ProfileMenu",
+    "exports": [
+      "ProfileMenuItem",
+      "ProfileSetup",
+      "ProfileMenuProps",
+      "ProfileMenu",
+      "SettingsIcon",
+      "LanguageIcon",
+      "DocsIcon",
+      "AppsIcon",
+      "LogoutIcon"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-profile-menu-clean"
+    ]
+  },
+  {
+    "file": "71f621bc8e_demo.clean-CpWeouhZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7224a685e6_demo.clean-CIbDOHWs.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "72ef481e9e_demo.clean-BSkUYURg.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7372c57f38_demo.clean-D7vgy2qw.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "73bc1d378c_demo-EnmnSlJm.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "73d1d34c52_demo-6G4cUJPT.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "73eeaf813f_component.clean-C1aTvh6y.js",
+    "status": "included",
+    "component": "SegmentedControl",
+    "exports": [
+      "SegmentOption",
+      "SegmentedControlProps",
+      "SegmentedControl"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-segmented-control-clean"
+    ]
+  },
+  {
+    "file": "73fc78bb3e_demo-Dhul4zoE.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "73fea89979_demo-BijqyLh8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "748fe4ae4b_component.clean-DnI-iv5T.js",
+    "status": "included",
+    "component": "EmailDraft",
+    "exports": [
+      "DraftContact",
+      "DraftTone",
+      "EmailDraftProps",
+      "EmailDraft"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-email-draft-clean"
+    ]
+  },
+  {
+    "file": "74baa666bb_demo-CtX7DdQf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "75a0eb5acf_demo-DO5raLtj.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7629e13ff5_component.clean-DsJsd9YK.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-plan-clean"
+    ]
+  },
+  {
+    "file": "76395c7b9a_demo--23xacFf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "76ef9a6f23_component.clean-XxtORucA.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-trend-chart-clean"
+    ]
+  },
+  {
+    "file": "770b7540b2_demo-BWPo2vC0.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "776270cbe3_demo-As1Q8U76.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "77dbfd21fd_demo-CCnyPH9X.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7874727d14_demo.clean-CJfVQBc3.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "78f963e122_demo.clean-DXbI8ecy.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7983c5c346_component.clean-DCIWz_KT.js",
+    "status": "included",
+    "component": "Breadcrumb",
+    "exports": [
+      "HugeIcon",
+      "BreadcrumbItem",
+      "BreadcrumbProps",
+      "Breadcrumb"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-breadcrumb-clean"
+    ]
+  },
+  {
+    "file": "79bb4e2090_demo-CT9UQG8Q.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7bbb243a87_demo.clean-B4KTxzcd.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7bf370875d_demo.clean-DCFOg2ap.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7c06086f31_demo-DQOONSHb.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7c0eb63297_demo-K7h3zFA5.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7c90990cae_demo-BLByDh14.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7d35754cf8_demo-CtyPMCwg.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7ddf1907c2_demo-DcgI5eA3.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7e7d66dcbc_demo.clean-CdpfQgaG.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7eb044005b_component-Pq9zRejb.js",
+    "status": "included",
+    "component": "GlowCloud",
+    "exports": [
+      "GlowCloudProps",
+      "GlowCloud"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-glow-cloud"
+    ]
+  },
+  {
+    "file": "7fccb6e774_demo.clean-OCqj-Sv6.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "7fdecbe50e_demo.clean-C3DWQmhu.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "80871ba39e_demo-CStHUl8C.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "808c11cc37_demo.clean-B74Z6sGM.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "809f2ba19e_demo-Dfjh_Nog.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "80b65d7f91_demo.clean-CQLuqboZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "810731d648_demo.clean-DqBCqS-2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "81fa9b6c9d_component.clean-vnF-Xq3J.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Select. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "8242625598_component-BgkYeAcq.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: ModelWheel. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "8242e3f6dd_demo-cWsVSmbI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "825fdd395e_component.clean-Cou5Osak.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-board-clean"
+    ]
+  },
+  {
+    "file": "826bddc165_demo-Blw_i7eo.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "828e945ec6_demo.clean-C82TQJO6.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "82a7458f6e_demo.clean-BLOM4B4J.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "82d028b79d_demo-DVj9jVU8.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "82ee599253_demo-diisp1XZ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "842b543ed9_demo-qQNaMhTM.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "84b7f82213_component-BfOFKlTN.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-settings-general"
+    ]
+  },
+  {
+    "file": "84bf3e5a18_demo-ky9Rea72.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "84c0550124_demo-BCC18xLg.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "84f6f74ec5_demo-xSH3nJer.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "865e84f9cc_component.clean-Bcqu81WC.js",
+    "status": "included",
+    "component": "ContextMenu",
+    "exports": [
+      "HugeIcon",
+      "ContextMenuItem",
+      "ContextMenuProps",
+      "ContextMenu"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-context-menu-clean"
+    ]
+  },
+  {
+    "file": "8669d132f1_demo.clean-CpbyoFW1.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "867e3f0d83_demo.clean-cyL8Twm-.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "86d67cae31_demo-GyDZnjMt.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8750e64446_demo-JIVtcUVH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "87ec918173_demo-BZTl0vFF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8962c60e31_demo.clean-3KLYeFE-.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "898588db0c_demo-okgBcVKl.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "89e51a310b_component.clean-CcDubRVs.js",
+    "status": "included",
+    "component": "NumberInput",
+    "exports": [
+      "NumberInputProps",
+      "NumberInput"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-number-input-clean"
+    ]
+  },
+  {
+    "file": "8a11ed2ac1_demo-aXFJwxW8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8ae8e27428_component.clean-DDwaI4u2.js",
+    "status": "included",
+    "component": "TipsPanel",
+    "exports": [
+      "Tip",
+      "TipsPanelProps",
+      "TipsPanel",
+      "Kbd"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-tips-panel-clean"
+    ]
+  },
+  {
+    "file": "8b20c0d4d3_demo-BFeSDQCw.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8b9535df34_demo.clean-7vRSEqNi.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8b984ec8d2_demo-H9tuM7PY.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8ba07c3286_component.clean-BPC6QNZ6.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: ThinkingLoader. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "8c24a796cc_demo.clean-C4ArxQfu.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8d8b364847_demo-Cd_tWGts.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8df5b5f653_demo.clean-Bwe4E76O.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8e3e062f46_demo-Bouwhv8z.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8e6aa925a3_demo.clean-5-rlIhft.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8e8980f2ba_demo-DxsbjXIi.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8ec830272f_demo.clean-eT-wfovU.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8ef999d3df_demo.clean-D_dJBniA.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8f14cb7f8a_demo-BnIiLVla.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "8facfaac9b_demo.clean-DwDuKKv2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "901ae76746_demo-BL_zKLve.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "906ad8d957_component-CH0tYXEB.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-settings-general",
+      "ui-settings-security"
+    ]
+  },
+  {
+    "file": "908bdb6c43_component.clean-DVVHh6z_.js",
+    "status": "included",
+    "component": "ColorPicker",
+    "exports": [
+      "ColorPreset",
+      "ColorPickerPanelProps",
+      "ColorPickerProps",
+      "ColorPicker",
+      "ColorPickerPanel"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-color-picker-clean",
+      "ui-color-picker-clean"
+    ]
+  },
+  {
+    "file": "917b9774a8_demo-DTSoOTuA.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9199c7120b_demo-DL7cOtP_.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "919b74170f_demo-Bwwy34Kj.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "919f137b31_demo-Cyulffto.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "91ce978498_demo-BVcgu7wL.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9207a00888_component.clean-C11uCpha.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-fleet-clean"
+    ]
+  },
+  {
+    "file": "9273d3eebb_component-DOQNPHDn.js",
+    "status": "included",
+    "component": "TextReveal",
+    "exports": [
+      "TextRevealProps",
+      "TextReveal"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-text-reveal"
+    ]
+  },
+  {
+    "file": "92996f6ac2_demo-CBYN1eoj.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "929c0b9cb9_demo.clean-YSHgbSzS.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "92f07a177d_demo-s3qRD0hW.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "933714901d_demo-GjYpx94N.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "93c85564de_demo.clean-CsmH_ztR.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "93ca7e5909_demo-DijcUFO8.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "93e9630d11_component.clean-p_Sni_C1.js",
+    "status": "included",
+    "component": "CommentThread",
+    "exports": [
+      "ThreadAuthor",
+      "ThreadMessage",
+      "CommentThreadProps",
+      "CommentThread",
+      "AssistantMark"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-comment-thread-clean"
+    ]
+  },
+  {
+    "file": "942fa5a898_demo-Ci4uctqB.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "945ba25e9a_component.clean-BBCfL962.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Tooltip. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "949356d8dc_component.clean-CBIHLOc-.js",
+    "status": "included",
+    "component": "DecisionInbox",
+    "exports": [
+      "Decision",
+      "DecisionInboxProps",
+      "DecisionInbox"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-decision-inbox-clean"
+    ]
+  },
+  {
+    "file": "94b0088cbd_demo.clean-fsCbenyU.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "94b3b0feb3_demo-DrYVw8GF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "94fef0149f_demo-BmLl8hyN.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "952ac41d3d_demo.clean-DLxTchoa.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "95d42254fb_demo-HT-hqV3e.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9625278195_ComponentPage-oG7c626D.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "966a66d8d9_component.clean-BuNGPbxa.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-mail-compose-clean"
+    ]
+  },
+  {
+    "file": "96f1430639_component.clean-BHuk1rY2.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-lanes-clean"
+    ]
+  },
+  {
+    "file": "972fa99721_demo-DNH4LZRP.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9785dbbbea_DemoStage-BTzmQrvu.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "97940d6bb3_demo.clean-BXKBP9Jo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "97cac1c8b7_demo-jgY-UhG-.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9828dd5ded_demo-BpatFWVO.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "986b70df8c_demo-C6eJEMHf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "993b30b17d_demo-DLdje-fZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "993c956143_demo.clean-DokRAOli.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "995991335b_demo-BJ60QWz8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9985d9161e_demo.clean-DjDq4_7W.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9abbb9d716_demo.clean-Cm73jtjq.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9b08fa4376_demo.clean-v71InTn0.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9b88c791f6_demo.clean-VMgrY44L.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9b9b6dfd6f_demo-BTBcqeeL.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9bcceec194_demo.clean-CxAgwUXD.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9bd6382e98_demo.clean-BV1X5Vbx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9c5c38e2b0_demo-B_-V1qta.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9ca4766dcf_demo.clean-BlhKhocV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9cb06ab089_demo-BWFbA6jR.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9cef04c875_demo-KXXiA1pF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9d301896b3_demo-Df5bkK6U.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9db9c33be7_demo-CKu0wqnS.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9dda3076f0_demo-D-FldunI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9e51f03b65_demo.clean-2Ds51c6T.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9e61cdb912_demo-Bci5c7MF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9ee86c71e5_component-CSj-h-r4.js",
+    "status": "included",
+    "component": "SideFolder",
+    "exports": [
+      "SideFolderProps",
+      "SideFolder"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-side-folder"
+    ]
+  },
+  {
+    "file": "9f7ab7cd66_component.clean-DzYaE-J1.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-token-budget-clean"
+    ]
+  },
+  {
+    "file": "9f7e58385a_component-DnJhDWxL.js",
+    "status": "included",
+    "component": "IntegrationBeam",
+    "exports": [
+      "BeamTool",
+      "BeamCenter",
+      "IntegrationBeamProps",
+      "IntegrationBeam"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-integration-beam"
+    ]
+  },
+  {
+    "file": "9fcf790289_demo-DoxTTKCf.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "9fe8233d57_component.clean-CQoGtiOv.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-integration-picker-clean"
+    ]
+  },
+  {
+    "file": "9feb78dc95_demo.clean-xqvKx2Cs.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a0bf0f40da_demo.clean-alsg2cN7.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a12a9c2093_demo-BL0rLgdd.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a250909278_component.clean-uioZ8DlG.js",
+    "status": "included",
+    "component": "NotificationStack",
+    "exports": [
+      "NoticePattern",
+      "Notice",
+      "NotificationStackProps",
+      "NotificationStack"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-notification-stack-clean"
+    ]
+  },
+  {
+    "file": "a29444e6c7_demo.clean-CHGsLT9s.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a2adb964b1_component.clean-DcjWRffC.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Spinner. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "a3ae653bcf_component-fn3yfRgp.js",
+    "status": "included",
+    "component": "EnrichmentOrbit",
+    "exports": [
+      "EnrichmentOrbitProps",
+      "EnrichmentOrbit"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-enrichment-orbit"
+    ]
+  },
+  {
+    "file": "a3cd8dfc7d_demo.clean-RO8Uws00.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a4013af918_demo.clean-BLoNl6On.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a408c59bcf_demo-K2oKeu9F.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a47cfb49e1_demo-X4nE4hhv.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a525e14882_demo.clean-xT8WKhJH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a582fa76c6_demo-_AjhUQB3.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a5c2a26c48_component.clean-5GlMLXWk.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-run-window-clean"
+    ]
+  },
+  {
+    "file": "a5e224e809_demo-DUVe1jsv.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a691961000_demo.clean-C3Tqfk7u.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a6dfe17567_demo.clean-X0rK2bUe.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a72a65531e_demo-CzkiUT9-.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a7543c4c87_component.clean-BEULJUNc.js",
+    "status": "included",
+    "component": "Switch",
+    "exports": [
+      "SwitchProps",
+      "Switch"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-switch-clean"
+    ]
+  },
+  {
+    "file": "a75df30584_demo-DBLYZiYy.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a836eb1e19_demo-CsJMiLDl.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a843de7e0f_demo.clean-DqcN06og.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "a8d79355d1_demo-BBPH2m-Y.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "aae60112ba_component.clean-BD3eW9Fp.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-collaboration-stream-clean"
+    ]
+  },
+  {
+    "file": "ab757e1272_demo.clean-V_7hWhek.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ab87632415_demo-WZUWZn3X.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ab961efa95_demo-ClK1LLWU.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "aba4599ab7_demo-BdKUmstE.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "abc42afb63_demo.clean-DBVXvAyd.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ac0018a532_component.clean-DElaFosS.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-calendar-clean"
+    ]
+  },
+  {
+    "file": "ac53f8d164_demo-DGwniYWe.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ace3b79917_demo.clean-BkBpThLA.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ada7f19db4_demo.clean-CzuWCjAZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "adbc0ed228_demo.clean-DsCdnc_F.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "aec511d82b_demo-DtVXXP1O.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "aecd70251b_demo-LIDC0AW0.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "aeead266d2_demo.clean-DYBTVYEK.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "af0d2fca4f_demo.clean-CfjU0xtT.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "af825d8ee1_demo.clean-C1szQWsG.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "afda8cebea_component.clean-nn1tHtsC.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-inline-diff-clean"
+    ]
+  },
+  {
+    "file": "b026923e2f_demo.clean-C1uuQpjv.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b06b4056c4_demo-C84Rtc7Q.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b07a32c416_demo-DYG4BpVK.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b0e04b2c92_demo-bTIz8Fba.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b1151d1498_demo-AoQgzkmh.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b12b4c4195_demo.clean-DvDugLau.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b16e1badf0_demo-BBj9PGLg.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b20dcca9fd_component.clean-C6dYZLky.js",
+    "status": "included",
+    "component": "FilterMenu",
+    "exports": [
+      "FilterOption",
+      "FilterGroup",
+      "FilterValue",
+      "FilterMenuProps",
+      "FilterMenu"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-filter-menu-clean"
+    ]
+  },
+  {
+    "file": "b3196918eb_demo.clean-BblIZsNZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b39cc6d599_demo-xP3Zlve2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b438685752_demo-Cqs4NNzb.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b49ed780d0_component.clean-C0A8Drc3.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-command-menu-clean"
+    ]
+  },
+  {
+    "file": "b4ec5723a7_demo-BpX_rAfy.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b511ecfd51_demo-hAh4KTsI.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b54bc89cb4_demo-CzHqDxM2.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b568440b7b_component.clean-57kGJSHr.js",
+    "status": "included",
+    "component": "Badge",
+    "exports": [
+      "HugeIcon",
+      "BadgeTone",
+      "BadgeProps",
+      "Badge"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-badge-clean"
+    ]
+  },
+  {
+    "file": "b623d3a7fa_demo-CVKU8Uzh.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b62679bc99_demo.clean-B335XCiQ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b6343cc685_demo-DbspVeiE.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b65bbcc326_demo-KABZR-B7.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b712dc5e0b_demo-FSCghp2E.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b762196b3b_demo.clean-zPEomtxH.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b792074463_demo.clean-0QK8PpH2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b79b14a02b_demo.clean-BQdwE-5Y.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b7c3705a0a_component.clean-V8H2MOIJ.js",
+    "status": "included",
+    "component": "OtpInput",
+    "exports": [
+      "OtpStatus",
+      "OtpInputProps",
+      "OtpInput"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-otp-input-clean"
+    ]
+  },
+  {
+    "file": "b7ed567ca3_demo-BABw5NIJ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b7f385a8f0_demo-DxrwyrfV.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b8ad4b1f00_demo-Be3B1cuN.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b8d799bf6a_demo-wEd_s2-6.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b90e3959bd_demo.clean-DijU78C9.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b91c4c17a9_demo-BG37whpB.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b92d4b68c5_demo-DUY9yGpX.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "b9ca447d75_demo-Da_IDGE8.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ba1423ad1c_demo-8MfoMg0L.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ba3e07af56_demo.clean-Dw54vmBn.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ba528d14c2_component-DNjL8724.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": []
+  },
+  {
+    "file": "ba8c8cec7d_demo.clean-DoGWUXk2.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bb25e2dd86_demo.clean-CqAuZVMU.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bbc5a88367_demo.clean-BRsAlw8A.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bbc9bf1b3f_demo-CSeXopaI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bc16e31616_demo-DUDAZG_X.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bce5b22350_demo.clean-BAVJxvFF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bd5d454fc7_component.clean-C82P2V1U.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-time-split-clean"
+    ]
+  },
+  {
+    "file": "bd5f01ab72_demo-BXkAoDG9.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "bdca2c860d_demo-B1l6fsEi.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "be003ebb17_component.clean-CvjGBJT7.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-agent-inbox-clean"
+    ]
+  },
+  {
+    "file": "be1e8f0916_demo-CfhKsmAj.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c05bb9d5ff_demo.clean-Cj3SBjCF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c07071b24d_demo-CJOZI6uO.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c0b8fcb3ad_demo-DZ_eg3TU.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c141dcc19c_demo-4wNFkWCx.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c1555c22df_demo.clean-Dmxp2Yem.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c1c156649b_demo-DpqpRt1B.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c1f8b94b67_component.clean-DBIyQLs5.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Checkbox. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "c2758eca9e_demo-qzsEhGDK.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c2e4d70040_demo-CxAaoTv0.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c2fa07b8e0_demo-C7Ve7tT9.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c348c84c75_demo-DHCrCWUw.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c3bd4f17d4_component.clean-C-ttspsv.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: SegmentedControl. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "c3db05f5e9_component.clean-Ckjr_jhW.js",
+    "status": "included",
+    "component": "TestimonialWall",
+    "exports": [
+      "Testimonial",
+      "TestimonialWallProps",
+      "TestimonialWall"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-testimonial-wall-clean"
+    ]
+  },
+  {
+    "file": "c3f550a879_demo-BUmj0pwJ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c650b92fbc_demo.clean-Ob9mVr79.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c670c9a63c_demo.clean-CBgUQ0SG.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c6fad760ed_demo-D1wMgIOh.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c6fda4e740_demo.clean-CU_MjLej.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c79476fcb3_component.clean-DGTVaxCz.js",
+    "status": "included",
+    "component": "IconButton",
+    "exports": [
+      "HugeIcon",
+      "IconButtonProps",
+      "IconButton"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-icon-button-clean"
+    ]
+  },
+  {
+    "file": "c7b2f81944_demo-DVKJvdEh.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c7fe663086_demo.clean-DwuA4mWL.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c89b54bf76_demo.clean-aML84I0s.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c92b544f0f_demo-DbWjDQxV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c935df6c1e_demo-UKD1ftz8.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "c93d258bf6_component.clean-Bv7kOH6j.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-computer-use-clean"
+    ]
+  },
+  {
+    "file": "ca17359a26_demo.clean-CGCPW227.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cb258fddfc_demo.clean-mj4MwGVK.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cc2f36ea63_demo.clean-icObDXJc.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cc6ca75b29_demo-CCXr7boQ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cc7c7d4f6d_component.clean-kJDVOduR.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: CodeBlock. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "cca0abfac6_demo-BB5ju3GH.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cd6e5a4ea4_demo.clean-BFdoUKH8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cefb23954d_demo-IdD6RXsr.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "cfa9901610_demo-BsNLXvix.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d07bd421f3_demo-CaE_vOfM.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d114fe52f8_demo-DbX9tDU_.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d14ffbf88d_component.clean-CH-liNuU.js",
+    "status": "included",
+    "component": "ToggleGroup",
+    "exports": [
+      "ToggleGroupItem",
+      "ToggleGroupProps",
+      "ToggleGroup"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-toggle-group-clean"
+    ]
+  },
+  {
+    "file": "d24a5c2dee_demo-p14qwJZ7.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d368c9ac78_component-DmIFsdg6.js",
+    "status": "included",
+    "component": "GhostedChat",
+    "exports": [
+      "GhostedChatProps",
+      "GhostedChat"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-ghosted-chat"
+    ]
+  },
+  {
+    "file": "d369d1a928_demo.clean-CgZwRaxW.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d38f11abe5_demo.clean-BbzIey38.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d428bbadd6_demo.clean-B_Y-iQuY.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d48182cd51_demo-CAnGAwpo.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d5a1d42d98_component-BA2VwGBj.js",
+    "status": "included",
+    "component": "TeamInvite",
+    "exports": [
+      "TeamInviteAvatar",
+      "TeamInviteProps",
+      "TeamInvite"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-team-invite"
+    ]
+  },
+  {
+    "file": "d5d5c04e4c_component-DOKJX79R.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-app-shell",
+      "ui-app-shell-artifacts",
+      "ui-app-shell-artifacts",
+      "ui-app-shell-workspace"
+    ]
+  },
+  {
+    "file": "d6220eb3d9_component.clean-Cjk-3W9c.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-thinking-state-clean"
+    ]
+  },
+  {
+    "file": "d6833eb499_demo-DVFmYN4e.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d6a02b0929_demo-Cfc7ZSNK.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d6aadf6767_demo-D8k_s6bY.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d6ca2bb83a_demo.clean-Ikbcozxt.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d6dd3df349_component-DWzIfzPh.js",
+    "status": "included",
+    "component": "Skeleton",
+    "exports": [
+      "SkeletonProps",
+      "ShimmerTextProps",
+      "Skeleton",
+      "ShimmerText"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-shimmer-loader"
+    ]
+  },
+  {
+    "file": "d704d62f25_component.clean-BNMR7RSt.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: ToolCallCard. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "d707fa30ed_demo.clean-CFHLzQO4.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d750d96540_component.clean-M-CLgxXu.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-workflow-run-timeline-clean"
+    ]
+  },
+  {
+    "file": "d76b8d0e6d_demo-DX4pkqyO.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d77ec337b6_demo-DYmo-8iu.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d7bd4dd35f_demo-qHs5QTOL.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d7c32e6fd9_component.clean-D7nTFqzw.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-run-transit-clean"
+    ]
+  },
+  {
+    "file": "d8c5207a8a_demo-43cus7LW.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "d94ab7a046_component.clean-DN0VBf2b.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-tool-activity-clean"
+    ]
+  },
+  {
+    "file": "da0c7dbd53_demo.clean-Cfaw_vgI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "da0fe8a146_demo-Cv7QPUdd.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "da3cd3de20_demo.clean-DPNwwhY6.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "daba5d8f31_demo-PF2E2YhA.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dac771a383_demo.clean-Bimzgeme.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dada366708_demo-pIb6RL9R.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "db1ecc6387_demo-C7lGzSvq.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "db29fb4867_demo.clean-Ba0_pRD_.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dbb8727043_component-WEwHkvy1.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: IntegrationGrid. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "dc5d7cfb10_demo.clean-YCX85hGs.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dca5a41a96_demo-nxuG405x.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dd759fd00c_demo-CatyaOZF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dd85c8349a_demo-CAnavOmF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "dd9c521a3c_component-y0-nOrTH.js",
+    "status": "included",
+    "component": "NumberTicker",
+    "exports": [
+      "NumberTickerProps",
+      "NumberTicker"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-number-ticker"
+    ]
+  },
+  {
+    "file": "ddda14de7b_component-BE1e5ouD.js",
+    "status": "included",
+    "component": "LogoCluster",
+    "exports": [
+      "ClusterLogo",
+      "LogoClusterProps",
+      "LogoCluster"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-logo-cluster"
+    ]
+  },
+  {
+    "file": "dde98caf65_demo.clean-5GXu13sW.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ded4cb768f_component.clean-DgX8qDXE.js",
+    "status": "included",
+    "component": "FormField",
+    "exports": [
+      "FormFieldControlProps",
+      "FormFieldProps",
+      "FormField"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-form-field-clean"
+    ]
+  },
+  {
+    "file": "df846aad5f_component.clean-BsoWxbwP.js",
+    "status": "included",
+    "component": "DatePicker",
+    "exports": [
+      "DatePickerProps",
+      "DatePicker"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-date-picker-clean"
+    ]
+  },
+  {
+    "file": "e0756f9a5a_demo.clean-85DphDe1.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e0cebb6dbc_demo-CRwgFhLd.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e16f0cae64_demo-PCJaC8ly.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e21cbcb45d_demo-CRVtp566.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e29b9bd5e2_demo.clean-BkF0DNix.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e2ccd639d7_demo-D_Mu_FWG.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e34f70a9c7_demo.clean-Dxg_91Ql.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e36a8b82d9_demo.clean-Cf642Ucv.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e377327152_component.clean-DEur69fm.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: Button. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "e388bbcfaa_demo-B0lMk8wd.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e38dc0643b_component.clean-DyDgCb6T.js",
+    "status": "included",
+    "component": "DropdownMenu",
+    "exports": [
+      "HugeIcon",
+      "DropdownMenuItem",
+      "DropdownMenuTriggerProps",
+      "DropdownMenuProps",
+      "DropdownMenu"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-dropdown-menu-clean"
+    ]
+  },
+  {
+    "file": "e3bc83ae85_demo-DNEZDvDD.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e4112d599b_demo-CNlKX9MA.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e47125e711_component.clean-aXMUY31A.js",
+    "status": "included",
+    "component": "Pagination",
+    "exports": [
+      "PaginationProps",
+      "Pagination"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-pagination-clean"
+    ]
+  },
+  {
+    "file": "e5af694cd3_demo-C3vZa7DM.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e5c20da402_demo.clean-DuaIKN58.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e5d2abcd05_demo.clean-vF3BPzvb.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e5f99d9c2a_demo.clean-BkdjO055.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e63aaaf75e_demo-DVn52RVo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e63f96c932_demo-CPGvV7yx.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e6751f3f5c_component.clean-ZxDMk_3R.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: ContextMenu. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "e6f849634e_demo.clean-DzBG8tlx.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e717f25f95_component.clean-CKS12owO.js",
+    "status": "included",
+    "component": "LogoMarquee",
+    "exports": [
+      "MarqueeLogo",
+      "LogoMarqueeProps",
+      "LogoMarquee"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-logo-marquee-clean"
+    ]
+  },
+  {
+    "file": "e767dc6cf5_demo-5fpKAdvp.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e82136845e_demo-CrwLSmie.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e88125abc1_demo.clean-S-LCjHjs.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e8ca19f364_demo-CDbztSOv.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e98c269a22_demo-CqdPTUX8.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "e9a70149f2_component.clean-BfuQo_-y.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: EmptyState. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "e9f4f51028_demo.clean-MuuCT8as.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "eabd6d3e2e_demo-Cor9r3Th.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "eb4017cf18_demo-D1anPgWo.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "eb95f7226b_demo.clean-BJH90R9w.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ebc8607a06_component.clean-fEA-wDyB.js",
+    "status": "included",
+    "component": "EmptyState",
+    "exports": [
+      "HugeIcon",
+      "EmptyStateProps",
+      "EmptyState"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-empty-state-clean"
+    ]
+  },
+  {
+    "file": "ebf06d708f_demo-QAsN8fjV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ec4809d7b1_demo-Dq81QzeF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ed4c8d798c_demo-MXjIQshC.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "edb8706dfa_demo-B4o5Ba5U.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ef0b441160_demo-8f0EfeYq.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ef202c047d_demo-D7HLFaSQ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ef2f3ba0cb_demo-DPQ4bAMf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ef754bd475_demo-CjdkwomL.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "efb102b73a_demo-DmiZQlRZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "efe9abf2ad_demo-BPgJiPvd.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f063343e5d_demo.clean-B93U20fC.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f0696901ae_demo-CE3arB5M.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f071cc652f_demo-Ep1F_JOq.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f0b6ac3593_demo.clean-B1BNeWcu.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f0f9fcbce0_component-K8ALpI6h.js",
+    "status": "included",
+    "component": "RegionDach",
+    "exports": [
+      "Region",
+      "RegionDachProps",
+      "RegionDach"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-region-dach"
+    ]
+  },
+  {
+    "file": "f0fa966a34_demo-OXL0d2sZ.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f0fd7de6e6_demo-D3V8sr_3.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f1029297d3_demo-Dn6GavXm.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f17c96c323_demo-D2NdG1Op.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f17f9fff49_demo.clean-DQG4Q6Is.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f1d2ad7167_demo.clean-CvMsWE4L.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f284be677d_demo-BFSkegM0.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f293b2ee02_demo-DrKgc0mV.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f3673192be_demo.clean-BLXghsKd.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f37b0fd09c_demo-Bj4qMehK.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f3cdc6c6bb_demo-Cwdm4ytX.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f3f85d098d_demo-CwugWQC6.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f5a6e54dba_demo.clean-wkh1Cz07.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f606131ed3_demo.clean-c6StDqjR.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f60aed2c5f_demo-CeiAn7CM.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f628ebc854_demo-Di_7AkW9.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f646985451_demo.clean-y7J_FAFb.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f68944523b_demo.clean-CkV8kceF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f73124dfc3_demo-_OyPWMSH.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f781eb9676_demo-BTfB4k9k.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f78afe6162_demo-CjlY11G3.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f790461b55_demo-Bd8TQevV.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f8561d6c99_demo.clean-BCPqzsri.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f8dcaf2b64_demo-DmFKo-6Z.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f92674f874_component-DyRpp10P.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-screen-onboarding-ready"
+    ]
+  },
+  {
+    "file": "f9516cc5d7_demo-CofA4xge.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f962209504_demo.clean-DMfQzMhI.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "f9feb8dcd4_demo.clean-CO73jld7.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fa050e87d7_component.clean-Bza_kxmy.js",
+    "status": "supporting",
+    "reason": "Compiled counterpart identified by shared style IDs: TagInput. Editable source is included; this is not a separate component."
+  },
+  {
+    "file": "fa194455b8_component.clean-tDsirZcr.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-source-map-clean"
+    ]
+  },
+  {
+    "file": "fad9121485_demo.clean-C2WJtEyh.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fb5036d4ea_demo-CHxHjtGF.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fb6fa629a1_demo-BT26IZiJ.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fc2ab50107_demo-Ye53Zfy1.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fc6de13716_demo-CEc8RzYc.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fc81b01a07_demo.clean-C_Bk1pMF.js",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fc81fd3cbb_component.clean-BHRStZd1.js",
+    "status": "included",
+    "component": "SkeletonClean",
+    "exports": [
+      "SkeletonProps",
+      "Skeleton",
+      "LoadingProps",
+      "Loading"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-skeleton-clean",
+      "ui-skeleton-clean"
+    ]
+  },
+  {
+    "file": "fc938ced06_component.clean-B6HEtDtE.js",
+    "status": "included",
+    "component": "ToolCallCard",
+    "exports": [
+      "ToolCallStatus",
+      "ToolCallCardProps",
+      "ToolCallGroupProps",
+      "ToolCallCard",
+      "ToolCallGroup"
+    ],
+    "imports": [
+      "react"
+    ],
+    "styleIds": [
+      "ui-tool-call-clean",
+      "ui-tool-call-clean"
+    ]
+  },
+  {
+    "file": "fd8c6e8302_demo-CWncpXCS.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "fdec76cd80_component.clean-BqsbAWSF.js",
+    "status": "blocked",
+    "reason": "No embedded TSX source; compiled module imports unavailable original runtime chunks. Obtain editable source before adding to the typed library.",
+    "styleIds": [
+      "ui-kpi-chart-clean"
+    ]
+  },
+  {
+    "file": "fdfdeffcac_demo-D6udV7eY.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ff535eec00_demo-216Xdj1g.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  },
+  {
+    "file": "ff8f1b5dfa_demo-BtJ5ReLf.css",
+    "status": "supporting",
+    "reason": "Downloaded demo or stylesheet; retained as reference."
+  }
+]

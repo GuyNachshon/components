@@ -1,0 +1,1 @@
+{"name":"components-react-fixture","private":true,"type":"module","scripts":{"build":"vite build"},"dependencies":{"@guynachshon/components":"file:../../guynachshon-components-0.1.0.tgz","react":"^19.3.1","react-dom":"^19.3.1","vite":"^8.4.4"}}
