@@ -13,3 +13,5 @@ fixtures/*/dist/
 .test-examples-*/
 components/
 main.py
+.DS_Store
+artifacts/
