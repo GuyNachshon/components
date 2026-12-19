@@ -1,6 +1,5 @@
 import { Component, lazy, Suspense, useEffect, useRef, useState, type ComponentType, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Badge } from '@guynachshon/components/Badge';
 import { Button } from '@guynachshon/components/Button';
 import { CodeBlock } from '@guynachshon/components/CodeBlock';
 import { EmptyState } from '@guynachshon/components/EmptyState';
@@ -12,10 +11,11 @@ import { Switch } from '@guynachshon/components/Switch';
 import { TextField } from '@guynachshon/components/TextField';
 import { Tooltip } from '@guynachshon/components/Tooltip';
 import inventory from '../docs/inventory.json';
+import descriptions from '../scripts/component-descriptions.json';
 import visualAudit from '../docs/visual-audit.json';
 import { PreviewAppearance } from './appearance';
 import { usePreviewTokens } from './preview-tokens';
-import { blurbs, groupOf, groups, inline, previewWidth, type Group } from './catalog';
+import { blurbs, groupOf, groups, inline, previewWidth } from './catalog';
 import './style.css';
 
 const files = import.meta.glob<{ default: ComponentType }>('./examples/*.tsx');
@@ -34,7 +34,6 @@ class PreviewBoundary extends Component<{ children: ReactNode }, { error: string
 function App() {
   const [selected, setSelected] = useState(() => nameFromHash() ?? 'Button');
   const [query, setQuery] = useState('');
-  const [group, setGroup] = useState<Group | 'All'>('All');
   const [revision, setRevision] = useState(0);
   const [copyStatus, setCopyStatus] = useState('');
   const [motion, setMotion] = useState(true);
@@ -65,7 +64,7 @@ function App() {
     if (viewport && item) viewport.scrollTop += item.getBoundingClientRect().top - viewport.getBoundingClientRect().top - viewport.clientHeight / 2;
   }, [selected]);
 
-  const shown = names.filter(name => (group === 'All' || groupOf(name) === group) && title(name).toLowerCase().includes(query.trim().toLowerCase()));
+  const shown = names.filter(name => title(name).toLowerCase().includes(query.trim().toLowerCase()));
   const Preview = examples[selected];
   const raw = sources[`./examples/${selected}.tsx`] ?? '';
   const usesAppearance = raw.includes('usePreviewAppearance()');
@@ -82,13 +81,16 @@ function App() {
     <aside className="sidebar">
       <a className="brand" href="#Button" onClick={() => select('Button')}><span className="brand-mark" aria-hidden="true">oz</span><span>Components<small>OZ Labs · {names.length} for React 19</small></span></a>
       <TextField ref={searchRef} type="search" size="sm" aria-label="Search components" placeholder="Search components…" value={query} onChange={event => setQuery(event.target.value)} suffix={<Kbd keys="/" size="sm" />} />
-      <nav className="groups" aria-label="Groups">
-        {(['All', ...groups] as const).map(item => <button key={item} aria-pressed={group === item} onClick={() => setGroup(item)}>{item === 'All' ? 'All components' : item}<span>{item === 'All' ? names.length : names.filter(name => groupOf(name) === item).length}</span></button>)}
-      </nav>
-      <ScrollArea className="list" type="hover" fade viewportRef={listRef}>
+      <ScrollArea className="list" type="hover" viewportRef={listRef}>
         <nav className="components" aria-label="Components">
-          {shown.map(name => <button key={name} aria-current={selected === name ? 'page' : undefined} onClick={() => select(name)}>{title(name)}</button>)}
-          {!shown.length && <EmptyState bare title="No matches." text="Try a different name or group." />}
+          {groups.map(item => {
+            const inGroup = shown.filter(name => groupOf(name) === item);
+            return !!inGroup.length && <div key={item} className="group">
+              <h2>{item}<span>{inGroup.length}</span></h2>
+              {inGroup.map(name => <button key={name} aria-current={selected === name ? 'page' : undefined} onClick={() => select(name)}>{title(name)}</button>)}
+            </div>;
+          })}
+          {!shown.length && <EmptyState bare title="No matches." text="Try a different name." />}
         </nav>
       </ScrollArea>
     </aside>
@@ -97,25 +99,26 @@ function App() {
       <div className="page">
         <header className="page-head">
           <p className="crumb">{groupOf(selected)} <span aria-hidden="true">/</span> {title(selected)}</p>
-          <div className="title-row"><h1>{title(selected)}</h1><Badge>{groupOf(selected)}</Badge></div>
-          <p className="intro">{blurbs[groupOf(selected)]}</p>
+          <h1>{title(selected)}</h1>
+          <p className="intro">{(descriptions as Record<string, string>)[selected] ?? blurbs[groupOf(selected)]}</p>
+          <code className="import">import {'{'} {selected} {'}'} from "@guynachshon/components/{selected}"</code>
         </header>
 
         <section className="card preview" aria-label="Live example">
           <div className="card-bar">
-            <span className="live"><i aria-hidden="true" /> Live preview</span>
+            <span>Preview</span>
             <div className="bar-actions">
               {usesAppearance && <Switch size="sm" label="Motion" checked={motion} onChange={event => setMotion(event.target.checked)} />}
               <Tooltip content="Reset example"><IconButton label="Reset example" size="sm" icon={<span aria-hidden="true">↻</span>} onClick={() => setRevision(revision + 1)} /></Tooltip>
             </div>
           </div>
-          <div className="stage">
+          <div className="stage" data-inline={inline.has(selected) || undefined}>
             <div ref={previewRef} className="example-content" data-inline={inline.has(selected) || undefined} style={width ? { maxWidth: width } : undefined} data-example={selected}>
               <PreviewBoundary key={`${selected}-${revision}`}><Suspense fallback={<p role="status">Loading example…</p>}><PreviewAppearance value={{ motion }}><Preview /></PreviewAppearance></Suspense></PreviewBoundary>
             </div>
           </div>
           {!!variables.length && <details className="tokens">
-            <summary>Customize source variables <span>{variables.length}</span></summary>
+            <summary>Customize variables <span>{variables.length}</span></summary>
             <div className="token-form">
               <Select size="sm" label="Design variable" placeholder="Choose a CSS variable" value={tokenName} onChange={setTokenName} options={variables.map(name => ({ value: name, label: name }))} />
               <TextField size="sm" label="Variable value" placeholder="#6478ed or 14px" value={tokenValue} onChange={event => setTokenValue(event.target.value)} />

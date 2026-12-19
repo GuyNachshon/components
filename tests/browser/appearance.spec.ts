@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('original tokens work without changing the source and the orbit renders SVG marks', async ({ page }) => {
   await page.goto('/#Button');
-  await page.getByText('Customize source variables', { exact: false }).click();
+  await page.getByText('Customize variables', { exact: false }).click();
   await page.getByRole('combobox', { name: 'Design variable' }).click();
   await page.getByRole('option', { name: '--oz-radius', exact: true }).click();
   await page.getByLabel('Variable value').fill('18px');

@@ -1,4 +1,4 @@
-/* Gallery chrome. Same identity as the library (src/ui-kit.ts): --oz-* tokens, 14px cards, hairline shadows, black primary. */
+/* Gallery chrome, in the library's own system (skill/DESIGN.md): --oz-* tokens, 10px cards, hairline shadows, black primary. */
 :root {
   --ink: var(--oz-ink, rgba(0, 0, 0, .88));
   --muted: var(--oz-muted, rgba(0, 0, 0, .61));
@@ -29,35 +29,39 @@ body { margin: 0 }
 .brand { display: flex; align-items: center; gap: 10px; padding: 0 6px 4px; color: var(--ink); text-decoration: none; font-weight: 500 }
 .brand small { display: block; color: var(--faint); font-size: 11px; font-weight: 400; line-height: 14px }
 .brand-mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--oz-primary, #000); color: var(--oz-on-primary, #fcfcfc); font-size: 15px; letter-spacing: -1px }
-.groups { display: grid; gap: 1px }
-.groups button, .components button { display: flex; align-items: center; justify-content: space-between; width: 100%; height: 28px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--muted); text-align: left; transition: background-color 160ms ease }
-.groups button span { font-size: 11px; color: var(--faint); font-variant-numeric: tabular-nums }
-:is(.groups, .components) button:hover { background: var(--subtle) }
-.groups button[aria-pressed=true] { background: var(--wash); color: var(--ink); font-weight: 500 }
-.list { flex: 1; min-height: 0; margin: 0 -6px; border-top: .5px solid var(--border) }
-.components { display: grid; gap: 1px; padding: 10px 6px 20px }
+.components button { display: flex; align-items: center; width: 100%; height: 28px; padding: 0 8px; border: 0; border-radius: 7px; background: none; color: var(--muted); text-align: left; transition: background-color 160ms ease }
+.components button:hover { background: var(--subtle) }
+.list { flex: 1; min-height: 0; margin: 0 -6px }
+.components { display: grid; gap: 16px; padding: 2px 6px 24px }
+.group { display: grid; gap: 1px }
+.group h2 { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; margin: 0 0 4px; padding: 4px 8px; background: #f7f7f8; font-size: 11px; line-height: 16px; font-weight: 500; color: var(--faint) }
+.group h2 span { font-weight: 400; font-variant-numeric: tabular-nums }
 .components button[aria-current] { background: #fff; color: var(--ink); font-weight: 500; box-shadow: var(--card) }
 
 /* Page */
 .page { max-width: 960px; margin: 0 auto; padding: 40px 44px 0 }
 .crumb { margin: 0 0 14px; font-size: 12px; color: var(--faint) }
 .crumb span { padding: 0 6px }
-.title-row { display: flex; align-items: center; gap: 12px }
-.title-row h1 { margin: 0; color: var(--ink); font-size: 28px; line-height: 34px; font-weight: 500; letter-spacing: -.6px }
-.intro { margin: 8px 0 28px; max-width: 560px }
+.page-head h1 { margin: 0; color: var(--ink); font-size: 24px; line-height: 30px; font-weight: 500; letter-spacing: -.4px }
+.intro { margin: 6px 0 12px; max-width: 600px; font-size: 14px; line-height: 22px }
+.import { display: inline-block; margin-bottom: 28px; padding: 3px 8px; border-radius: 5px; background: var(--subtle); color: var(--ink); font: 12px/18px ui-monospace, "SF Mono", Menlo, monospace }
 
-.card { border-radius: var(--oz-radius-lg, 14px); background: var(--oz-surface, #fff); box-shadow: var(--card) }
-.card-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 44px; padding: 0 8px 0 16px; border-bottom: .5px solid var(--border); font-size: 12px }
-.live { display: flex; align-items: center; gap: 8px }
-.live i { width: 6px; height: 6px; border-radius: 50%; background: #2f7a52 }
+.card { border-radius: var(--oz-radius-lg, 10px); background: var(--oz-surface, #fff); box-shadow: var(--card) }
+.card-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 40px; padding: 0 8px 0 14px; border-bottom: .5px solid var(--border); font-size: 12px; color: var(--faint) }
 .bar-actions { display: flex; align-items: center; gap: 12px }
-.stage { display: grid; place-items: center; min-height: 420px; padding: 48px 36px; overflow: hidden; background: #fbfbfc }
+.stage { display: grid; place-items: center; min-height: 320px; padding: 40px 32px; overflow: hidden; border-radius: 0 0 var(--oz-radius-lg, 10px) var(--oz-radius-lg, 10px); background: #fbfbfc }
+.stage[data-inline] { min-height: 120px }
+.card-bar + .stage:not(:last-child) { border-radius: 0 }
 .example-content { display: block; width: 100%; max-width: 620px; min-width: 0; color: #171717; overflow-wrap: anywhere; font: 16px/normal Inter, ui-sans-serif, system-ui, -apple-system, sans-serif } /* Browser defaults, so components that inherit text size render as they would in an unstyled app. */
 .example-content > * { margin-inline: auto }
 .example-content[data-inline] { width: auto }
 
 .tokens { padding: 12px 16px; border-top: .5px solid var(--border); font-size: 12px }
-.tokens summary { cursor: pointer; width: fit-content }
+.tokens summary { display: flex; align-items: center; gap: 6px; width: fit-content; cursor: pointer; list-style: none; color: var(--muted) }
+.tokens summary::-webkit-details-marker { display: none }
+.tokens summary::before { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg); transition: transform 160ms ease }
+.tokens[open] summary::before { transform: rotate(45deg) }
+.tokens summary:hover { color: var(--ink) }
 .tokens summary span, .exports h2 span { margin-left: 6px; color: var(--faint); font-variant-numeric: tabular-nums }
 .token-form { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto auto; align-items: end; gap: 8px; padding-top: 12px }
 .tokens p { margin: 10px 0 0 }
@@ -81,12 +85,9 @@ body { margin: 0 }
 @media (max-width: 600px) {
   .shell { display: block }
   .sidebar { position: relative; height: auto; padding: 16px; border-right: 0; border-bottom: .5px solid var(--border) }
-  .groups { display: flex; overflow-x: auto; scrollbar-width: none }
-  .groups button { width: auto; flex: none; gap: 6px; white-space: nowrap }
   .list { flex: none; max-height: 160px }
   .page { padding: 24px 16px 0 }
-  .title-row h1 { font-size: 24px; line-height: 30px }
-  .stage { min-height: 320px; padding: 28px 12px }
+  .stage { min-height: 240px; padding: 28px 12px }
   .token-form { grid-template-columns: minmax(0, 1fr) }
   .foot { flex-direction: column; gap: 4px }
 }
