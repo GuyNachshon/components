@@ -27,7 +27,10 @@ An animated agent card showing name, model, tools, task, running or done status,
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import { InspectAgentCard, type InspectAgentCardAgent } from '@guynachshon/components/InspectAgentCard';
+import {
+  InspectAgentCard,
+  type InspectAgentCardAgent,
+} from '@guynachshon/components/InspectAgentCard';
 
 const main: InspectAgentCardAgent = {
   name: 'Coder',

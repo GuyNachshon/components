@@ -37,10 +37,10 @@ A numeric field with minus and plus buttons, arrow and page keys, optional unit,
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { NumberInput } from '@guynachshon/components/NumberInput';
 
 export default function Example() {
-  return (<NumberInput label="Team size" defaultValue={5} min={1} max={100} />);
+  return <NumberInput label="Team size" defaultValue={5} min={1} max={100} />;
 }
 ```

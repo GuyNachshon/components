@@ -24,10 +24,10 @@ A clean-style gray placeholder shape for text, an avatar or a button while data 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Skeleton } from '@guynachshon/components/SkeletonClean';
 
 export default function Example() {
-  return (<Skeleton height={12} width="80%" />);
+  return <Skeleton height={12} width="80%" />;
 }
 ```

@@ -25,12 +25,21 @@ A square icon-only button in ghost, secondary, or primary styles, with optional 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { useState } from 'react';
 import { IconButton } from '@guynachshon/components/IconButton';
 
 export default function Example() {
   const [count, setCount] = useState(0);
-  return (<><IconButton label="Add item" onClick={() => setCount(count + 1)} icon={<span aria-hidden="true">+</span>} /><output>{count} items added</output></>);
+  return (
+    <>
+      <IconButton
+        label="Add item"
+        onClick={() => setCount(count + 1)}
+        icon={<span aria-hidden="true">+</span>}
+      />
+      <output>{count} items added</output>
+    </>
+  );
 }
 ```

@@ -33,10 +33,18 @@ A control for choosing one of two to six options with a sliding indicator, in bu
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { SegmentedControl } from '@guynachshon/components/SegmentedControl';
 
 export default function Example() {
-  return (<SegmentedControl aria-label="View" options={[{value: 'list', label: 'List'}, {value: 'board', label: 'Board'}]} />);
+  return (
+    <SegmentedControl
+      aria-label="View"
+      options={[
+        { value: 'list', label: 'List' },
+        { value: 'board', label: 'Board' },
+      ]}
+    />
+  );
 }
 ```

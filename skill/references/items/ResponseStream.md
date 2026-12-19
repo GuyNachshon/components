@@ -39,6 +39,25 @@ A streaming model response with stop, continue, retry and copy controls, queued 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import {useState} from 'react';import {ResponseStream,type ResponseStreamProps} from '@guynachshon/components/ResponseStream';
-export default function Example(){const[status,setStatus]=useState<ResponseStreamProps['status']>('streaming');const [copied,setCopied]=useState('');return <><ResponseStream text="Review the project brief, then prepare the draft for your approval." status={status} onStop={()=>setStatus('stopped')} onContinue={()=>setStatus('streaming')} onDismiss={()=>setStatus('done')} onCopy={text=>setCopied(text)} onRegenerate={()=>setStatus('streaming')}/><button onClick={()=>setStatus('done')}>Complete example response</button><output aria-label="Copied example text">{copied}</output></>}
+import { useState } from 'react';
+import { ResponseStream, type ResponseStreamProps } from '@guynachshon/components/ResponseStream';
+export default function Example() {
+  const [status, setStatus] = useState<ResponseStreamProps['status']>('streaming');
+  const [copied, setCopied] = useState('');
+  return (
+    <>
+      <ResponseStream
+        text="Review the project brief, then prepare the draft for your approval."
+        status={status}
+        onStop={() => setStatus('stopped')}
+        onContinue={() => setStatus('streaming')}
+        onDismiss={() => setStatus('done')}
+        onCopy={(text) => setCopied(text)}
+        onRegenerate={() => setStatus('streaming')}
+      />
+      <button onClick={() => setStatus('done')}>Complete example response</button>
+      <output aria-label="Copied example text">{copied}</output>
+    </>
+  );
+}
 ```

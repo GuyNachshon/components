@@ -27,7 +27,18 @@ A small illustration of three unanswered outgoing messages, the last marked Read
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { GhostedChat } from '@guynachshon/components/GhostedChat';
-export default function Example() { return <GhostedChat messages={['Hello team', 'Any feedback on the latest draft?', 'Let me know when you have a moment.']} reply="Thanks!" />; }
+export default function Example() {
+  return (
+    <GhostedChat
+      messages={[
+        'Hello team',
+        'Any feedback on the latest draft?',
+        'Let me know when you have a moment.',
+      ]}
+      reply="Thanks!"
+    />
+  );
+}
 ```

@@ -29,10 +29,10 @@ A round picture of a person that falls back to initials on a soft color, with wo
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Avatar } from '@guynachshon/components/Avatar';
 
 export default function Example() {
-  return (<Avatar name="Alex Morgan" size={40} status="online" />);
+  return <Avatar name="Alex Morgan" size={40} status="online" />;
 }
 ```

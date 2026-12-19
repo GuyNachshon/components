@@ -26,10 +26,10 @@ A decorative bright colored cloud with a white edge glow and eyes that float, bl
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { GlowCloud } from '@guynachshon/components/GlowCloud';
 
 export default function Example() {
-  return (<GlowCloud />);
+  return <GlowCloud />;
 }
 ```

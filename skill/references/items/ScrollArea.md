@@ -26,10 +26,16 @@ A scrollable box with a slim custom scrollbar that appears on hover or scroll, a
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ScrollArea } from '@guynachshon/components/ScrollArea';
 
 export default function Example() {
-  return (<ScrollArea style={{height: 200}}>{Array.from({length: 20}, (_, i) => <p key={i}>Activity {i + 1} · Project updated</p>)}</ScrollArea>);
+  return (
+    <ScrollArea style={{ height: 200 }}>
+      {Array.from({ length: 20 }, (_, i) => (
+        <p key={i}>Activity {i + 1} · Project updated</p>
+      ))}
+    </ScrollArea>
+  );
 }
 ```

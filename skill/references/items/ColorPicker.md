@@ -34,10 +34,10 @@ A swatch button that opens a color card with a saturation area, hue and opacity 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ColorPicker } from '@guynachshon/components/ColorPicker';
 
 export default function Example() {
-  return (<ColorPicker label="Accent color" defaultValue="#227a65" />);
+  return <ColorPicker label="Accent color" defaultValue="#227a65" />;
 }
 ```

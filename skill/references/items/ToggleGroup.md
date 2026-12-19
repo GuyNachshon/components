@@ -32,10 +32,18 @@ A row of toggle buttons where several or at most one can be on, shown as chips o
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ToggleGroup } from '@guynachshon/components/ToggleGroup';
 
 export default function Example() {
-  return (<ToggleGroup aria-label="Text style" items={[{value: 'bold', label: 'Bold'}, {value: 'italic', label: 'Italic'}]} />);
+  return (
+    <ToggleGroup
+      aria-label="Text style"
+      items={[
+        { value: 'bold', label: 'Bold' },
+        { value: 'italic', label: 'Italic' },
+      ]}
+    />
+  );
 }
 ```

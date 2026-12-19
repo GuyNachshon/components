@@ -1,4 +1,4 @@
-import {InspectComposer} from '@guynachshon/components/InspectComposer';
+import { InspectComposer } from '@guynachshon/components/InspectComposer';
 
 export default function InspectComposerExample() {
   return (

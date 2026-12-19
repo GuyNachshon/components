@@ -23,10 +23,10 @@ A decorative illustration of a frosted folder on its side; on hover the pocket s
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { SideFolder } from '@guynachshon/components/SideFolder';
 
 export default function Example() {
-  return (<SideFolder />);
+  return <SideFolder />;
 }
 ```

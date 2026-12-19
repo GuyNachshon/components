@@ -23,10 +23,10 @@ Avatars that overlap, each cut out of the one before by a ring in the background
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Avatar } from '@guynachshon/components/Avatar';
 
 export default function Example() {
-  return (<Avatar name="Alex Morgan" size={40} status="online" />);
+  return <Avatar name="Alex Morgan" size={40} status="online" />;
 }
 ```

@@ -26,9 +26,11 @@ A glass AI prompt field above a glass keyboard whose keys light up as you type, 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import {GlowKeyboard} from '@guynachshon/components/GlowKeyboard';
+import { GlowKeyboard } from '@guynachshon/components/GlowKeyboard';
 
 export default function GlowKeyboardExample() {
-  return <GlowKeyboard placeholder="Ask about your project" onSubmit={value => console.log(value)} />;
+  return (
+    <GlowKeyboard placeholder="Ask about your project" onSubmit={(value) => console.log(value)} />
+  );
 }
 ```

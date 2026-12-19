@@ -30,12 +30,12 @@ A pager showing the visible range of total rows, previous and next buttons, page
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { useState } from 'react';
 import { Pagination } from '@guynachshon/components/Pagination';
 
 export default function Example() {
   const [page, setPage] = useState(1);
-  return (<Pagination page={page} onPageChange={setPage} total={120} pageSize={10} />);
+  return <Pagination page={page} onPageChange={setPage} total={120} pageSize={10} />;
 }
 ```

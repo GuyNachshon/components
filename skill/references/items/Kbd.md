@@ -23,10 +23,10 @@ A keyboard key chip for shortcuts, showing one key or a combo like Command K, wh
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Kbd } from '@guynachshon/components/Kbd';
 
 export default function Example() {
-  return (<Kbd keys={['mod', 'K']} />);
+  return <Kbd keys={['mod', 'K']} />;
 }
 ```

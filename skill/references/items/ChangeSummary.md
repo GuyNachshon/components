@@ -26,10 +26,17 @@ A single card listing what changed since last time, one metric per row, each wit
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ChangeSummary } from '@guynachshon/components/ChangeSummary';
 
 export default function Example() {
-  return (<ChangeSummary changes={[{label: 'Revenue', change: 'Up 12% to $24,800', tone: 'good'}, {label: 'Response time', change: 'Down to 180 ms', tone: 'good', direction: 'down'}]} />);
+  return (
+    <ChangeSummary
+      changes={[
+        { label: 'Revenue', change: 'Up 12% to $24,800', tone: 'good' },
+        { label: 'Response time', change: 'Down to 180 ms', tone: 'good', direction: 'down' },
+      ]}
+    />
+  );
 }
 ```

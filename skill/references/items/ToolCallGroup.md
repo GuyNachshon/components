@@ -29,10 +29,19 @@ Several tool call cards folded into one quiet line such as "Used 3 tools · 2.4s
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ToolCallCard } from '@guynachshon/components/ToolCallCard';
 
 export default function Example() {
-  return (<ToolCallCard name="search_projects" status="success" summary="Found 3 matching projects" args={{query: 'design'}} result={{count: 3}} duration={240} />);
+  return (
+    <ToolCallCard
+      name="search_projects"
+      status="success"
+      summary="Found 3 matching projects"
+      args={{ query: 'design' }}
+      result={{ count: 3 }}
+      duration={240}
+    />
+  );
 }
 ```

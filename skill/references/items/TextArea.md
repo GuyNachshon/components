@@ -33,10 +33,10 @@ A multi line text field with label, hint, error, character counter, height that 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { TextArea } from '@guynachshon/components/TextArea';
 
 export default function Example() {
-  return (<TextArea label="Project description" placeholder="What are you working on?" />);
+  return <TextArea label="Project description" placeholder="What are you working on?" />;
 }
 ```

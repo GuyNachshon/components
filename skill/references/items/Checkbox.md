@@ -25,10 +25,12 @@ A checkbox with a label, optional hint, an indeterminate state, an error message
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Checkbox } from '@guynachshon/components/Checkbox';
 
 export default function Example() {
-  return (<Checkbox label="Send weekly updates" description="A summary every Monday." defaultChecked />);
+  return (
+    <Checkbox label="Send weekly updates" description="A summary every Monday." defaultChecked />
+  );
 }
 ```

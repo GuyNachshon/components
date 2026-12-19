@@ -23,10 +23,10 @@ A decorative illustration of three overlapping browser windows where the front o
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { TabOverload } from '@guynachshon/components/TabOverload';
 
 export default function Example() {
-  return (<TabOverload />);
+  return <TabOverload />;
 }
 ```

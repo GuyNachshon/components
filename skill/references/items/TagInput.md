@@ -40,10 +40,12 @@ A field that turns typed or pasted values into removable chips, with validation 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { TagInput } from '@guynachshon/components/TagInput';
 
 export default function Example() {
-  return (<TagInput label="Topics" defaultValue={['Design', 'Engineering']} placeholder="Add a topic" />);
+  return (
+    <TagInput label="Topics" defaultValue={['Design', 'Engineering']} placeholder="Add a topic" />
+  );
 }
 ```

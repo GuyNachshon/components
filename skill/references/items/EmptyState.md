@@ -26,10 +26,10 @@ A placeholder for an empty list, table, or panel, with an icon tile, title, desc
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { EmptyState } from '@guynachshon/components/EmptyState';
 
 export default function Example() {
-  return (<EmptyState title="No projects yet" text="Your next idea starts here." />);
+  return <EmptyState title="No projects yet" text="Your next idea starts here." />;
 }
 ```

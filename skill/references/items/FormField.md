@@ -29,11 +29,17 @@ A wrapper around any input adding a label, required or optional mark, hint, erro
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { TextField } from '@guynachshon/components/TextField';
 import { FormField } from '@guynachshon/components/FormField';
 
 export default function Example() {
-  return (<FormField label="Project name" hint="Keep it short.">{({labelId, ...props}) => <TextField {...props} aria-labelledby={labelId} placeholder="Field notes" />}</FormField>);
+  return (
+    <FormField label="Project name" hint="Keep it short.">
+      {({ labelId, ...props }) => (
+        <TextField {...props} aria-labelledby={labelId} placeholder="Field notes" />
+      )}
+    </FormField>
+  );
 }
 ```

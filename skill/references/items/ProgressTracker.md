@@ -27,10 +27,18 @@ A checklist card with a progress bar and checkable steps, optionally ticking ste
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ProgressTracker } from '@guynachshon/components/ProgressTracker';
 
 export default function Example() {
-  return (<ProgressTracker steps={[{id: '1', label: 'Create workspace', done: true}, {id: '2', label: 'Invite your team'}, {id: '3', label: 'Ship something'}]} />);
+  return (
+    <ProgressTracker
+      steps={[
+        { id: '1', label: 'Create workspace', done: true },
+        { id: '2', label: 'Invite your team' },
+        { id: '3', label: 'Ship something' },
+      ]}
+    />
+  );
 }
 ```

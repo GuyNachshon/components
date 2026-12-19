@@ -24,10 +24,10 @@ A labeled on or off toggle for settings that apply immediately, with an optional
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Switch } from '@guynachshon/components/Switch';
 
 export default function Example() {
-  return (<Switch label="Enable notifications" defaultChecked />);
+  return <Switch label="Enable notifications" defaultChecked />;
 }
 ```

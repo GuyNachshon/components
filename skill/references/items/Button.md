@@ -25,12 +25,12 @@ A clickable button in dark, white, ghost and red variants, with hairline shadows
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { useState } from 'react';
 import { Button } from '@guynachshon/components/Button';
 
 export default function Example() {
   const [count, setCount] = useState(0);
-  return (<Button onClick={() => setCount(count + 1)}>Clicked {count} times</Button>);
+  return <Button onClick={() => setCount(count + 1)}>Clicked {count} times</Button>;
 }
 ```

@@ -25,11 +25,23 @@ A row of like, comment, repost, and share chips that toggle on tap, with counts 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { useState } from 'react';
-import { ReactionBar, type ReactionState, type ReactionKey } from '@guynachshon/components/ReactionBar';
+import {
+  ReactionBar,
+  type ReactionState,
+  type ReactionKey,
+} from '@guynachshon/components/ReactionBar';
 export default function Example() {
- const [reactions,setReactions]=useState<Partial<Record<ReactionKey,ReactionState>>>({like:{count:12}});
- return <ReactionBar reactions={reactions} actions={['like']} onReact={(key,value)=>setReactions(current=>({...current,[key]:value}))}/>;
+  const [reactions, setReactions] = useState<Partial<Record<ReactionKey, ReactionState>>>({
+    like: { count: 12 },
+  });
+  return (
+    <ReactionBar
+      reactions={reactions}
+      actions={['like']}
+      onReact={(key, value) => setReactions((current) => ({ ...current, [key]: value }))}
+    />
+  );
 }
 ```
