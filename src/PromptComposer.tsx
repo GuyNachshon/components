@@ -61,16 +61,16 @@ export function PromptComposer({ value, onValueChange, onSend, running = false, 
 
 const css = uiKit('.ui-composer') + `
 .ui-composer{max-width:640px;padding:10px;background:var(--oz-tray,#f5f5f5);border-radius:calc(var(--oz-radius-lg,10px) + 6px)}
-.ui-composer__write{padding:12px 14px 10px;border-radius:14px;background:var(--oz-surface,#fff);box-shadow:0 0 0 .5px var(--oz-border,rgba(0,0,0,.08)),0 1px 2px 0 rgba(0,0,0,.04)}
-.ui-composer__write:focus-within{box-shadow:0 0 0 .5px var(--oz-border,rgba(0,0,0,.08)),0 0 0 2px var(--oz-focus,rgba(0,96,226,.7))}
-.ui-composer textarea{min-height:40px;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;outline:none;color:var(--oz-ink,rgba(0,0,0,.88))}
-.ui-composer textarea::placeholder{color:var(--oz-placeholder,rgba(0,0,0,.36))}
+.ui-composer__write{padding:12px 14px 10px;border-radius:14px;background:var(--oz-surface,#fff);box-shadow:0 0 0 .5px var(--oz-border,var(--_oz-border,rgba(0,0,0,.08))),0 1px 2px 0 rgba(0,0,0,.04)}
+.ui-composer__write:focus-within{box-shadow:0 0 0 .5px var(--oz-border,var(--_oz-border,rgba(0,0,0,.08))),0 0 0 2px var(--oz-focus,rgba(0,96,226,.7))}
+.ui-composer textarea{min-height:40px;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;outline:none;color:var(--oz-ink,var(--_oz-ink,rgba(0,0,0,.88)))}
+.ui-composer textarea::placeholder{color:var(--oz-placeholder,var(--_oz-placeholder,rgba(0,0,0,.36)))}
 .ui-composer__attachments{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
 .ui-composer__footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding:0 2px}
 .ui-composer__toolbar{display:flex;align-items:center;gap:4px;min-width:0;flex-wrap:wrap}
 .ui-composer__send{flex:none;display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:8px}
 .ui-composer__send svg{width:16px;height:16px}
-.ui-composer__send:disabled{background:var(--oz-subtle,rgba(0,0,0,.06));color:var(--oz-placeholder,rgba(0,0,0,.36));opacity:1}
+.ui-composer__send:disabled{background:var(--oz-subtle,var(--_oz-hover,rgba(0,0,0,.06)));color:var(--oz-placeholder,var(--_oz-placeholder,rgba(0,0,0,.36)));opacity:1}
 .ui-composer p{margin:8px 2px 0}
 :where(.dark,[data-theme="dark"]) .ui-composer{background:#161618}
 `;

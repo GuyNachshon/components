@@ -161,9 +161,9 @@ Add the class `dark` or `data-theme="dark"` to any ancestor, such as `<html>`.
 Components switch through `:where(.dark, [data-theme="dark"])` rules. `:where()` keeps
 specificity at zero, so your own rules still win.
 
-The basic `uiKit` cards (`src/ui-kit.ts`) switch their surface and shadow but keep
-their light text colors. When the app uses dark mode with them, set `--oz-ink` and
-`--oz-muted` under the dark selector (below).
+Components built on `uiKit` (`src/ui-kit.ts`) fall back to private `--_oz-*`
+variables that the kit defines once for light and once for dark, so an unset token
+still switches. A token you set always wins over them.
 
 ## Theming
 
