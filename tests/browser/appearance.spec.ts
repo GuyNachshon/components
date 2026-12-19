@@ -3,7 +3,8 @@ import { test, expect } from '@playwright/test';
 test('original tokens work without changing the source and the orbit renders SVG marks', async ({ page }) => {
   await page.goto('/#Button');
   await page.getByText('Customize source variables', { exact: false }).click();
-  await page.getByLabel('Design variable').selectOption('--oz-radius');
+  await page.getByRole('combobox', { name: 'Design variable' }).click();
+  await page.getByRole('option', { name: '--oz-radius', exact: true }).click();
   await page.getByLabel('Variable value').fill('18px');
   await page.getByRole('button', { name: 'Apply', exact: true }).click();
   await expect(page.locator('[data-example="Button"] button')).toHaveCSS('--oz-radius', '18px');
@@ -14,7 +15,7 @@ test('original tokens work without changing the source and the orbit renders SVG
   expect((await page.locator('.ui-tclc').boundingBox())!.width).toBeGreaterThan(200);
   await page.goto('/?orbit#ModelOrbit');
   const preview = page.locator('[data-example="ModelOrbit"]');
-  await expect(preview.locator('svg')).toBeVisible();
+  await expect(preview.locator('svg').first()).toBeVisible();
   await expect(preview.locator('svg span')).toHaveCount(0);
   expect(await preview.locator('path[fill="#6774e8"]').count()).toBeGreaterThan(0);
 });
