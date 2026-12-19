@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { extractImplementation, recoveries } from '../scripts/recover-inline.mjs';
 
 test('inline recovery follows symbols without pulling in fixtures or running code', () => {
@@ -15,7 +16,8 @@ test('inline recovery follows symbols without pulling in fixtures or running cod
   assert.doesNotMatch(recovered, /never execute|function Demo|const demo/);
 });
 
-test('both recovered implementations exclude demo data and simulation', async () => {
+// ponytail: the raw downloads in components/ are local-only (git-ignored), so CI skips this check
+test('both recovered implementations exclude demo data and simulation', { skip: !existsSync('components') && 'local originals not present' }, async () => {
   for (const item of recoveries) {
     const source = await readFile(`components/${item.file}`, 'utf8');
     const recovered = extractImplementation(source, item.entry);
