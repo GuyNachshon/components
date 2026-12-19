@@ -29,10 +29,10 @@ A text effect that fades in words or letters one by one out of a blur as they sc
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { TextReveal } from '@guynachshon/components/TextReveal';
 
 export default function Example() {
-  return (<TextReveal text="Make room for your next idea." />);
+  return <TextReveal text="Make room for your next idea." />;
 }
 ```

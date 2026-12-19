@@ -8,7 +8,7 @@ export default function Example() {
       continent={continent}
       onContinentChange={setContinent}
       showSwitcher
-      label={value => `Highlighted region: ${value}`}
+      label={(value) => `Highlighted region: ${value}`}
     />
   );
 }

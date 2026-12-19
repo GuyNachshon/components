@@ -23,10 +23,10 @@ A thin hairline divider, horizontal or vertical, that can carry a short centered
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Separator } from '@guynachshon/components/Separator';
 
 export default function Example() {
-  return (<Separator label="or continue with" />);
+  return <Separator label="or continue with" />;
 }
 ```

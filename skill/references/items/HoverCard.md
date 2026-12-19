@@ -33,11 +33,15 @@ A preview card that opens when the pointer rests on or keyboard focuses a trigge
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Button } from '@guynachshon/components/Button';
 import { HoverCard } from '@guynachshon/components/HoverCard';
 
 export default function Example() {
-  return (<HoverCard content={<p>Alex Morgan · Product designer</p>}><Button variant="secondary">Hover or focus for profile</Button></HoverCard>);
+  return (
+    <HoverCard content={<p>Alex Morgan · Product designer</p>}>
+      <Button variant="secondary">Hover or focus for profile</Button>
+    </HoverCard>
+  );
 }
 ```

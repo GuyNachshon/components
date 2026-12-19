@@ -26,10 +26,14 @@ A drifting three-color gradient panel that fills its box and sits behind your co
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { GradientFloor } from '@guynachshon/components/GradientFloor';
 
 export default function Example() {
-  return (<GradientFloor style={{ height: 240, borderRadius: 16 }}><p style={{ margin: 0, padding: 24 }}>Caller content sits above the floor.</p></GradientFloor>);
+  return (
+    <GradientFloor style={{ height: 240, borderRadius: 16 }}>
+      <p style={{ margin: 0, padding: 24 }}>Caller content sits above the floor.</p>
+    </GradientFloor>
+  );
 }
 ```

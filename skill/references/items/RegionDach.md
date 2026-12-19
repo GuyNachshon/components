@@ -27,10 +27,10 @@ A map illustration of Germany, Austria and Switzerland with fading neighbors, a 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { RegionDach } from '@guynachshon/components/RegionDach';
 
 export default function Example() {
-  return (<RegionDach />);
+  return <RegionDach />;
 }
 ```

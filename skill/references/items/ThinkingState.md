@@ -32,6 +32,28 @@ A collapsible list of an agent's activity steps, such as searches with source ch
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import {useState} from 'react';import {ThinkingState} from '@guynachshon/components/ThinkingState';
-export default function Example(){const[done,setDone]=useState(false);return <><ThinkingState done={done} elapsed={12} steps={[{kind:'search',label:'Checked documentation',activeLabel:'Checking documentation',sources:[{label:'React',href:'https://react.dev'}],moreSources:[{label:'TypeScript',href:'https://www.typescriptlang.org'}]},{label:'Prepared the project update'}]}/><button onClick={()=>setDone(true)}>Complete recorded work</button></>}
+import { useState } from 'react';
+import { ThinkingState } from '@guynachshon/components/ThinkingState';
+export default function Example() {
+  const [done, setDone] = useState(false);
+  return (
+    <>
+      <ThinkingState
+        done={done}
+        elapsed={12}
+        steps={[
+          {
+            kind: 'search',
+            label: 'Checked documentation',
+            activeLabel: 'Checking documentation',
+            sources: [{ label: 'React', href: 'https://react.dev' }],
+            moreSources: [{ label: 'TypeScript', href: 'https://www.typescriptlang.org' }],
+          },
+          { label: 'Prepared the project update' },
+        ]}
+      />
+      <button onClick={() => setDone(true)}>Complete recorded work</button>
+    </>
+  );
+}
 ```

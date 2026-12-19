@@ -26,10 +26,10 @@ Placeholder blocks with a shared light sweep for loading states, plus a shimmeri
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Skeleton } from '@guynachshon/components/Skeleton';
 
 export default function Example() {
-  return (<Skeleton height={24} width="80%" />);
+  return <Skeleton height={24} width="80%" />;
 }
 ```

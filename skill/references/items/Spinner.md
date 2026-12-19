@@ -22,10 +22,10 @@ A small spinning arc in the current text color for in progress work, announced t
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Spinner } from '@guynachshon/components/Spinner';
 
 export default function Example() {
-  return (<Spinner label="Loading projects" size={24} />);
+  return <Spinner label="Loading projects" size={24} />;
 }
 ```

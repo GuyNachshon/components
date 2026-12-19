@@ -26,10 +26,10 @@ A decorative frosted cloud with eyes that floats, blinks, follows the pointer, a
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { FrostCloud } from '@guynachshon/components/FrostCloud';
 
 export default function Example() {
-  return (<FrostCloud />);
+  return <FrostCloud />;
 }
 ```

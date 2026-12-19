@@ -30,7 +30,7 @@ A decorative 3D-tilted chat composer preview whose rows are highlighted in turn,
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import {InspectComposer} from '@guynachshon/components/InspectComposer';
+import { InspectComposer } from '@guynachshon/components/InspectComposer';
 
 export default function InspectComposerExample() {
   return (

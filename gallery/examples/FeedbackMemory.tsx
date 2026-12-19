@@ -1,3 +1,34 @@
-import {useState} from 'react';import {FeedbackMemory,type FeedbackRule} from '@guynachshon/components/FeedbackMemory';
-const initial:FeedbackRule[]=[{id:'brief',text:'Start updates with the outcome.',state:'new',topic:'Writing'},{id:'citations',text:'Link sources for factual claims.',state:'new',topic:'Research'}];const feedback=[{id:'a',text:'Put the result before the details.',rule:'brief',at:'Today'},{id:'b',text:'Please cite the report.',rule:'citations',at:'Today'}];
-export default function Example(){const[rules,setRules]=useState(initial);const[event,setEvent]=useState('Review the proposed rules.');return <div style={{width:'100%',maxWidth:900}}><FeedbackMemory feedback={feedback} rules={rules} agent={{id:'assistant',name:'Assistant'}} onKeep={id=>{setRules(r=>r.map(rule=>rule.id===id?{...rule,state:'kept'}:rule));setEvent(`Kept ${id}`)}} onForget={id=>{setRules(r=>r.filter(rule=>rule.id!==id));setEvent(`Forgot ${id}`)}}/><p role="status" style={{fontSize:12,color:'#737373',marginTop:16}}>{event}</p></div>;}
+import { useState } from 'react';
+import { FeedbackMemory, type FeedbackRule } from '@guynachshon/components/FeedbackMemory';
+const initial: FeedbackRule[] = [
+  { id: 'brief', text: 'Start updates with the outcome.', state: 'new', topic: 'Writing' },
+  { id: 'citations', text: 'Link sources for factual claims.', state: 'new', topic: 'Research' },
+];
+const feedback = [
+  { id: 'a', text: 'Put the result before the details.', rule: 'brief', at: 'Today' },
+  { id: 'b', text: 'Please cite the report.', rule: 'citations', at: 'Today' },
+];
+export default function Example() {
+  const [rules, setRules] = useState(initial);
+  const [event, setEvent] = useState('Review the proposed rules.');
+  return (
+    <div style={{ width: '100%', maxWidth: 900 }}>
+      <FeedbackMemory
+        feedback={feedback}
+        rules={rules}
+        agent={{ id: 'assistant', name: 'Assistant' }}
+        onKeep={(id) => {
+          setRules((r) => r.map((rule) => (rule.id === id ? { ...rule, state: 'kept' } : rule)));
+          setEvent(`Kept ${id}`);
+        }}
+        onForget={(id) => {
+          setRules((r) => r.filter((rule) => rule.id !== id));
+          setEvent(`Forgot ${id}`);
+        }}
+      />
+      <p role="status" style={{ fontSize: 12, color: '#737373', marginTop: 16 }}>
+        {event}
+      </p>
+    </div>
+  );
+}

@@ -39,6 +39,16 @@ A chat message box with dictation, a model picker, an approval-mode picker, file
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import {ChatComposer} from '@guynachshon/components/ChatComposer';
-export default function ChatComposerExample(){return <div style={{width:'100%',maxWidth:560}}><ChatComposer placeholder="Start by typing..." folders={['Q3 Campaign','Research']} onSend={(message)=>console.log(message)}/></div>;}
+import { ChatComposer } from '@guynachshon/components/ChatComposer';
+export default function ChatComposerExample() {
+  return (
+    <div style={{ width: '100%', maxWidth: 560 }}>
+      <ChatComposer
+        placeholder="Start by typing..."
+        folders={['Q3 Campaign', 'Research']}
+        onSend={(message) => console.log(message)}
+      />
+    </div>
+  );
+}
 ```

@@ -40,5 +40,24 @@ A metric card with a label and animated value, a change indicator that can treat
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-import{useState}from'react';import{StatCard}from'@guynachshon/components/StatCard';export default function Example(){const[opened,setOpened]=useState(false);return <div style={{width:'100%',maxWidth:440}}><StatCard label="Completed reviews" value={128} change={18} changeLabel="vs. previous week" onClick={()=>setOpened(true)} footer="Project workspace"/><output aria-live="polite">{opened?'Review report requested':'Select the metric to open its report'}</output></div>}
+import { useState } from 'react';
+import { StatCard } from '@guynachshon/components/StatCard';
+export default function Example() {
+  const [opened, setOpened] = useState(false);
+  return (
+    <div style={{ width: '100%', maxWidth: 440 }}>
+      <StatCard
+        label="Completed reviews"
+        value={128}
+        change={18}
+        changeLabel="vs. previous week"
+        onClick={() => setOpened(true)}
+        footer="Project workspace"
+      />
+      <output aria-live="polite">
+        {opened ? 'Review report requested' : 'Select the metric to open its report'}
+      </output>
+    </div>
+  );
+}
 ```

@@ -1,5 +1,8 @@
-"use client";
-import { MetricsDashboard, type MetricsDashboardDay } from '@guynachshon/components/MetricsDashboard';
+'use client';
+import {
+  MetricsDashboard,
+  type MetricsDashboardDay,
+} from '@guynachshon/components/MetricsDashboard';
 
 const days: MetricsDashboardDay[] = Array.from({ length: 30 }, (_, i) => {
   const date = new Date(2026, 0, i + 1);
@@ -8,5 +11,15 @@ const days: MetricsDashboardDay[] = Array.from({ length: 30 }, (_, i) => {
 });
 
 export default function Example() {
-  return <MetricsDashboard title="Sales" site="Example store" data={days} products={[{ name: 'Tote', share: 0.6 }, { name: 'Beanie', share: 0.4 }]} />;
+  return (
+    <MetricsDashboard
+      title="Sales"
+      site="Example store"
+      data={days}
+      products={[
+        { name: 'Tote', share: 0.6 },
+        { name: 'Beanie', share: 0.4 },
+      ]}
+    />
+  );
 }

@@ -24,11 +24,27 @@ A single card listing open decisions with two quick answers each, where answerin
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { useState } from 'react';
 import { DecisionInbox } from '@guynachshon/components/DecisionInbox';
 export default function Example() {
- const [answer,setAnswer]=useState('Pending');
- return <><DecisionInbox decisions={[{id:'1',title:'Publish the weekly report?',detail:'All checks passed.',primary:'Publish',secondary:'Later'}]} onDecide={(_,answer)=>setAnswer(answer)}/><p role="status">Demo decision: {answer}. Nothing is published.</p></>;
+  const [answer, setAnswer] = useState('Pending');
+  return (
+    <>
+      <DecisionInbox
+        decisions={[
+          {
+            id: '1',
+            title: 'Publish the weekly report?',
+            detail: 'All checks passed.',
+            primary: 'Publish',
+            secondary: 'Later',
+          },
+        ]}
+        onDecide={(_, answer) => setAnswer(answer)}
+      />
+      <p role="status">Demo decision: {answer}. Nothing is published.</p>
+    </>
+  );
 }
 ```

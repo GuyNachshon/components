@@ -31,10 +31,16 @@ A code panel with a file name header, copy button, optional line numbers, highli
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { CodeBlock } from '@guynachshon/components/CodeBlock';
 
 export default function Example() {
-  return (<CodeBlock language="tsx" filename="app.tsx" code={'import { Button } from "@guynachshon/components";'} />);
+  return (
+    <CodeBlock
+      language="tsx"
+      filename="app.tsx"
+      code={'import { Button } from "@guynachshon/components";'}
+    />
+  );
 }
 ```

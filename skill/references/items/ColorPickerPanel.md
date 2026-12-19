@@ -25,10 +25,10 @@ The color card of ColorPicker on its own, without the swatch button, for a form 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ColorPicker } from '@guynachshon/components/ColorPicker';
 
 export default function Example() {
-  return (<ColorPicker label="Accent color" defaultValue="#227a65" />);
+  return <ColorPicker label="Accent color" defaultValue="#227a65" />;
 }
 ```

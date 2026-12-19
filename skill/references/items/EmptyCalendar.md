@@ -26,10 +26,10 @@ A small illustration of stacked empty calendar cards with an Empty badge and a d
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { EmptyCalendar } from '@guynachshon/components/EmptyCalendar';
 
 export default function Example() {
-  return (<EmptyCalendar />);
+  return <EmptyCalendar />;
 }
 ```

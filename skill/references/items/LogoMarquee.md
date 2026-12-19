@@ -31,10 +31,17 @@ A continuously scrolling strip of logos with soft edge fades; hover slows it, dr
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { LogoMarquee } from '@guynachshon/components/LogoMarquee';
 
 export default function Example() {
-  return (<LogoMarquee logos={['Atlas', 'Fieldnote', 'Outline', 'Studio'].map(name => ({name, svg: <span style={{fontSize: 20, fontWeight: 600}}>{name}</span>}))} />);
+  return (
+    <LogoMarquee
+      logos={['Atlas', 'Fieldnote', 'Outline', 'Studio'].map((name) => ({
+        name,
+        svg: <span style={{ fontSize: 20, fontWeight: 600 }}>{name}</span>,
+      }))}
+    />
+  );
 }
 ```

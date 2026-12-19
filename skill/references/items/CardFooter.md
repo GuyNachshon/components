@@ -20,10 +20,15 @@ A row at the bottom: a status or meta on the start, buttons on the end (give the
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Card, CardHeader, CardContent } from '@guynachshon/components/Card';
 
 export default function Example() {
-  return (<Card><CardHeader title="Weekly report" description="Everything your team shipped." /><CardContent>12 updates are ready to review.</CardContent></Card>);
+  return (
+    <Card>
+      <CardHeader title="Weekly report" description="Everything your team shipped." />
+      <CardContent>12 updates are ready to review.</CardContent>
+    </Card>
+  );
 }
 ```

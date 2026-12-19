@@ -29,10 +29,10 @@ A star rating from 1 to 5, or thumbs up and down, with hover preview, click to s
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Rating } from '@guynachshon/components/Rating';
 
 export default function Example() {
-  return (<Rating defaultValue={3} aria-label="Rate this experience" />);
+  return <Rating defaultValue={3} aria-label="Rate this experience" />;
 }
 ```

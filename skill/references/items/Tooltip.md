@@ -32,11 +32,15 @@ A small dark label that appears on hover or keyboard focus of a control, with an
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Button } from '@guynachshon/components/Button';
 import { Tooltip } from '@guynachshon/components/Tooltip';
 
 export default function Example() {
-  return (<Tooltip content="Create a new project" shortcut="N"><Button variant="secondary">Focus or hover here</Button></Tooltip>);
+  return (
+    <Tooltip content="Create a new project" shortcut="N">
+      <Button variant="secondary">Focus or hover here</Button>
+    </Tooltip>
+  );
 }
 ```

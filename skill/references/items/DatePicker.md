@@ -44,10 +44,10 @@ A date field that opens a month calendar to pick one day, with min and max limit
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { DatePicker } from '@guynachshon/components/DatePicker';
 
 export default function Example() {
-  return (<DatePicker label="Due date" locale="en-US" defaultValue={new Date(2026, 11, 18)} />);
+  return <DatePicker label="Due date" locale="en-US" defaultValue={new Date(2026, 11, 18)} />;
 }
 ```

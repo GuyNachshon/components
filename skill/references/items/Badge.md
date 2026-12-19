@@ -27,10 +27,14 @@ A small status label with a soft tint, matching text and an optional leading dot
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Badge } from '@guynachshon/components/Badge';
 
 export default function Example() {
-  return (<Badge tone="success" dot>Published</Badge>);
+  return (
+    <Badge tone="success" dot>
+      Published
+    </Badge>
+  );
 }
 ```

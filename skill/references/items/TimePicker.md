@@ -42,10 +42,10 @@ A time of day field you can type into or open as a list of times at set interval
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { TimePicker } from '@guynachshon/components/TimePicker';
 
 export default function Example() {
-  return (<TimePicker label="Meeting time" defaultValue="09:30" locale="en-US" />);
+  return <TimePicker label="Meeting time" defaultValue="09:30" locale="en-US" />;
 }
 ```

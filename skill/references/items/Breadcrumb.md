@@ -23,10 +23,10 @@ A trail of links from the top of a hierarchy to the current page, separated by s
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Breadcrumb } from '@guynachshon/components/Breadcrumb';
 
 export default function Example() {
-  return (<Breadcrumb items={[{label: 'Workspace', href: '#'}, {label: 'Components'}]} />);
+  return <Breadcrumb items={[{ label: 'Workspace', href: '#' }, { label: 'Components' }]} />;
 }
 ```

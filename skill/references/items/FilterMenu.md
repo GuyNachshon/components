@@ -29,10 +29,23 @@ A filter card with removable chips for active filters and collapsible groups of 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { FilterMenu } from '@guynachshon/components/FilterMenu';
 
 export default function Example() {
-  return (<FilterMenu groups={[{id: 'status', label: 'Status', options: [{id: 'active', label: 'Active'}, {id: 'paused', label: 'Paused'}]}]} />);
+  return (
+    <FilterMenu
+      groups={[
+        {
+          id: 'status',
+          label: 'Status',
+          options: [
+            { id: 'active', label: 'Active' },
+            { id: 'paused', label: 'Paused' },
+          ],
+        },
+      ]}
+    />
+  );
 }
 ```

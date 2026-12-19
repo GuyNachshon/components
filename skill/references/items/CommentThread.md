@@ -28,11 +28,24 @@ A comment with its replies in one card, where an assistant reply folds open for 
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { CommentThread, type ThreadMessage } from '@guynachshon/components/CommentThread';
-import {useState}from'react';
+import { useState } from 'react';
 export default function Example() {
- const [messages,setMessages]=useState<ThreadMessage[]>([{id:'1',author:{name:'Alex'},createdAt:new Date('2026-12-18T12:00:00Z'),text:'The new layout is ready for review.'}]);
- return <CommentThread currentUser={{name:'You'}} messages={messages} onReply={(_,message)=>setMessages(current=>[...current,message])}/>;
+  const [messages, setMessages] = useState<ThreadMessage[]>([
+    {
+      id: '1',
+      author: { name: 'Alex' },
+      createdAt: new Date('2026-12-18T12:00:00Z'),
+      text: 'The new layout is ready for review.',
+    },
+  ]);
+  return (
+    <CommentThread
+      currentUser={{ name: 'You' }}
+      messages={messages}
+      onReply={(_, message) => setMessages((current) => [...current, message])}
+    />
+  );
 }
 ```

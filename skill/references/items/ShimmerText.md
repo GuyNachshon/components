@@ -24,10 +24,10 @@ A text label with a highlight band running through its letters, for an AI "Think
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { Skeleton } from '@guynachshon/components/Skeleton';
 
 export default function Example() {
-  return (<Skeleton height={24} width="80%" />);
+  return <Skeleton height={24} width="80%" />;
 }
 ```

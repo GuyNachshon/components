@@ -1,2 +1,27 @@
-import {useState} from 'react';import {DelegateBoard,type DelegateBoardTask} from '@guynachshon/components/DelegateBoard';
-export default function Example(){const[tasks,setTasks]=useState<DelegateBoardTask[]>([{id:'research',title:'Research sources',estimate:8},{id:'draft',title:'Draft release notes',estimate:12},{id:'review',title:'Review the brief',estimate:4,agentId:'reviewer'}]);const[last,setLast]=useState('');return <div style={{width:'100%'}}><DelegateBoard agents={[{id:'writer',name:'Writer',model:'Writing assistant',rate:.03},{id:'reviewer',name:'Reviewer',model:'Review assistant',rate:.02,current:3}]} tasks={tasks} now={Date.UTC(2026,11,19,9)} onAssign={(taskId,agentId)=>{setTasks(tasks.map(task=>task.id===taskId?{...task,agentId}:task));setLast(JSON.stringify({taskId,agentId}));}}/><output aria-label="Board assignment">{last}</output></div>}
+import { useState } from 'react';
+import { DelegateBoard, type DelegateBoardTask } from '@guynachshon/components/DelegateBoard';
+export default function Example() {
+  const [tasks, setTasks] = useState<DelegateBoardTask[]>([
+    { id: 'research', title: 'Research sources', estimate: 8 },
+    { id: 'draft', title: 'Draft release notes', estimate: 12 },
+    { id: 'review', title: 'Review the brief', estimate: 4, agentId: 'reviewer' },
+  ]);
+  const [last, setLast] = useState('');
+  return (
+    <div style={{ width: '100%' }}>
+      <DelegateBoard
+        agents={[
+          { id: 'writer', name: 'Writer', model: 'Writing assistant', rate: 0.03 },
+          { id: 'reviewer', name: 'Reviewer', model: 'Review assistant', rate: 0.02, current: 3 },
+        ]}
+        tasks={tasks}
+        now={Date.UTC(2026, 11, 19, 9)}
+        onAssign={(taskId, agentId) => {
+          setTasks(tasks.map((task) => (task.id === taskId ? { ...task, agentId } : task)));
+          setLast(JSON.stringify({ taskId, agentId }));
+        }}
+      />
+      <output aria-label="Board assignment">{last}</output>
+    </div>
+  );
+}

@@ -30,10 +30,12 @@ A small chip showing a model is working, with a spinner and a label cycling thro
 From the gallery. The data is a shape to copy: replace it with the app's own.
 
 ```tsx
-"use client";
+'use client';
 import { ThinkingLoader } from '@guynachshon/components/ThinkingLoader';
 
 export default function Example() {
-  return (<ThinkingLoader phases={['Reading the brief', 'Exploring ideas', 'Putting it together']} />);
+  return (
+    <ThinkingLoader phases={['Reading the brief', 'Exploring ideas', 'Putting it together']} />
+  );
 }
 ```

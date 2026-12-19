@@ -1,4 +1,7 @@
-import { InspectAgentCard, type InspectAgentCardAgent } from '@guynachshon/components/InspectAgentCard';
+import {
+  InspectAgentCard,
+  type InspectAgentCardAgent,
+} from '@guynachshon/components/InspectAgentCard';
 
 const main: InspectAgentCardAgent = {
   name: 'Coder',
