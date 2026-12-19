@@ -1,0 +1,11 @@
+import { useEffect, useState } from 'react';
+import { RewindBranches, type RewindBranch } from '@guynachshon/components/RewindBranches';
+const branches: RewindBranch[] = [
+ {id:'first',name:'Initial attempt',base:1000,tasks:[{id:'read',label:'Read schema',start:0,end:6,tokens:8000},{id:'change',label:'Apply migration',start:6,end:15,tokens:4000,failed:true}],checkpoints:[{id:'schema',at:6,label:'Schema read'}],result:{ok:false,label:'Tests failed'}},
+ {id:'retry',name:'Revised attempt',parent:'first',checkpoint:'schema',tone:'purple',tasks:[{id:'backfill',label:'Add backfill',start:6,end:16,tokens:5000},{id:'test',label:'Run tests',start:16,end:22,tokens:3000}],result:{ok:true,label:'Tests passed'}}
+];
+export default function Example(){const [progress,setProgress]=useState(1);const[playing,setPlaying]=useState(false);
+ useEffect(()=>{if(!playing)return;const timer=setInterval(()=>setProgress(value=>Math.min(1,value+.015)),100);return()=>clearInterval(timer)},[playing]);
+ useEffect(()=>{if(progress>=1)setPlaying(false)},[progress]);
+ return <div style={{width:'100%',maxWidth:1000}}><RewindBranches title="Migration run replay" branches={branches} contextLimit={32000} playbackProgress={progress} playing={playing} onPlayingChange={next=>{if(next&&progress===1)setProgress(0);setPlaying(next)}}/><label style={{display:'flex',gap:12,marginTop:16}}>Replay position<input aria-label="Replay position" type="range" min="0" max="1" step=".01" value={progress} onChange={e=>{setPlaying(false);setProgress(Number(e.target.value))}}/></label></div>
+}

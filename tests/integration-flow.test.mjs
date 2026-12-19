@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createElement} from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import {IntegrationFlow} from '../dist/IntegrationFlow.js';
+const render=props=>renderToStaticMarkup(createElement(IntegrationFlow,props));
+const items=[{name:'Acme CRM',title:'Source',icon:'AC'},{name:'Ledger Sync',icon:'LS',mono:true}];
+test('integration flow renders caller items and hub text',()=>{const html=render({items,hubTitle:'Warehouse',hubSubtitle:'Central processing',label:'Sync flow'});assert.match(html,/Acme CRM/);assert.match(html,/Ledger Sync/);assert.match(html,/Warehouse/);assert.match(html,/Central processing/);assert.match(html,/aria-label="Sync flow"/);});
+test('integration flow has no upstream sample names and passes className through',()=>{const html=render({items:[],className:'custom-flow'});assert.match(html,/custom-flow/);for(const demo of ['Okta','Slack','Snowflake'])assert.doesNotMatch(html,new RegExp(demo));});
+test('motion false adds the static class to the root',()=>{assert.match(render({items,motion:false}),/class="ui-if ui-if-static"/);assert.doesNotMatch(render({items}),/class="ui-if ui-if-static"/);});

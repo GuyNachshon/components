@@ -249,8 +249,8 @@ export function ModelOrbit({
 
         {/* The chips */}
         {nodes.map((n) => {
-          const s = 0.62 + n.near * 0.48;
-          const fade = 0.35 + n.near * 0.65;
+          const s = 0.75 + n.near * 0.35;
+          const fade = 0.6 + n.near * 0.4;
           return (
             <g
               key={`n${n.i}`}
@@ -260,12 +260,12 @@ export function ModelOrbit({
               onPointerEnter={() => setHover(n.i)}
               onPointerLeave={() => setHover((h) => (h === n.i ? null : h))}
             >
-              {/* The chip lies in the ring's plane: flattened like the ring, its mark with it */}
+              {/* The chip lies in the ring's plane; its mark stands upright so it stays legible */}
               <g transform={`scale(1 ${LEAN})`}>
                 {/* An app tile with a hairline edge */}
                 <rect className="ui-mor-chip ui-mor-tile" x="-30" y="-30" width="60" height="60" rx="18" filter={`url(#${id}-lift)`} />
-                <g transform="scale(1.15)">{n.logo}</g>
               </g>
+              <svg x="-12" y="-12" width="24" height="24" viewBox="0 0 24 24" overflow="visible">{n.logo}</svg>
               {labels && (
                 <>
                   <text className="ui-mor-num" x="40" y="-22">
@@ -283,7 +283,7 @@ export function ModelOrbit({
           <span
             key={`tip${n.i}`}
             className="ui-mor-tip"
-            style={{ left: `${(n.x / W) * 100}%`, top: `${((n.y - 30 * LEAN * (0.62 + n.near * 0.48)) / H) * 100}%` }}
+            style={{ left: `${(n.x / W) * 100}%`, top: `${((n.y - 30 * LEAN * (0.75 + n.near * 0.35)) / H) * 100}%` }}
           >
             {n.name}
           </span>

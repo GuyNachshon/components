@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('activity uses caller completion and exposes extra sources',async({page})=>{await page.goto('/#ThinkingState');const root=page.locator('.ui-thinkc');await expect(root).toBeVisible();await root.getByRole('button',{name:'+1 more'}).click();await expect(root.getByRole('link',{name:'TypeScript'})).toBeVisible();await page.getByRole('button',{name:'Complete recorded work'}).click();await expect(root).toHaveAttribute('data-done','true');await expect(root.locator('.ui-thinkc__title')).toHaveText('Worked for 12s')});

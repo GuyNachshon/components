@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties} from 'react';import {render} from './response-stream-original.js';
+export interface ResponseStreamSteer {id:string;text:string;kind:'steer'|'queued'}
+export interface ResponseStreamBend {at:number;text?:string}
+export interface ResponseStreamProps {text:string;status:'streaming'|'stopped'|'failed'|'done';error?:string;steer?:ResponseStreamSteer[];/** Character offsets where the response changed course. */bends?:ResponseStreamBend[];agent?:{id:string;name:string;color?:string};meta?:{ms?:number;tokens?:number};onStop?:()=>void;onContinue?:()=>void;onRetry?:()=>void;onDismiss?:()=>void;onRemoveSteer?:(id:string)=>void;/** Override clipboard writing; resolve only once copying succeeds. */onCopy?:(text:string)=>void|Promise<void>;onCopyError?:(error:unknown)=>void;onRegenerate?:()=>void;escToStop?:boolean;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Stream=render as unknown as ComponentType<ResponseStreamProps>;
+export function ResponseStream({motion=true,className,...props}:ResponseStreamProps){return <><style href="oz-response-stream-motion" precedence="default">{`.ui-rstrc.oz-motion-off,.ui-rstrc.oz-motion-off *,.ui-rstrc.oz-motion-off *::before,.ui-rstrc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Stream {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

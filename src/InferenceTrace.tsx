@@ -1,0 +1,6 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './inference-trace-original.js';
+export interface InferenceTraceStep {id:string;label:string;detail?:string;kind?:'load'|'tokenize'|'prefill'|'decode'|'stream'|'cache'|'other';/** Milliseconds relative to trace start. */start:number;/** Omit while pending/running. */end?:number}
+export interface InferenceTraceProps {model:{name:string;detail?:string;icon?:ReactNode};steps:InferenceTraceStep[];/** Milliseconds relative to trace start; caller updates while running. */now:number;span?:number;firstToken?:number;tokens?:number;/** Measured tokens per second. */speed?:number;title?:string;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Original=render as unknown as ComponentType<InferenceTraceProps>;
+export function InferenceTrace({motion=true,className,...props}:InferenceTraceProps){return <><style href="oz-inference-trace-motion" precedence="default">{`.ui-itrc.oz-motion-off *,.ui-itrc.oz-motion-off *::before,.ui-itrc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Original {...props} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

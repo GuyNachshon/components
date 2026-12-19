@@ -1,0 +1,10 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';
+import {render} from './decision-loop-original.js';
+export interface DecisionLoopEvent {id:string;title:string;text?:string;source?:{name:string;logo?:ReactNode};fields?:{label:string;value:string|number}[];decision:{choice:string;scores:Record<string,number>};outcome?:'right'|'wrong'}
+export interface DecisionLoopAction {id:string;label:string;via?:string;logo?:ReactNode;count?:number}
+export interface DecisionLoopRule {id:string;code:string;why?:string;test:(event:DecisionLoopEvent)=>boolean}
+export interface DecisionLoopProps {events:DecisionLoopEvent[];actions:DecisionLoopAction[];rules?:DecisionLoopRule[];model:{id:string;name:string;subtitle?:string;details?:{label:string;value:ReactNode;icon?:ReactNode}[]};review?:{label:string;via?:string;count?:number};threshold?:number;defaultThreshold?:number;onThresholdChange?:(threshold:number)=>void;currentIndex?:number;defaultCurrentIndex?:number;onCurrentChange?:(index:number,event:DecisionLoopEvent)=>void;phase?:'in'|'model'|'toRules'|'rules'|'route'|'learn';activeRule?:number;playing?:boolean;onPlayingChange?:(playing:boolean)=>void;lastDecisions?:Record<string,{title:string;score:number;outcome?:'right'|'wrong'}>;accuracy?:{right:number;known:number};motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Loop=render as unknown as ComponentType<DecisionLoopProps>;
+/** Displays supplied run progress. Counts and outcomes never advance automatically. Rule predicates should be pure. */
+export function DecisionLoop({motion=true,className,...props}:DecisionLoopProps){return <><style href="oz-decision-loop-motion" precedence="default">{`.ui-dlpc.oz-motion-off *,.ui-dlpc.oz-motion-off *::before,.ui-dlpc.oz-motion-off *::after{animation:none!important;transition:none!important}.ui-dlpc.oz-motion-off [data-leave]{display:none}`}</style><Loop {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {ModelPull} from '../dist/ModelPull.js';const render=props=>renderToStaticMarkup(createElement(ModelPull,props));
+const model={name:'Custom model',detail:'3B'};
+test('caller data, className and style reach the markup',()=>{const html=render({model,layers:[{id:'a',label:'Custom layer',size:1e6,done:5e5}],phase:'pulling',className:'my-pull',style:{color:'red'}});assert.match(html,/Custom model/);assert.match(html,/Custom layer/);assert.match(html,/my-pull/);assert.match(html,/color:red/);});
+test('empty layers show the empty state without fixture layers',()=>{const html=render({model,layers:[],phase:'ready',onRun:()=>{}});assert.match(html,/Nothing to pull/);assert.doesNotMatch(html,/ui-mplc__layer"/);});
+test('ready phase with onRun renders the Run button and failed phase renders the caller error',()=>{assert.match(render({model,layers:[],phase:'ready',onRun:()=>{}}),/Run/);assert.match(render({model,layers:[],phase:'failed',error:'Disk full',onRetry:()=>{}}),/Disk full/);});

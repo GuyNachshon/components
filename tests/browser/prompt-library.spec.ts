@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('prompt library interpolates caller template and reports failed copy honestly',async({page})=>{await page.goto('/#PromptLibrary');const root=page.locator('.ui-plic');await root.getByRole('textbox',{name:'project – Project name'}).fill('Launch');await root.getByRole('button',{name:'Use prompt',exact:true}).click();await expect(page.getByLabel('Submitted prompt')).toHaveText('Summarize Launch for the team.');await root.getByRole('button',{name:/Copy/}).click();await expect(root).toContainText('Unable to copy prompt');});

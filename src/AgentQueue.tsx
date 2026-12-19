@@ -1,0 +1,9 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './agent-queue-original.js';
+export interface AgentQueueJob {id:string;name:string;kind:'llm'|'tool'|'agent'|'human';status:'queued'|'running'|'done'|'failed';enqueuedAt:number;startedAt?:number;endedAt?:number;worker?:string;progress?:number;estimate?:number;priority?:'high'|'normal'|'low';detail?:string;icon?:ReactNode;attempt?:number;maxAttempts?:number;error?:string}
+export interface AgentQueueWorker {id:string;name:string;detail?:string;icon?:ReactNode}
+export interface AgentQueueRateLimit {from:number;until:number;label?:string}
+export interface AgentQueueProps {jobs:AgentQueueJob[];workers:AgentQueueWorker[];now?:number;rateLimits?:AgentQueueRateLimit[];paused?:boolean;onPausedChange?:(paused:boolean)=>void;onConcurrencyChange?:(count:number)=>void;minConcurrency?:number;maxConcurrency?:number;backpressure?:number;window?:number;totals?:{done:number;failed:number};openId?:string|null;defaultOpenId?:string|null;onOpenChange?:(id:string|null,job?:AgentQueueJob)=>void;onPromote?:(job:AgentQueueJob)=>void;onCancel?:(job:AgentQueueJob)=>void;title?:string;name?:string;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Queue=render as unknown as ComponentType<AgentQueueProps>;
+/** Time values use milliseconds on the same clock; jobs never advance themselves. */
+export function AgentQueue({motion=true,className,window=120000,...props}:AgentQueueProps){return <><style href="oz-queue-motion" precedence="default">{`.ui-agqc.oz-motion-off *, .ui-agqc.oz-motion-off *::before, .ui-agqc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Queue {...props} window={Number.isFinite(window)&&window>0?window:120000} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

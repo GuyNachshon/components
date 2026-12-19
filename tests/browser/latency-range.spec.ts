@@ -1,0 +1,2 @@
+import{test,expect}from'@playwright/test';
+test('Latency hour keyboard inspector and open callback work',async({page})=>{await page.goto('/#LatencyRange');const root=page.locator('.ui-ltrc');await root.getByRole('group',{name:/Latency by hour/}).focus();await page.keyboard.press('Home');await expect(root.getByRole('tooltip')).toContainText('09');await root.getByRole('button',{name:'View runs'}).click();await expect(page.getByText('Runs opened',{exact:true})).toBeVisible();});

@@ -1,0 +1,20 @@
+import { test, expect } from '@playwright/test';
+test('Findings filters by agent, opens records and reflects supplied progress', async ({ page }) => {
+ const errors: string[] = [];page.on('pageerror', error => errors.push(error.message));
+ await page.setViewportSize({width:1800,height:1100});await page.goto('/#AgentFindings');
+ const panel=page.locator('.ui-afc');await expect(panel).toBeVisible();
+ await expect(panel).toContainText('22 of 30 checks');
+ await panel.locator('.ui-afc__agent').filter({hasText:'Copy reviewer'}).click();
+ await expect(panel.locator('.ui-afc__agent').filter({hasText:'Copy reviewer'})).toHaveAttribute('aria-pressed','true');
+ await expect(panel.locator('.ui-afc__finding')).toHaveCount(1);
+ await panel.locator('.ui-afc__finding').click();
+ await expect(page.getByText('The save action needs a clearer label — Settings / Profile',{exact:true})).toBeVisible();
+ await panel.getByRole('button',{name:/Show all agents/}).click();await expect(panel.locator('.ui-afc__finding')).toHaveCount(3);
+ await expect.poll(()=>panel.evaluate(el=>el.getAnimations({subtree:true}).filter(animation=>Number.isFinite(animation.effect?.getComputedTiming().iterations)&&animation.playState==='running').length)).toBe(0);
+ await panel.screenshot({path:'/tmp/agent-findings-desktop.png',animations:'disabled'});
+ await page.getByRole('button',{name:'Complete review',exact:true}).click();
+ await expect(panel).toContainText('30 of 30 checks');await expect(panel.locator('.ui-afc__agent[data-status="done"]')).toHaveCount(3);
+ await expect(panel.locator('.ui-afc__finding').first()).toContainText('Help text review complete');
+ await page.setViewportSize({width:390,height:844});await panel.screenshot({path:'/tmp/agent-findings-mobile.png',animations:'disabled'});
+ await page.getByRole('button',{name:'Reset findings',exact:true}).click();await expect(panel).toContainText('22 of 30 checks');expect(errors).toEqual([]);
+});

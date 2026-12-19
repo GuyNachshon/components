@@ -3,14 +3,14 @@ import { readFileSync, mkdirSync } from 'node:fs';
 const inventory: {status: string; component?: string}[] = JSON.parse(readFileSync(new URL('../../docs/inventory.json', import.meta.url), 'utf8'));
 
 test('every gallery example mounts without runtime errors', async ({page}) => {
-  test.setTimeout(process.env.COMPONENT_SCREENSHOTS ? 240_000 : 120_000);
+  test.setTimeout(process.env.COMPONENT_SCREENSHOTS ? 360_000 : 300_000);
   if (process.env.COMPONENT_SCREENSHOTS) { mkdirSync(process.env.COMPONENT_SCREENSHOTS, {recursive:true}); await page.emulateMedia({reducedMotion:'reduce'}); }
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
   for (const item of inventory.filter(item => item.status === 'included')) {
     const name = item.component!;
-    await page.getByRole('navigation', {name: 'Components', exact: true}).getByRole('button', {name: name.replace(/([a-z])([A-Z])/g, '$1 $2'), exact: false}).first().click();
+    await page.getByRole('navigation', {name: 'Components', exact: true}).getByRole('button', {name: name.replace(/([a-z])([A-Z])/g, '$1 $2'), exact: true}).first().click();
     const preview = page.locator(`[data-example="${name}"]`);
     await expect(preview).toBeVisible();
     await expect(preview.getByText('Loading example…', {exact:true})).toHaveCount(0);

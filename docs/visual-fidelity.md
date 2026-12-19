@@ -1,10 +1,22 @@
+# Recovery correction
+
+The prior AgentHandoff was a newly invented confirmation card and did not match the supplied board. It is now AgentTransferRequest. AgentHandoff and AgentActivityLog now use the actual original implementations recovered from demo bundles, with typed public props and original component CSS. Demo fixtures and fake activity timers are excluded from the package.
+
+The gallery now contains 88 installable modules (77 recovered originals and 11 additions) and a separate collection of 164 original reference demos awaiting typed library APIs. These collections must not be counted as equally ready. Reference demos include their sample data and original wrapper styles.
+
+The restored handoff was visually inspected against the supplied screenshot: three agent cards, two queue columns, connecting blue paths, original marks, and the faded task stack. Automated checks cover assignment, context restoration, activity-log approvals, and mounting every reference. This is not an exhaustive visual certification of the full collection.
+
+Generated helpers preserve the original compiled implementation and therefore use an isolated TypeScript check exemption. Public interfaces, examples, package consumers, and copied source are typechecked. A future readable-source port must retain the existing visual/behavior tests.
+
+---
+
 # Visual fidelity review
 
 ## Scope
 
-All 86 exported gallery modules were included. The 75 recovered implementations were compared to their embedded editable source in the original `components/` assets. The eleven new modules were reviewed against the richer original illustrations, particularly AgentTeam, LeadSourcing, SideFolder, ModelOrbit, and LayerStack.
+The earlier audit covered 86 exported modules, not the whole original collection. The 75 recovered implementations were compared to their embedded editable source in the original `components/` assets. The eleven new modules were reviewed against the richer original illustrations, particularly AgentTeam, LeadSourcing, SideFolder, ModelOrbit, and LayerStack.
 
-The 47 compiled-only assets remain excluded from the library, as recorded in the source inventory. This work does not claim to have reconstructed them.
+That audit missed implementations embedded in demo files. It also incorrectly described every compiled-only component as blocked by unavailable runtime chunks. See the current inventory for corrected statuses.
 
 ## Findings and corrections
 

@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('experiment uses measured variants and requests selected action',async({page})=>{await page.goto('/#ExperimentCard');const root=page.locator('.ui-xcc');await root.getByRole('radio',{name:/Try it free:/}).click();await root.getByRole('button',{name:'Choose B'}).click();await expect(page.getByLabel('Experiment action')).toHaveText('b');await root.getByRole('radio',{name:'Bounce',exact:true}).click();await expect(root.getByRole('radio',{name:'Bounce',exact:true})).toBeChecked();});

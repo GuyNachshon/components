@@ -1,0 +1,6 @@
+"use client";
+import type {ComponentType,CSSProperties} from 'react';import {render} from './prompt-library-original.js';
+export interface PromptTemplate {id:string;title:string;body:string;category?:string;tone?:'blue'|'violet'|'amber'|'green'|'red'|'gray';variables?:Record<string,{description?:string;default?:string}>}
+export interface PromptLibraryProps {templates:PromptTemplate[];value?:string;defaultValue?:string;onSelect?:(id:string)=>void;/** Receives interpolated text, template and edited variables. */onUse:(text:string,template:PromptTemplate,values:Record<string,string>)=>void;/** Override clipboard writing; resolve only after successful copy. */onCopy?:(text:string)=>void|Promise<void>;onCopyError?:(error:unknown)=>void;title?:string;useLabel?:string;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Original=render as unknown as ComponentType<PromptLibraryProps>;
+export function PromptLibrary({motion=true,className,...props}:PromptLibraryProps){return <><style href="oz-prompt-library-motion" precedence="default">{`.ui-plic.oz-motion-off *,.ui-plic.oz-motion-off *::before,.ui-plic.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Original {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

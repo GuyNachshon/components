@@ -10,6 +10,7 @@
     "NOTICE.md",
     "bin",
     "src",
+    "skill",
     "LICENSE",
     "docs/agent-components.md",
     "docs/visual-fidelity.md",
@@ -45,7 +46,7 @@
     "build": "tsc -p tsconfig.build.json",
     "build:gallery": "vite build",
     "test": "node --test tests/*.test.mjs",
-    "prepack": "npm run build",
+    "prepare": "npm run build",
     "test:browser": "playwright test",
     "test:consumers": "node scripts/verify-consumers.mjs",
     "audit:visual": "node scripts/audit-visuals.mjs"

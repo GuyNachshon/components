@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {PromptLibrary} from '../dist/PromptLibrary.js';
+const render=props=>renderToStaticMarkup(createElement(PromptLibrary,{onUse:()=>{},...props})).replace(/<style[\s\S]*?<\/style>/g,'');
+const templates=[{id:'a',title:'Alpha Brief',category:'Writing',body:'Explain {topic} to {reader}.'},{id:'b',title:'Beta Review',body:'Review {draft} now.'}];
+test('caller templates render with their titles and variable holes',()=>{const html=render({templates});assert.match(html,/Alpha Brief/);assert.match(html,/Beta Review/);assert.match(html,/\{topic\}/);assert.match(html,/data-var="reader"/);});
+test('style, className and motion flag reach the root',()=>{const html=render({templates,style:{color:'red'},className:'mine'});assert.match(html,/<div class="ui-plic mine" style="color:red"/);assert.match(render({templates,motion:false}),/class="ui-plic oz-motion-off"/);});
+test('demo fixture text never leaks and empty list invents no prompts',()=>{assert.doesNotMatch(render({templates}),/Project summary|Review a draft/);const empty=render({templates:[]});assert.match(empty,/No templates yet/);assert.doesNotMatch(empty,/Project summary|Review a draft|aria-selected="true"/);});

@@ -1,0 +1,7 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./decision-table-original.js';
+export interface DecisionColumn{id:string;label:string;type?:string}
+export interface DecisionRule{id:string;when:Record<string,string>;then:Record<string,string|number>;note?:string}
+export interface DecisionTableProps{name:string;inputs:DecisionColumn[];outputs:DecisionColumn[];rules:DecisionRule[];hitPolicy?:'U'|'F'|'P'|'A'|'C';request?:{id:string;name?:string;photo?:string;values:Record<string,string|number|boolean|null>};agent?:{id:string;name:string;photo?:string;logo?:ReactNode};version?:string;history?:{id:string;name?:string;photo?:string;values:Record<string,string|number|boolean|null>}[];onPick?:(requestId:string)=>void;/** Matching rule IDs from the original evaluator; callers enforce business decisions. */onDecide?:(ruleIds:string[])=>void;pace?:number;rows?:number;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number}}
+const Original=render as unknown as ComponentType<DecisionTableProps>;
+export function DecisionTable({motion=true,className,...props}:DecisionTableProps){return <><style href="oz-decision-table-motion" precedence="default">{`.ui-dmnc.oz-motion-off *{animation:none!important;transition:none!important}`}</style><Original {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>}

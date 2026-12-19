@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {ApricotGradient} from '../dist/ApricotGradient.js';
+const render=props=>renderToStaticMarkup(createElement(ApricotGradient,props));
+test('apricot gradient renders caller content above the background',()=>{const html=render({children:'Caller headline',colors:['#fff8f1','#ffe2c4','#ffb47c','#ec6a3a','#ffd46a'],className:'hero'});assert.match(html,/Caller headline/);assert.match(html,/class="[^"]*ui-apg[^"]*hero/);assert.match(html,/--ui-apg-deep:#ec6a3a/);});
+test('apricot gradient ships no demo fixture or sample markup',()=>{const html=render({});assert.doesNotMatch(html,/apricot-gradient-demo/);assert.doesNotMatch(html,/Your headline|Caller content/);assert.doesNotMatch(html,/<div class="ui-apg-content"/);});

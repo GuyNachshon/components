@@ -1,24 +1,5 @@
 import { test, expect } from '@playwright/test';
 
-test('plan submits only selected steps, retries failures, and never invents execution', async ({ page }) => {
-  await page.goto('/agents-test.html');
-  const plan = page.getByRole('region', { name: 'Plan under review' });
-  await plan.getByRole('checkbox').uncheck();
-  await plan.getByRole('button', { name: 'Start plan' }).click();
-  await expect(plan.getByRole('alert')).toHaveText('Request rejected');
-  await page.getByLabel('Fail requests').uncheck();
-  await page.getByLabel('Delay requests').check();
-  await plan.getByRole('button', { name: 'Start plan' }).click();
-  await expect(plan.getByRole('button')).toBeDisabled();
-  await expect(plan.getByRole('checkbox')).toBeDisabled();
-  await page.getByRole('button', { name: 'Resolve request' }).click();
-  await expect(plan.getByRole('status')).toContainText('Waiting for the agent');
-  await expect(page.getByLabel('Requests', { exact: true })).toHaveText('["plan-1:required"]');
-  await expect(plan.getByText('draft', { exact: true })).toBeVisible();
-  await page.getByRole('button', { name: 'New revision' }).click();
-  await expect(plan.getByRole('button', { name: 'Start plan' })).toBeEnabled();
-});
-
 test('approval needs acknowledgement, is single-submit, and resets safely for a new request', async ({ page }) => {
   await page.goto('/agents-test.html');
   const request = page.getByRole('region', { name: 'Publish notes' });
@@ -71,7 +52,7 @@ test('run controls distinguish request acceptance from a confirmed pause', async
   await expect(page.getByRole('region', { name: 'Read-only session' }).getByRole('button', { name: 'Stop' })).toBeDisabled();
 });
 
-test('handoff exposes shared context and results expose unverified claims', async ({ page }) => {
+test('handoff exposes shared context and waits for confirmation', async ({ page }) => {
   await page.goto('/agents-test.html');
   const handoff = page.getByRole('region', { name: 'Transfer research' });
   await handoff.getByText('Context to share', { exact: false }).click();
@@ -82,20 +63,15 @@ test('handoff exposes shared context and results expose unverified claims', asyn
   await handoff.getByRole('button', { name: 'Keep here' }).click();
   await expect(handoff.getByRole('status')).toContainText('Waiting for confirmation');
   await expect(page.getByLabel('Requests', { exact: true })).toHaveText('["handoff-1:decline"]');
-  const result = page.getByRole('region', { name: 'Research output' });
-  await expect(result.getByText('unverified', { exact: true })).toBeVisible();
-  await result.getByText('View evidence').click();
-  await expect(result.getByText('Not checked yet.')).toBeVisible();
-  await expect(result.getByText('Dates are unresolved.')).toBeVisible();
   await expect(page.getByRole('region', { name: 'Expired permission' }).getByRole('button')).toHaveCount(0);
 });
 
-test('all six agent examples fit mobile and remain usable with reduced motion', async ({ page }) => {
+test('all agent examples fit mobile and remain usable with reduced motion', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  for (const name of ['AgentPlan', 'ApprovalRequest', 'AssumptionReview', 'AgentRunControls', 'AgentHandoff', 'AgentResult']) {
+  for (const name of ['ApprovalRequest', 'AssumptionReview', 'AgentRunControls', 'AgentTransferRequest']) {
     await page.goto(`/?agent=${name}#${name}`);
-    await expect(page.locator(`[data-example="${name}"] .oz-agent`)).toBeVisible();
+    await expect(page.locator(`[data-example="${name}"] .ui-agent`)).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
 });

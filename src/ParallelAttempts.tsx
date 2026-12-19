@@ -1,0 +1,6 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./parallel-attempts-original.js';
+export interface ParallelAttempt{id:string;name:string;model?:string;approach?:string;icon?:ReactNode;status:'running'|'done'|'failed';step?:string;note?:string;/** Fraction 0–1. */progress?:number;score?:number;/** Duration in milliseconds. */took?:number;cost?:number}
+export interface ParallelAttemptsProps{attempts:ParallelAttempt[];task?:string;/** Caller-confirmed selection; best score never silently selects a result. */picked?:string|null;onPick?:(attempt:ParallelAttempt)=>void;formatCost?:(cost:number)=>string;title?:string;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number}}
+const Attempts=render as unknown as ComponentType<ParallelAttemptsProps>;
+export function ParallelAttempts({motion=true,className,...props}:ParallelAttemptsProps){return <><style href="oz-parallel-attempts-motion" precedence="default">{`.ui-pac.oz-motion-off *,.ui-pac.oz-motion-off *::before,.ui-pac.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Attempts {...props} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>}

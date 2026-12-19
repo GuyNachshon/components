@@ -1,0 +1,8 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./permission-request-original.js';
+export type PermissionScope='once'|'timed'|'always';
+export interface PermissionDecision{allow:boolean;scope:PermissionScope;/** Epoch milliseconds. */at:number;until?:number}
+export interface PermissionPreview{id:string;label:string;meta?:ReactNode;icon?:ReactNode}
+export interface PermissionRequestProps{agent:{name:string;model?:string;avatar?:ReactNode};action:string;target?:string;toolIcon?:ReactNode;risk?:'safe'|'risky'|'destructive';reason?:string;preview?:PermissionPreview[];previewTitle?:string;previewLimit?:number;scopes?:PermissionScope[];scope?:PermissionScope;defaultScope?:PermissionScope;onScopeChange?:(scope:PermissionScope)=>void;/** Timed permission duration in minutes. */duration?:number;/** Caller-confirmed decision. This component does not grant or revoke permissions. */decision?:PermissionDecision|null;onDecisionChange?:(decision:PermissionDecision|null)=>void;/** Epoch milliseconds; omitted uses a live clock while timed permission is active. */now?:number;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number}}
+const Request=render as unknown as ComponentType<PermissionRequestProps>;
+export function PermissionRequest({motion=true,className,...props}:PermissionRequestProps){return <><style href="oz-permission-request-motion" precedence="default">{`.ui-prc.oz-motion-off *,.ui-prc.oz-motion-off *::before,.ui-prc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Request {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>}

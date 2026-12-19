@@ -1,0 +1,1 @@
+import{test,expect}from'@playwright/test';test('decision table evaluates supplied request',async({page})=>{await page.goto('/#DecisionTable');const box=page.locator('[data-example=DecisionTable]');await expect(box.locator('output')).toHaveText('small');await box.getByRole('button',{name:'Change request'}).click();await expect(box.locator('output')).toHaveText('large');});

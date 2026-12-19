@@ -1,0 +1,30 @@
+import { test, expect } from '@playwright/test';
+
+test('Consensus follows real vote rounds and keeps dissent visible', async ({ page }) => {
+ const errors: string[] = [];
+ page.on('pageerror', error => errors.push(error.message));
+ await page.setViewportSize({ width: 1800, height: 1100 });
+ await page.goto('/#AgentConsensus');
+ const panel = page.locator('.ui-cnsc');
+ await expect(panel).toHaveAttribute('data-state', 'open');
+ await expect(panel.getByRole('status')).toContainText('0 of 5 answered');
+ await page.getByRole('button', { name: 'Collect votes', exact: true }).click();
+ await expect(panel).toHaveAttribute('data-state', 'stuck');
+ await expect(panel.locator('.ui-cnsc__line:not([data-gone])')).toHaveCount(5);
+ await page.getByRole('button', { name: 'Reconsider votes', exact: true }).click();
+ await expect(panel).toHaveAttribute('data-state', 'agreed');
+ await expect(panel.getByRole('status')).toContainText('4 of 5 agree');
+ await expect(panel.getByRole('list', { name: 'Dissent' })).toContainText('Keeps events inside our own network');
+ await expect(panel.locator('.ui-cnsc__option[data-won]')).toContainText('Column store');
+ await expect.poll(() => panel.evaluate(el => el.getAnimations({ subtree: true }).filter(animation => Number.isFinite(animation.effect?.getComputedTiming().iterations) && animation.playState === 'running').length)).toBe(0);
+ await panel.screenshot({ path: '/tmp/agent-consensus-desktop.png', animations: 'disabled' });
+ await page.setViewportSize({ width: 390, height: 844 });
+ await expect(panel.locator('.ui-cnsc__lines')).toBeHidden();
+ await expect(panel.locator('.ui-cnsc__pick').first()).toBeVisible();
+ await panel.screenshot({ path: '/tmp/agent-consensus-mobile.png', animations: 'disabled' });
+ await page.getByRole('button', { name: 'Reset votes', exact: true }).click();
+ await expect(panel).toHaveAttribute('data-state', 'open');
+ await expect(panel.getByRole('status')).toContainText('0 of 5 answered');
+ await expect(panel.getByRole('list', { name: 'Dissent' })).toHaveCount(0);
+ expect(errors).toEqual([]);
+});

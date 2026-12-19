@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {GradientFloor} from '../dist/GradientFloor.js';
+const render=props=>renderToStaticMarkup(createElement(GradientFloor,props));
+test('gradient floor renders caller content above the floor',()=>{const html=render({children:createElement('p',null,'Caller content'),className:'mine',style:{height:240}});assert.match(html,/Caller content/);assert.match(html,/class="ui-gf mine"/);assert.match(html,/height:240px/);});
+test('gradient floor has no demo fixture leakage and freezes when motion is off',()=>{const html=render({motion:false});assert.doesNotMatch(html,/gradient-floor-demo/);assert.doesNotMatch(html,/Caller content/);assert.match(html,/data-static=""/);});

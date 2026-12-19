@@ -1,0 +1,1 @@
+.srl-demo{grid-template-columns:minmax(0,600px);justify-content:center;width:100%;display:grid}.card__preview .srl-demo{grid-template-columns:auto;align-content:start;padding:50px 16px 0;position:absolute;inset:0}.card__preview .srl-demo :is(.ui-srl,.ui-srlc){zoom:.55;width:600px}.stage .srl-demo{padding-inline:24px}@media (width<=760px){.stage .srl-demo{padding-inline:0}}

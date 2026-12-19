@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('integration requests caller connection changes and exploration',async({page})=>{await page.goto('/#IntegrationPicker');const root=page.locator('.ui-ipc');await root.getByRole('combobox').fill('Calendar');await root.getByRole('switch',{name:'Connect Calendar'}).click();await expect(root.getByRole('switch',{name:'Disconnect Calendar'})).toBeChecked();await root.getByRole('button',{name:'Explore integration'}).click();await expect(page.getByLabel('Explored integration')).toHaveText('calendar');});

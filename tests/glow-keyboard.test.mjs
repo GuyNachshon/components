@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {GlowKeyboard} from '../dist/GlowKeyboard.js';
+const render=props=>renderToStaticMarkup(createElement(GlowKeyboard,props));
+test('glow keyboard renders caller placeholder and label',()=>{const html=render({placeholder:'Ask the release bot',label:'Release prompt'});assert.match(html,/placeholder="Ask the release bot"/);assert.match(html,/aria-label="Release prompt"/);});
+test('glow keyboard renders with no props and no demo fixture text',()=>{const html=render({});assert.match(html,/Ask AI anything/);assert.doesNotMatch(html,/Zermatt|sunrise climb|pack for two days/);});
+test('glow keyboard passes className and style to the root and motion=false disables animation',()=>{const html=render({className:'mine',style:{maxWidth:'480px'},motion:false});assert.match(html,/class="ui-gk mine"/);assert.match(html,/max-width:480px/);assert.match(html,/animation: none !important/);});

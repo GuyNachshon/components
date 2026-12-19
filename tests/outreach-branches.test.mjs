@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {OutreachBranches} from '../dist/OutreachBranches.js';
+const render=props=>renderToStaticMarkup(createElement(OutreachBranches,props));
+test('outreach branches renders caller tiles and label',()=>{const html=render({label:'Outbound channels',tiles:{left:'Mail',center:'Core',right:'Docs'}});assert.match(html,/Outbound channels/);assert.match(html,/Mail/);assert.match(html,/Core/);assert.match(html,/Docs/);});
+test('outreach branches has no demo fixture text and renders with no props',()=>{const html=render({});assert.match(html,/ui-ob/);assert.doesNotMatch(html,/Gmail|Slack|Notion/);});
+test('outreach branches turns off motion and passes className through',()=>{const html=render({motion:false,className:'custom-x'});assert.match(html,/class="ui-ob ui-ob-still custom-x"/);assert.doesNotMatch(render({}),/class="[^"]*ui-ob-still/);});

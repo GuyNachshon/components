@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import React from 'react';import{renderToStaticMarkup}from'react-dom/server';import{AgentInbox}from'../dist/AgentInbox.js';
+const view=props=>renderToStaticMarkup(React.createElement(AgentInbox,props));
+test('inbox renders configurable empty lanes',()=>{const html=view({tasks:[],lanes:['needs'],empty:'All clear'});assert.match(html,/All clear/);assert.doesNotMatch(html,/aria-label="Running"/);});
+test('inbox action buttons are disabled without consumer callbacks',()=>{const html=view({tasks:[{id:'a',title:'Approve custom work',status:'waiting'}]});assert.match(html,/disabled=""[^>]*>Reject/);assert.match(html,/disabled=""[^>]*>Approve/);assert.doesNotMatch(html,/class="ui-aic__time"/);});
+test('inbox preserves fixed elapsed and custom steps without business fixtures',()=>{const html=view({tasks:[{id:'a',title:'My work',status:'done',elapsed:12000,steps:[{label:'Custom step'}]}],view:'list'});assert.match(html,/12s/);assert.match(html,/Custom step/);assert.match(html,/data-view="list"/);});

@@ -1,0 +1,8 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './guardrail-funnel-original.js';
+export interface GuardrailFunnelExample {id:string;text:string;match?:string;replace?:string;code?:boolean;logo?:ReactNode;rule?:string;at?:string;action?:string;resolved?:string}
+export interface GuardrailFunnelStage {id:string;label:string;passed:number;blocked?:number;changed?:number;verb?:string;changedVerb?:string;hint?:string;tone?:'gray'|'blue'|'pink'|'red'|'purple'|'orange'|'amber'|'green'|'teal';icon?:'requests'|'input'|'pii'|'tool'|'output'|'delivered';examples?:GuardrailFunnelExample[];parts?:{id:string;label:string;value:number;note?:string}[]}
+export interface GuardrailFunnelProps {stages:GuardrailFunnelStage[];title?:string;agent?:string;ranges?:string[];range?:string;onRangeChange?:(range:string)=>void;live?:boolean;stage?:string;defaultStage?:string;onStageChange?:(stageId:string)=>void;onAction?:(stageId:string,exampleId:string)=>void;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Funnel=render as unknown as ComponentType<GuardrailFunnelProps>;
+/** Visualizes supplied aggregate checks; actions request caller handling and never resolve themselves. */
+export function GuardrailFunnel({motion=true,className,...props}:GuardrailFunnelProps){return <><style href="oz-guardrail-funnel-motion" precedence="default">{`.ui-gdfc.oz-motion-off *,.ui-gdfc.oz-motion-off *::before,.ui-gdfc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Funnel {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

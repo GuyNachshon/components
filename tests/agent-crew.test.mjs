@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import React from 'react';import{renderToStaticMarkup}from'react-dom/server';import{AgentCrew}from'../dist/AgentCrew.js';
+const view=props=>renderToStaticMarkup(React.createElement(AgentCrew,props));
+test('crew accepts consumer empty state',()=>{assert.match(view({root:null,empty:'No assigned agents'}),/No assigned agents/);});
+test('crew uses supplied hierarchy and clamps context',()=>{const html=view({root:{id:'a',name:'Custom lead',status:'active',context:2,children:[{id:'b',name:'Custom child',status:'waiting'}]}});assert.match(html,/Custom lead/);assert.match(html,/context 100%/);assert.match(html,/2 agents/);assert.match(html,/1 needs you/);assert.doesNotMatch(html,/Researcher/);});
+test('crew renders custom project and optional tool artwork',()=>{const html=view({root:{id:'a',name:'One',status:'idle',tools:[{name:'Local files',logo:React.createElement('span',null,'F')}]},projects:[{id:'p',name:'My project'}],project:'p'});assert.match(html,/My project/);assert.match(html,/>F</);assert.match(html,/1 agent/);});

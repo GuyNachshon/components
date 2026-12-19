@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties} from 'react';import {render} from './memory-panel-original.js';
+export interface MemoryPanelMemory {id:string;text:string;category:string;source?:string;date?:string;paused?:boolean}
+export interface MemoryPanelProps {memories:MemoryPanelMemory[];onChange:(memories:MemoryPanelMemory[])=>void;onAdd?:(memory:MemoryPanelMemory)=>void;onEdit?:(id:string,text:string)=>void;onPause?:(id:string,paused:boolean)=>void;onForget?:(id:string)=>void;onRestore?:(memory:MemoryPanelMemory)=>void;enabled?:boolean;defaultEnabled?:boolean;onEnabledChange?:(enabled:boolean)=>void;categories?:string[];title?:string;maxHeight?:number;undoFor?:number;addedSource?:string;createMemory?:(text:string,category:string)=>MemoryPanelMemory;action?:{label:string;onClick:()=>void};motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Panel=render as unknown as ComponentType<MemoryPanelProps>;
+/** Edits supplied memory records. Apply onChange and enabled changes to your application's persistence and memory system. */
+export function MemoryPanel({motion=true,className,...props}:MemoryPanelProps){return <><style href="oz-memory-panel-motion" precedence="default">{`.ui-mpc.oz-motion-off *,.ui-mpc.oz-motion-off *::before,.ui-mpc.oz-motion-off *::after{animation:none!important;transition:none!important}.ui-mpc.oz-motion-off [data-out]{display:none}`}</style><Panel {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

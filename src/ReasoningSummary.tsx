@@ -1,0 +1,8 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './reasoning-summary-original.js';
+export interface ReasoningSummaryStep {id:string;kind:string;label:string;model?:string;/** Reported duration in milliseconds. */ms:number;running?:boolean}
+export interface ReasoningSummaryModel {id:string;name:string;role:string;provider?:string;logo?:ReactNode;effort?:'low'|'medium'|'high'|'max';tokens?:{input?:number;output?:number};cost?:number;note?:string}
+export interface ReasoningSummarySource {id:string;name:string;logo?:ReactNode;href?:string;detail?:string}
+export interface ReasoningSummaryProps {/** Public activity summaries supplied by your application. */steps:ReasoningSummaryStep[];models?:ReasoningSummaryModel[];sources?:ReasoningSummarySource[];sourceCount?:number;running?:boolean;/** Estimated total duration in milliseconds; omitted means no invented completion percentage. */estimate?:number;kinds?:Record<string,{label:string;color:string;icon?:ReactNode}>;defaultOpen?:boolean;agent?:{id:string;color?:string};motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Summary=render as unknown as ComponentType<ReasoningSummaryProps>;
+export function ReasoningSummary({motion=true,className,...props}:ReasoningSummaryProps){return <><style href="oz-reasoning-summary-motion" precedence="default">{`.ui-rsc.oz-motion-off *,.ui-rsc.oz-motion-off *::before,.ui-rsc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Summary {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

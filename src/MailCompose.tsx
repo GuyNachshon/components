@@ -1,0 +1,9 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./mail-compose-original.js';
+export interface MailPerson{id:string;name:string;email:string;avatar?:string}
+export interface MailModel{name:string;logo?:ReactNode}
+export type MailSegment=string|{variable:string;tone?:'pink'|'blue'|'teal'|'green'|'amber'|'purple'}|{chip:string;icon?:ReactNode;href?:string};
+export interface ComposedMail{subject:string;text:string;to:MailPerson[];model?:string;files:File[]}
+export interface MailComposeProps{/** Initial editable draft. Remount with a new key to load another draft. */subject?:string;from?:MailPerson;to?:MailPerson[];contacts?:MailPerson[];lines?:MailSegment[][];/** Animate the supplied draft text; this does not generate content. */writing?:boolean;speed?:number;onWritten?:()=>void;agent?:{id:string;name:string;color?:string};model?:MailModel;models?:MailModel[];onModelChange?:(model:MailModel)=>void;activity?:string;onDraft?:()=>void;onPrompt?:(prompt:string)=>void;promptPlaceholder?:string;onChange?:(draft:{subject:string;text:string})=>void;onRecipientsChange?:(people:MailPerson[])=>void;onAttach?:(files:File[])=>void;/** Sent appears only after this promise resolves; rejection leaves the draft available to retry. */onSend?:(mail:ComposedMail)=>void|Promise<void>;onDiscard?:()=>void;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number}}
+const Compose=render as unknown as ComponentType<MailComposeProps>;
+export function MailCompose({motion=true,className,...props}:MailComposeProps){return <><style href="oz-mail-compose-motion" precedence="default">{`.ui-mcmpc.oz-motion-off *,.ui-mcmpc.oz-motion-off *::before,.ui-mcmpc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Compose {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>}

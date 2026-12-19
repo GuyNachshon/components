@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties} from 'react';import {render} from './agent-plan-original.js';
+export interface AgentPlanOriginalStep {id:string;title:string;detail?:string;tool?:string;status?:'pending'|'active'|'done'|'failed'|'skipped';error?:string;duration?:number;startedAt?:number}
+export interface AgentPlanOriginalProps {steps?:AgentPlanOriginalStep[];defaultSteps?:AgentPlanOriginalStep[];status?:'draft'|'running'|'done';onChange?:(steps:AgentPlanOriginalStep[])=>void;onRun?:(steps:AgentPlanOriginalStep[])=>void;onCancel?:()=>void;onRetry?:(stepId:string)=>void;title?:string;estimate?:string;startedAt?:number;duration?:number;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Plan=render as unknown as ComponentType<AgentPlanOriginalProps>;
+/** Original editable/reorderable plan; durations are milliseconds and starts are epoch milliseconds. */
+export function AgentPlanOriginal({motion=true,className,...props}:AgentPlanOriginalProps){return <><style href="oz-plan-original-motion" precedence="default">{`.ui-plc.oz-motion-off *, .ui-plc.oz-motion-off *::before, .ui-plc.oz-motion-off *::after{animation:none!important;transition:none!important}.ui-plc.oz-motion-off .ui-plc__draw{stroke-dashoffset:0}.ui-plc.oz-motion-off .ui-plc__shimmer::after{display:none}`}</style><Plan {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}
