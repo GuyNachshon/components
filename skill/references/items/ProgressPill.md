@@ -4,7 +4,7 @@ A compact pill for a running task showing task name, who is working, the current
 
 - Group: Agents
 - Import: `import { ProgressPill } from "@guynachshon/components/ProgressPill";`
-- Copy the source: `npx @guynachshon/components add ProgressPill`
+- Copy the source: `npx github:GuyNachshon/components add ProgressPill`
 - Source: `src/ProgressPill.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

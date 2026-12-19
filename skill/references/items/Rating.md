@@ -4,7 +4,7 @@ A star rating from 1 to 5, or thumbs up and down, with hover preview, click to s
 
 - Group: Inputs
 - Import: `import { Rating } from "@guynachshon/components/Rating";`
-- Copy the source: `npx @guynachshon/components add Rating`
+- Copy the source: `npx github:GuyNachshon/components add Rating`
 - Source: `src/Rating.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

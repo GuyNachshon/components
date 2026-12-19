@@ -4,7 +4,7 @@ A tournament bracket where a judge compares contenders head to head, showing rou
 
 - Group: Oversight
 - Import: `import { JudgeBracket } from "@guynachshon/components/JudgeBracket";`
-- Copy the source: `npx @guynachshon/components add JudgeBracket`
+- Copy the source: `npx github:GuyNachshon/components add JudgeBracket`
 - Source: `src/JudgeBracket.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

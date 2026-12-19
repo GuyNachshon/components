@@ -4,7 +4,7 @@ A stack of issue cards showing priority, age, affected user count, diff size, li
 
 - Group: Agents
 - Import: `import { AgentIssueStack } from "@guynachshon/components/AgentIssueStack";`
-- Copy the source: `npx @guynachshon/components add AgentIssueStack`
+- Copy the source: `npx github:GuyNachshon/components add AgentIssueStack`
 - Source: `src/AgentIssueStack.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

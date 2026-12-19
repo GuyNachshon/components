@@ -4,7 +4,7 @@ A chart that breaks records down by a chosen dimension and measure, such as coun
 
 - Group: Charts & data
 - Import: `import { BreakdownChart } from "@guynachshon/components/BreakdownChart";`
-- Copy the source: `npx @guynachshon/components add BreakdownChart`
+- Copy the source: `npx github:GuyNachshon/components add BreakdownChart`
 - Source: `src/BreakdownChart.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ An animated hub-and-spoke diagram where a central card cycles through integratio
 
 - Group: Apps
 - Import: `import { IntegrationFlow } from "@guynachshon/components/IntegrationFlow";`
-- Copy the source: `npx @guynachshon/components add IntegrationFlow`
+- Copy the source: `npx github:GuyNachshon/components add IntegrationFlow`
 - Source: `src/IntegrationFlow.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

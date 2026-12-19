@@ -4,7 +4,7 @@ A card asking you to accept or decline an agent handing a task to another agent,
 
 - Group: Agents
 - Import: `import { AgentTransferRequest } from "@guynachshon/components/AgentTransferRequest";`
-- Copy the source: `npx @guynachshon/components add AgentTransferRequest`
+- Copy the source: `npx github:GuyNachshon/components add AgentTransferRequest`
 - Source: `src/AgentTransferRequest.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A grouped timeline of agent actions such as reads, edits and tool calls, with fi
 
 - Group: Agents
 - Import: `import { AgentActivityLog } from "@guynachshon/components/AgentActivityLog";`
-- Copy the source: `npx @guynachshon/components add AgentActivityLog`
+- Copy the source: `npx github:GuyNachshon/components add AgentActivityLog`
 - Source: `src/AgentActivityLog.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

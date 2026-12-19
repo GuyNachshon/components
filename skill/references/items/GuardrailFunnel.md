@@ -4,7 +4,7 @@ A funnel of guardrail check stages showing how many requests pass or are blocked
 
 - Group: Oversight
 - Import: `import { GuardrailFunnel } from "@guynachshon/components/GuardrailFunnel";`
-- Copy the source: `npx @guynachshon/components add GuardrailFunnel`
+- Copy the source: `npx github:GuyNachshon/components add GuardrailFunnel`
 - Source: `src/GuardrailFunnel.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

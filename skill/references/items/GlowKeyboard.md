@@ -4,7 +4,7 @@ A glass AI prompt field above a glass keyboard whose keys light up as you type, 
 
 - Group: Effects
 - Import: `import { GlowKeyboard } from "@guynachshon/components/GlowKeyboard";`
-- Copy the source: `npx @guynachshon/components add GlowKeyboard`
+- Copy the source: `npx github:GuyNachshon/components add GlowKeyboard`
 - Source: `src/GlowKeyboard.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

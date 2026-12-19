@@ -4,7 +4,7 @@ A searchable, categorized directory of integrations with connect and disconnect 
 
 - Group: Apps
 - Import: `import { AppDirectory } from "@guynachshon/components/AppDirectory";`
-- Copy the source: `npx @guynachshon/components add AppDirectory`
+- Copy the source: `npx github:GuyNachshon/components add AppDirectory`
 - Source: `src/AppDirectory.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

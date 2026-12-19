@@ -4,7 +4,7 @@ A card asking the user to decide one or more open questions, each with answer bu
 
 - Group: Oversight
 - Import: `import { DecisionCard } from "@guynachshon/components/DecisionCard";`
-- Copy the source: `npx @guynachshon/components add DecisionCard`
+- Copy the source: `npx github:GuyNachshon/components add DecisionCard`
 - Source: `src/DecisionCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -12,7 +12,7 @@ async function main(args) {
   const names = (await readdir(join(packageRoot, 'src'))).filter(name => name.endsWith('.tsx')).map(name => name.slice(0, -4)).sort();
   const [command, ...rest] = args;
   if (!command || command === '--help' || command === 'help') {
-    console.log('Usage: npx @guynachshon/components list\n       npx @guynachshon/components add Button TextField [--dir src/components/ui]\n\nCopies editable React 19 components into your app. Existing files are never overwritten.');
+    console.log('Usage: npx github:GuyNachshon/components list\n       npx github:GuyNachshon/components add Button TextField [--dir src/components/ui]\n\nCopies editable React 19 components into your app. Existing files are never overwritten.');
     return;
   }
   if (command === 'list') { console.log(names.join('\n')); return; }

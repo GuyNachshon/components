@@ -78,7 +78,7 @@ function itemMd({ name, key, fileName, summary, props, native }) {
     summary, '',
     `- Group: ${group}`,
     `- Import: \`import { ${name} } from "@guynachshon/components/${fileName}";\``,
-    `- Copy the source: \`npx @guynachshon/components add ${fileName}\``,
+    `- Copy the source: \`npx github:GuyNachshon/components add ${fileName}\``,
     `- Source: \`src/${fileName}.tsx\``,
     `- Theming: ${readsTokens(`${fileName}.tsx`) ? 'reads the `--oz-` tokens (see DESIGN.md)' : 'fixed colors; does not read the `--oz-` tokens'}`, '',
     '## Props', '',

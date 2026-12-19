@@ -4,7 +4,7 @@ A diagram of messages between agents, people and tools that marks untrusted sour
 
 - Group: Oversight
 - Import: `import { TaintFlow } from "@guynachshon/components/TaintFlow";`
-- Copy the source: `npx @guynachshon/components add TaintFlow`
+- Copy the source: `npx github:GuyNachshon/components add TaintFlow`
 - Source: `src/TaintFlow.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

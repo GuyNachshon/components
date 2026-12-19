@@ -4,7 +4,7 @@ A step-by-step plan compared with actual progress over time, showing dependencie
 
 - Group: Agents
 - Import: `import { PlanVsActual } from "@guynachshon/components/PlanVsActual";`
-- Copy the source: `npx @guynachshon/components add PlanVsActual`
+- Copy the source: `npx github:GuyNachshon/components add PlanVsActual`
 - Source: `src/PlanVsActual.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

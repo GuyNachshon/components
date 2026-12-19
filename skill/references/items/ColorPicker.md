@@ -4,7 +4,7 @@ A swatch button that opens a color card with a saturation area, hue and opacity 
 
 - Group: Inputs
 - Import: `import { ColorPicker } from "@guynachshon/components/ColorPicker";`
-- Copy the source: `npx @guynachshon/components add ColorPicker`
+- Copy the source: `npx github:GuyNachshon/components add ColorPicker`
 - Source: `src/ColorPicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

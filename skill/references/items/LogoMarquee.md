@@ -4,7 +4,7 @@ A continuously scrolling strip of logos with soft edge fades; hover slows it, dr
 
 - Group: Effects
 - Import: `import { LogoMarquee } from "@guynachshon/components/LogoMarquee";`
-- Copy the source: `npx @guynachshon/components add LogoMarquee`
+- Copy the source: `npx github:GuyNachshon/components add LogoMarquee`
 - Source: `src/LogoMarquee.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

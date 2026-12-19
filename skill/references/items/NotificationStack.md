@@ -4,7 +4,7 @@ A stack of notice cards where only the front is readable and the rest peek below
 
 - Group: Overlays
 - Import: `import { NotificationStack } from "@guynachshon/components/NotificationStack";`
-- Copy the source: `npx @guynachshon/components add NotificationStack`
+- Copy the source: `npx github:GuyNachshon/components add NotificationStack`
 - Source: `src/NotificationStack.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -47,6 +47,10 @@ Peer dependencies: `react` and `react-dom` ^19. Pick one way in for the whole ap
 
 **Import from the package** (updates arrive with the package):
 
+```bash
+npm install github:GuyNachshon/components
+```
+
 ```tsx
 import { ToolCallCard } from "@guynachshon/components/ToolCallCard";
 ```
@@ -57,8 +61,8 @@ The per-component path keeps bundles small. The root entry
 **Copy the source** (the app owns the files and can change them):
 
 ```bash
-npx @guynachshon/components list
-npx @guynachshon/components add ToolCallCard ApprovalCard --dir src/components/ui
+npx github:GuyNachshon/components list
+npx github:GuyNachshon/components add ToolCallCard ApprovalCard --dir src/components/ui
 ```
 
 `add` copies the component and the shared files it imports, and never overwrites an

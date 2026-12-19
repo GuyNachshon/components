@@ -21,7 +21,7 @@ ships in the package under `skill/`.
    actions, charts, tables, pickers. Find it in `skill/references/catalog.md` and read
    `skill/references/items/<Name>.md` before using it.
 2. Import from `@guynachshon/components/<Name>`, or copy the source with
-   `npx @guynachshon/components add <Name>`. Use one way for the whole app.
+   `npx github:GuyNachshon/components add <Name>`. Use one way for the whole app.
 3. Use only documented props. Don't restyle a component from outside: `className` and
    `style` are for layout. Brand colors, font and radius go into the `--oz-` tokens in
    the global CSS, with a value for dark mode too (`skill/DESIGN.md`).

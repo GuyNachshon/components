@@ -4,7 +4,7 @@ A swim-lane timeline of agents and sub-agents showing each task over time, with 
 
 - Group: Agents
 - Import: `import { MissionTimeline } from "@guynachshon/components/MissionTimeline";`
-- Copy the source: `npx @guynachshon/components add MissionTimeline`
+- Copy the source: `npx github:GuyNachshon/components add MissionTimeline`
 - Source: `src/MissionTimeline.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

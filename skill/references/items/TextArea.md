@@ -4,7 +4,7 @@ A multi line text field with label, hint, error, character counter, height that 
 
 - Group: Inputs
 - Import: `import { TextArea } from "@guynachshon/components/TextArea";`
-- Copy the source: `npx @guynachshon/components add TextArea`
+- Copy the source: `npx github:GuyNachshon/components add TextArea`
 - Source: `src/TextArea.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

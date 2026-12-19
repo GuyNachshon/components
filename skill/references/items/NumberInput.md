@@ -4,7 +4,7 @@ A numeric field with minus and plus buttons, arrow and page keys, optional unit,
 
 - Group: Inputs
 - Import: `import { NumberInput } from "@guynachshon/components/NumberInput";`
-- Copy the source: `npx @guynachshon/components add NumberInput`
+- Copy the source: `npx github:GuyNachshon/components add NumberInput`
 - Source: `src/NumberInput.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

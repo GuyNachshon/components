@@ -4,7 +4,7 @@ A source-by-source trail showing how an agent's confidence in an answer changes 
 
 - Group: Oversight
 - Import: `import { BeliefTrail } from "@guynachshon/components/BeliefTrail";`
-- Copy the source: `npx @guynachshon/components add BeliefTrail`
+- Copy the source: `npx github:GuyNachshon/components add BeliefTrail`
 - Source: `src/BeliefTrail.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

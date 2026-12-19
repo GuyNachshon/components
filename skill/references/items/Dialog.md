@@ -4,7 +4,7 @@ A modal dialog on a dimmed backdrop with title, description, content, footer act
 
 - Group: Overlays
 - Import: `import { Dialog } from "@guynachshon/components/Dialog";`
-- Copy the source: `npx @guynachshon/components add Dialog`
+- Copy the source: `npx github:GuyNachshon/components add Dialog`
 - Source: `src/Dialog.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

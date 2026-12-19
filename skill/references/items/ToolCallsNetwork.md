@@ -4,7 +4,7 @@ A network style waterfall of an agent run's model and tool calls with timing, st
 
 - Group: AI & models
 - Import: `import { ToolCallsNetwork } from "@guynachshon/components/ToolCallsNetwork";`
-- Copy the source: `npx @guynachshon/components add ToolCallsNetwork`
+- Copy the source: `npx github:GuyNachshon/components add ToolCallsNetwork`
 - Source: `src/ToolCallsNetwork.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

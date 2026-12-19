@@ -4,7 +4,7 @@ A dashboard of key metrics with switchable date ranges and segments, comparing c
 
 - Group: Charts & data
 - Import: `import { KpiBoard } from "@guynachshon/components/KpiBoard";`
-- Copy the source: `npx @guynachshon/components add KpiBoard`
+- Copy the source: `npx github:GuyNachshon/components add KpiBoard`
 - Source: `src/KpiBoard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

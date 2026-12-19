@@ -4,7 +4,7 @@ A Petri net diagram of places holding tokens and transitions with agent or perso
 
 - Group: Agents
 - Import: `import { PetriNet } from "@guynachshon/components/PetriNet";`
-- Copy the source: `npx @guynachshon/components add PetriNet`
+- Copy the source: `npx github:GuyNachshon/components add PetriNet`
 - Source: `src/PetriNet.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A tree of decisions where the user picks a choice or types a custom instruction,
 
 - Group: Oversight
 - Import: `import { DecisionTree } from "@guynachshon/components/DecisionTree";`
-- Copy the source: `npx @guynachshon/components add DecisionTree`
+- Copy the source: `npx github:GuyNachshon/components add DecisionTree`
 - Source: `src/DecisionTree.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

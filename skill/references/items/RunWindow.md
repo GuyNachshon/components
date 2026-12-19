@@ -4,7 +4,7 @@ A day timeline where you drag start and end handles to set the time window an ag
 
 - Group: Agents
 - Import: `import { RunWindow } from "@guynachshon/components/RunWindow";`
-- Copy the source: `npx @guynachshon/components add RunWindow`
+- Copy the source: `npx github:GuyNachshon/components add RunWindow`
 - Source: `src/RunWindow.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

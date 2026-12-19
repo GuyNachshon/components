@@ -4,7 +4,7 @@ A step-by-step pipeline showing an input moving through processing steps to a fi
 
 - Group: Oversight
 - Import: `import { DecisionPipeline } from "@guynachshon/components/DecisionPipeline";`
-- Copy the source: `npx @guynachshon/components add DecisionPipeline`
+- Copy the source: `npx github:GuyNachshon/components add DecisionPipeline`
 - Source: `src/DecisionPipeline.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A collapsible tree of agents with status, cost, elapsed time and step history, w
 
 - Group: Agents
 - Import: `import { AgentFleet } from "@guynachshon/components/AgentFleet";`
-- Copy the source: `npx @guynachshon/components add AgentFleet`
+- Copy the source: `npx github:GuyNachshon/components add AgentFleet`
 - Source: `src/AgentFleet.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A progress display for a transfer between two endpoints, showing percent complet
 
 - Group: Agents
 - Import: `import { RunTransit } from "@guynachshon/components/RunTransit";`
-- Copy the source: `npx @guynachshon/components add RunTransit`
+- Copy the source: `npx github:GuyNachshon/components add RunTransit`
 - Source: `src/RunTransit.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

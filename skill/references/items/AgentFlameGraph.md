@@ -4,7 +4,7 @@ A flame graph of a run showing nested agent, model and tool calls as time-scaled
 
 - Group: Agents
 - Import: `import { AgentFlameGraph } from "@guynachshon/components/AgentFlameGraph";`
-- Copy the source: `npx @guynachshon/components add AgentFlameGraph`
+- Copy the source: `npx github:GuyNachshon/components add AgentFlameGraph`
 - Source: `src/AgentFlameGraph.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

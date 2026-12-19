@@ -5,7 +5,7 @@ Give it the real layout's class, so the grid or list is the same one the data fi
 
 - Group: Layout
 - Import: `import { Loading } from "@guynachshon/components/SkeletonClean";`
-- Copy the source: `npx @guynachshon/components add SkeletonClean`
+- Copy the source: `npx github:GuyNachshon/components add SkeletonClean`
 - Source: `src/SkeletonClean.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

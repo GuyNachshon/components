@@ -4,7 +4,7 @@ A round picture of a person that falls back to initials on a soft color, with wo
 
 - Group: Layout
 - Import: `import { Avatar } from "@guynachshon/components/Avatar";`
-- Copy the source: `npx @guynachshon/components add Avatar`
+- Copy the source: `npx github:GuyNachshon/components add Avatar`
 - Source: `src/Avatar.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

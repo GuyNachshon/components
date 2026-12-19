@@ -4,7 +4,7 @@ A date range field with a two-month calendar, preset ranges, and an optional com
 
 - Group: Inputs
 - Import: `import { DateRangePicker } from "@guynachshon/components/DateRangePicker";`
-- Copy the source: `npx @guynachshon/components add DateRangePicker`
+- Copy the source: `npx github:GuyNachshon/components add DateRangePicker`
 - Source: `src/DateRangePicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

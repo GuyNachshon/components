@@ -4,7 +4,7 @@ A cycle diagram of agent steps such as plan, build and test, showing status, tim
 
 - Group: Agents
 - Import: `import { AgentLoop } from "@guynachshon/components/AgentLoop";`
-- Copy the source: `npx @guynachshon/components add AgentLoop`
+- Copy the source: `npx github:GuyNachshon/components add AgentLoop`
 - Source: `src/AgentLoop.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

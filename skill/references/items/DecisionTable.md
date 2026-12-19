@@ -4,7 +4,7 @@ A rules table with input and output columns and a hit policy that evaluates a re
 
 - Group: Oversight
 - Import: `import { DecisionTable } from "@guynachshon/components/DecisionTable";`
-- Copy the source: `npx @guynachshon/components add DecisionTable`
+- Copy the source: `npx github:GuyNachshon/components add DecisionTable`
 - Source: `src/DecisionTable.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A preview card that opens when the pointer rests on or keyboard focuses a trigge
 
 - Group: Overlays
 - Import: `import { HoverCard } from "@guynachshon/components/HoverCard";`
-- Copy the source: `npx @guynachshon/components add HoverCard`
+- Copy the source: `npx github:GuyNachshon/components add HoverCard`
 - Source: `src/HoverCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

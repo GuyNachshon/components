@@ -4,7 +4,7 @@ A review screen for fields extracted from documents, where the user checks each 
 
 - Group: Oversight
 - Import: `import { ExtractionReview } from "@guynachshon/components/ExtractionReview";`
-- Copy the source: `npx @guynachshon/components add ExtractionReview`
+- Copy the source: `npx github:GuyNachshon/components add ExtractionReview`
 - Source: `src/ExtractionReview.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

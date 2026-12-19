@@ -4,7 +4,7 @@ A recap of agent activity over a time window, grouping events as done, needs you
 
 - Group: Agents
 - Import: `import { AgentRecap } from "@guynachshon/components/AgentRecap";`
-- Copy the source: `npx @guynachshon/components add AgentRecap`
+- Copy the source: `npx github:GuyNachshon/components add AgentRecap`
 - Source: `src/AgentRecap.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

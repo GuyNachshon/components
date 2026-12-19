@@ -4,7 +4,7 @@ A confirmation dialog for one decision, with focus on the safe button, no backdr
 
 - Group: Overlays
 - Import: `import { AlertDialog } from "@guynachshon/components/Dialog";`
-- Copy the source: `npx @guynachshon/components add Dialog`
+- Copy the source: `npx github:GuyNachshon/components add Dialog`
 - Source: `src/Dialog.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

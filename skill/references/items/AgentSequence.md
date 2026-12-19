@@ -4,7 +4,7 @@ A sequence diagram of people, agents and tools as lifelines, with timed call and
 
 - Group: Agents
 - Import: `import { AgentSequence } from "@guynachshon/components/AgentSequence";`
-- Copy the source: `npx @guynachshon/components add AgentSequence`
+- Copy the source: `npx github:GuyNachshon/components add AgentSequence`
 - Source: `src/AgentSequence.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

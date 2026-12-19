@@ -4,7 +4,7 @@ A visualization of work passing between agents over time, showing each handoff, 
 
 - Group: Agents
 - Import: `import { HandoffRelay } from "@guynachshon/components/HandoffRelay";`
-- Copy the source: `npx @guynachshon/components add HandoffRelay`
+- Copy the source: `npx github:GuyNachshon/components add HandoffRelay`
 - Source: `src/HandoffRelay.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

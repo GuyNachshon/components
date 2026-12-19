@@ -4,7 +4,7 @@ A filter card with removable chips for active filters and collapsible groups of 
 
 - Group: Overlays
 - Import: `import { FilterMenu } from "@guynachshon/components/FilterMenu";`
-- Copy the source: `npx @guynachshon/components add FilterMenu`
+- Copy the source: `npx github:GuyNachshon/components add FilterMenu`
 - Source: `src/FilterMenu.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

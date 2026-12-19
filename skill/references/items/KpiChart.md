@@ -4,7 +4,7 @@ A multi-series metric chart with a headline value and delta, where hover or arro
 
 - Group: Charts & data
 - Import: `import { KpiChart } from "@guynachshon/components/KpiChart";`
-- Copy the source: `npx @guynachshon/components add KpiChart`
+- Copy the source: `npx github:GuyNachshon/components add KpiChart`
 - Source: `src/KpiChart.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

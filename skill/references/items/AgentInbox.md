@@ -4,7 +4,7 @@ A task inbox for agent work, switchable between board and list, showing status, 
 
 - Group: Agents
 - Import: `import { AgentInbox } from "@guynachshon/components/AgentInbox";`
-- Copy the source: `npx @guynachshon/components add AgentInbox`
+- Copy the source: `npx github:GuyNachshon/components add AgentInbox`
 - Source: `src/AgentInbox.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

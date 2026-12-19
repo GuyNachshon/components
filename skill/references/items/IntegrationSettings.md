@@ -4,7 +4,7 @@ A settings form for one integration with an enable toggle, generated key, time z
 
 - Group: Apps
 - Import: `import { IntegrationSettings } from "@guynachshon/components/IntegrationSettings";`
-- Copy the source: `npx @guynachshon/components add IntegrationSettings`
+- Copy the source: `npx github:GuyNachshon/components add IntegrationSettings`
 - Source: `src/IntegrationSettings.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

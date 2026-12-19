@@ -4,7 +4,7 @@ An email composer with recipients, subject, and body, where an agent can animate
 
 - Group: Apps
 - Import: `import { MailCompose } from "@guynachshon/components/MailCompose";`
-- Copy the source: `npx @guynachshon/components add MailCompose`
+- Copy the source: `npx github:GuyNachshon/components add MailCompose`
 - Source: `src/MailCompose.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

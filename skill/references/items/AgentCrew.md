@@ -4,7 +4,7 @@ A tree of coordinating agents showing each one's status, current activity, conte
 
 - Group: Agents
 - Import: `import { AgentCrew } from "@guynachshon/components/AgentCrew";`
-- Copy the source: `npx @guynachshon/components add AgentCrew`
+- Copy the source: `npx github:GuyNachshon/components add AgentCrew`
 - Source: `src/AgentCrew.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

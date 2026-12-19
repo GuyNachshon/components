@@ -4,7 +4,7 @@ A text effect that fades in words or letters one by one out of a blur as they sc
 
 - Group: Effects
 - Import: `import { TextReveal } from "@guynachshon/components/TextReveal";`
-- Copy the source: `npx @guynachshon/components add TextReveal`
+- Copy the source: `npx github:GuyNachshon/components add TextReveal`
 - Source: `src/TextReveal.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

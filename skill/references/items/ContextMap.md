@@ -4,7 +4,7 @@ A block map of an agent's context window by kind and token count, with agents, b
 
 - Group: AI & models
 - Import: `import { ContextMap } from "@guynachshon/components/ContextMap";`
-- Copy the source: `npx @guynachshon/components add ContextMap`
+- Copy the source: `npx github:GuyNachshon/components add ContextMap`
 - Source: `src/ContextMap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

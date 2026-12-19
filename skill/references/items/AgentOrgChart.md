@@ -4,7 +4,7 @@ An ownership tree of people and agents showing each agent's model, status, task 
 
 - Group: Agents
 - Import: `import { AgentOrgChart } from "@guynachshon/components/AgentOrgChart";`
-- Copy the source: `npx @guynachshon/components add AgentOrgChart`
+- Copy the source: `npx github:GuyNachshon/components add AgentOrgChart`
 - Source: `src/AgentOrgChart.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

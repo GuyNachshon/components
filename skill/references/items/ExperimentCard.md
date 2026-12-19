@@ -4,7 +4,7 @@ An A/B experiment card comparing variants across selectable metrics, marking a w
 
 - Group: Oversight
 - Import: `import { ExperimentCard } from "@guynachshon/components/ExperimentCard";`
-- Copy the source: `npx @guynachshon/components add ExperimentCard`
+- Copy the source: `npx github:GuyNachshon/components add ExperimentCard`
 - Source: `src/ExperimentCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

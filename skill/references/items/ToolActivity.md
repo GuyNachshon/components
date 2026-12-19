@@ -4,7 +4,7 @@ A chart of daily tool call counts stacked by tool, with a legend and the latest 
 
 - Group: AI & models
 - Import: `import { ToolActivity } from "@guynachshon/components/ToolActivity";`
-- Copy the source: `npx @guynachshon/components add ToolActivity`
+- Copy the source: `npx github:GuyNachshon/components add ToolActivity`
 - Source: `src/ToolActivity.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

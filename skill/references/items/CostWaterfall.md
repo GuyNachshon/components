@@ -4,7 +4,7 @@ A nested waterfall of agent, model, and tool steps showing cost or tokens per st
 
 - Group: Charts & data
 - Import: `import { CostWaterfall } from "@guynachshon/components/CostWaterfall";`
-- Copy the source: `npx @guynachshon/components add CostWaterfall`
+- Copy the source: `npx github:GuyNachshon/components add CostWaterfall`
 - Source: `src/CostWaterfall.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

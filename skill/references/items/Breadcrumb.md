@@ -4,7 +4,7 @@ A trail of links from the top of a hierarchy to the current page, separated by s
 
 - Group: Layout
 - Import: `import { Breadcrumb } from "@guynachshon/components/Breadcrumb";`
-- Copy the source: `npx @guynachshon/components add Breadcrumb`
+- Copy the source: `npx github:GuyNachshon/components add Breadcrumb`
 - Source: `src/Breadcrumb.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

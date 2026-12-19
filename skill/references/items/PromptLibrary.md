@@ -4,7 +4,7 @@ A list of prompt templates with variable fields to fill in, a live interpolated 
 
 - Group: AI & models
 - Import: `import { PromptLibrary } from "@guynachshon/components/PromptLibrary";`
-- Copy the source: `npx @guynachshon/components add PromptLibrary`
+- Copy the source: `npx github:GuyNachshon/components add PromptLibrary`
 - Source: `src/PromptLibrary.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

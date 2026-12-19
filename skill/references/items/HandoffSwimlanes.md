@@ -4,7 +4,7 @@ Swimlanes of tasks assigned to agents or people over time, showing handoffs betw
 
 - Group: Agents
 - Import: `import { HandoffSwimlanes } from "@guynachshon/components/HandoffSwimlanes";`
-- Copy the source: `npx @guynachshon/components add HandoffSwimlanes`
+- Copy the source: `npx github:GuyNachshon/components add HandoffSwimlanes`
 - Source: `src/HandoffSwimlanes.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

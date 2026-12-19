@@ -4,7 +4,7 @@ A timeline of agents' work and waiting periods showing how long each has been bl
 
 - Group: Agents
 - Import: `import { BlockedOnYou } from "@guynachshon/components/BlockedOnYou";`
-- Copy the source: `npx @guynachshon/components add BlockedOnYou`
+- Copy the source: `npx github:GuyNachshon/components add BlockedOnYou`
 - Source: `src/BlockedOnYou.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

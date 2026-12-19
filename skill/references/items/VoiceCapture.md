@@ -4,7 +4,7 @@ A voice recording indicator with a blinking dot, level bars and an elapsed m:ss 
 
 - Group: AI & models
 - Import: `import { VoiceCapture } from "@guynachshon/components/VoiceCapture";`
-- Copy the source: `npx @guynachshon/components add VoiceCapture`
+- Copy the source: `npx github:GuyNachshon/components add VoiceCapture`
 - Source: `src/VoiceCapture.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

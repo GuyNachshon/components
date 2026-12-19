@@ -4,7 +4,7 @@ A single card listing what changed since last time, one metric per row, each wit
 
 - Group: Apps
 - Import: `import { ChangeSummary } from "@guynachshon/components/ChangeSummary";`
-- Copy the source: `npx @guynachshon/components add ChangeSummary`
+- Copy the source: `npx github:GuyNachshon/components add ChangeSummary`
 - Source: `src/ChangeSummary.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

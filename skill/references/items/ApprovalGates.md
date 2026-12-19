@@ -4,7 +4,7 @@ A list of open approval gates held by agents, each showing the action, reason, d
 
 - Group: Oversight
 - Import: `import { ApprovalGates } from "@guynachshon/components/ApprovalGates";`
-- Copy the source: `npx @guynachshon/components add ApprovalGates`
+- Copy the source: `npx github:GuyNachshon/components add ApprovalGates`
 - Source: `src/ApprovalGates.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

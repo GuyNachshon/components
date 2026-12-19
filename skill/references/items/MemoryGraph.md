@@ -4,7 +4,7 @@ A graph of an agent surrounded by its memories and tools, highlighting those rec
 
 - Group: AI & models
 - Import: `import { MemoryGraph } from "@guynachshon/components/MemoryGraph";`
-- Copy the source: `npx @guynachshon/components add MemoryGraph`
+- Copy the source: `npx github:GuyNachshon/components add MemoryGraph`
 - Source: `src/MemoryGraph.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A branching list of prompt turns where each prompt can be edited or opened, show
 
 - Group: AI & models
 - Import: `import { PromptHistory } from "@guynachshon/components/PromptHistory";`
-- Copy the source: `npx @guynachshon/components add PromptHistory`
+- Copy the source: `npx github:GuyNachshon/components add PromptHistory`
 - Source: `src/PromptHistory.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A decorative illustration of three overlapping browser windows where the front o
 
 - Group: Layout
 - Import: `import { TabOverload } from "@guynachshon/components/TabOverload";`
-- Copy the source: `npx @guynachshon/components add TabOverload`
+- Copy the source: `npx github:GuyNachshon/components add TabOverload`
 - Source: `src/TabOverload.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

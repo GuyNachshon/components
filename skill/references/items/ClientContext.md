@@ -4,7 +4,7 @@ A per-client workspace showing KPIs with sparklines, generated reports, and a no
 
 - Group: Apps
 - Import: `import { ClientContext } from "@guynachshon/components/ClientContext";`
-- Copy the source: `npx @guynachshon/components add ClientContext`
+- Copy the source: `npx github:GuyNachshon/components add ClientContext`
 - Source: `src/ClientContext.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

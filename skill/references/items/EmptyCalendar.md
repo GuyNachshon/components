@@ -4,7 +4,7 @@ A small illustration of stacked empty calendar cards with an Empty badge and a d
 
 - Group: Layout
 - Import: `import { EmptyCalendar } from "@guynachshon/components/EmptyCalendar";`
-- Copy the source: `npx @guynachshon/components add EmptyCalendar`
+- Copy the source: `npx github:GuyNachshon/components add EmptyCalendar`
 - Source: `src/EmptyCalendar.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

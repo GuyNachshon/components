@@ -4,7 +4,7 @@ A checklist panel of grouped setup tasks with progress, where the user ticks tas
 
 - Group: Agents
 - Import: `import { SetupGuide } from "@guynachshon/components/SetupGuide";`
-- Copy the source: `npx @guynachshon/components add SetupGuide`
+- Copy the source: `npx github:GuyNachshon/components add SetupGuide`
 - Source: `src/SetupGuide.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

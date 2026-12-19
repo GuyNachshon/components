@@ -4,7 +4,7 @@ A cell grid showing context window usage by part against a limit, with a warning
 
 - Group: AI & models
 - Import: `import { ContextWindow } from "@guynachshon/components/ContextWindow";`
-- Copy the source: `npx @guynachshon/components add ContextWindow`
+- Copy the source: `npx github:GuyNachshon/components add ContextWindow`
 - Source: `src/ContextWindow.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A live multi-agent session view with a message stream between you and the agents
 
 - Group: AI & models
 - Import: `import { LiveSession } from "@guynachshon/components/LiveSession";`
-- Copy the source: `npx @guynachshon/components add LiveSession`
+- Copy the source: `npx github:GuyNachshon/components add LiveSession`
 - Source: `src/LiveSession.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A timeline of a model request showing steps like load, tokenize, prefill, and de
 
 - Group: Oversight
 - Import: `import { InferenceTrace } from "@guynachshon/components/InferenceTrace";`
-- Copy the source: `npx @guynachshon/components add InferenceTrace`
+- Copy the source: `npx github:GuyNachshon/components add InferenceTrace`
 - Source: `src/InferenceTrace.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

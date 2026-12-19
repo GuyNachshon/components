@@ -4,7 +4,7 @@ An answer card for a question with numbered source citations and previews, strea
 
 - Group: AI & models
 - Import: `import { AiAnswer } from "@guynachshon/components/AiAnswer";`
-- Copy the source: `npx @guynachshon/components add AiAnswer`
+- Copy the source: `npx github:GuyNachshon/components add AiAnswer`
 - Source: `src/AiAnswer.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

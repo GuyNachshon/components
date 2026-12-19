@@ -4,7 +4,7 @@ A list of saved memories grouped by category where the user can add, edit, pause
 
 - Group: AI & models
 - Import: `import { MemoryPanel } from "@guynachshon/components/MemoryPanel";`
-- Copy the source: `npx @guynachshon/components add MemoryPanel`
+- Copy the source: `npx github:GuyNachshon/components add MemoryPanel`
 - Source: `src/MemoryPanel.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

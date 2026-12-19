@@ -4,7 +4,7 @@ An audit ledger of agent actions across systems with before and after values and
 
 - Group: Agents
 - Import: `import { AgentLedger } from "@guynachshon/components/AgentLedger";`
-- Copy the source: `npx @guynachshon/components add AgentLedger`
+- Copy the source: `npx github:GuyNachshon/components add AgentLedger`
 - Source: `src/AgentLedger.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

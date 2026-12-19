@@ -4,7 +4,7 @@ A card illustration with a product tile joined by a shining line to configurable
 
 - Group: Apps
 - Import: `import { LeadSourcing } from "@guynachshon/components/LeadSourcing";`
-- Copy the source: `npx @guynachshon/components add LeadSourcing`
+- Copy the source: `npx github:GuyNachshon/components add LeadSourcing`
 - Source: `src/LeadSourcing.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

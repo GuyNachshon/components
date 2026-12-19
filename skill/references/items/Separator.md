@@ -4,7 +4,7 @@ A thin hairline divider, horizontal or vertical, that can carry a short centered
 
 - Group: Layout
 - Import: `import { Separator } from "@guynachshon/components/Separator";`
-- Copy the source: `npx @guynachshon/components add Separator`
+- Copy the source: `npx github:GuyNachshon/components add Separator`
 - Source: `src/Separator.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

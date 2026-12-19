@@ -4,7 +4,7 @@ A map of conflicts where agents owned by different people touch the same file, t
 
 - Group: Agents
 - Import: `import { AgentOverlapMap } from "@guynachshon/components/AgentOverlapMap";`
-- Copy the source: `npx @guynachshon/components add AgentOverlapMap`
+- Copy the source: `npx github:GuyNachshon/components add AgentOverlapMap`
 - Source: `src/AgentOverlapMap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

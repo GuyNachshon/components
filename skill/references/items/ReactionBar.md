@@ -4,7 +4,7 @@ A row of like, comment, repost, and share chips that toggle on tap, with counts 
 
 - Group: Inputs
 - Import: `import { ReactionBar } from "@guynachshon/components/ReactionBar";`
-- Copy the source: `npx @guynachshon/components add ReactionBar`
+- Copy the source: `npx github:GuyNachshon/components add ReactionBar`
 - Source: `src/ReactionBar.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

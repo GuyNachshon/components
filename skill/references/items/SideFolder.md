@@ -4,7 +4,7 @@ A decorative illustration of a frosted folder on its side; on hover the pocket s
 
 - Group: Layout
 - Import: `import { SideFolder } from "@guynachshon/components/SideFolder";`
-- Copy the source: `npx @guynachshon/components add SideFolder`
+- Copy the source: `npx github:GuyNachshon/components add SideFolder`
 - Source: `src/SideFolder.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

@@ -4,7 +4,7 @@ A world map that highlights one continent, with an optional switcher to change i
 
 - Group: Charts & data
 - Import: `import { WorldMap } from "@guynachshon/components/WorldMap";`
-- Copy the source: `npx @guynachshon/components add WorldMap`
+- Copy the source: `npx github:GuyNachshon/components add WorldMap`
 - Source: `src/WorldMap.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

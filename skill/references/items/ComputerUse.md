@@ -4,7 +4,7 @@ A viewer of an agent operating a browser, with a step list, cursor and click mar
 
 - Group: AI & models
 - Import: `import { ComputerUse } from "@guynachshon/components/ComputerUse";`
-- Copy the source: `npx @guynachshon/components add ComputerUse`
+- Copy the source: `npx github:GuyNachshon/components add ComputerUse`
 - Source: `src/ComputerUse.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

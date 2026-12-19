@@ -4,7 +4,7 @@ A drag-and-drop file uploader with type and size limits, per-file progress rows 
 
 - Group: Inputs
 - Import: `import { Dropzone } from "@guynachshon/components/Dropzone";`
-- Copy the source: `npx @guynachshon/components add Dropzone`
+- Copy the source: `npx github:GuyNachshon/components add Dropzone`
 - Source: `src/Dropzone.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

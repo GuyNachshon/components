@@ -4,7 +4,7 @@ A usage chart of tokens used so far with a forecast fan of likely and possible r
 
 - Group: Charts & data
 - Import: `import { TokenForecast } from "@guynachshon/components/TokenForecast";`
-- Copy the source: `npx @guynachshon/components add TokenForecast`
+- Copy the source: `npx github:GuyNachshon/components add TokenForecast`
 - Source: `src/TokenForecast.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

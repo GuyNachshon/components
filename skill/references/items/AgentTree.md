@@ -4,7 +4,7 @@ A live tree of an agent and its sub-agents showing status, task, cost and elapse
 
 - Group: Agents
 - Import: `import { AgentTree } from "@guynachshon/components/AgentTree";`
-- Copy the source: `npx @guynachshon/components add AgentTree`
+- Copy the source: `npx github:GuyNachshon/components add AgentTree`
 - Source: `src/AgentTree.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

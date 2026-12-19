@@ -4,7 +4,7 @@ Several tool call cards folded into one quiet line such as "Used 3 tools · 2.4s
 
 - Group: AI & models
 - Import: `import { ToolCallGroup } from "@guynachshon/components/ToolCallCard";`
-- Copy the source: `npx @guynachshon/components add ToolCallCard`
+- Copy the source: `npx github:GuyNachshon/components add ToolCallCard`
 - Source: `src/ToolCallCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

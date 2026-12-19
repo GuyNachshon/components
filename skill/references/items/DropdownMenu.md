@@ -4,7 +4,7 @@ A menu opened from any trigger, with icons, shortcuts, dividers, destructive ite
 
 - Group: Overlays
 - Import: `import { DropdownMenu } from "@guynachshon/components/DropdownMenu";`
-- Copy the source: `npx @guynachshon/components add DropdownMenu`
+- Copy the source: `npx github:GuyNachshon/components add DropdownMenu`
 - Source: `src/DropdownMenu.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

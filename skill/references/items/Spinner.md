@@ -4,7 +4,7 @@ A small spinning arc in the current text color for in progress work, announced t
 
 - Group: Layout
 - Import: `import { Spinner } from "@guynachshon/components/Spinner";`
-- Copy the source: `npx @guynachshon/components add Spinner`
+- Copy the source: `npx github:GuyNachshon/components add Spinner`
 - Source: `src/Spinner.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

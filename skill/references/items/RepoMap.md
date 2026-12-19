@@ -4,7 +4,7 @@ A map of repository files sized by line count, showing which agents are reading 
 
 - Group: AI & models
 - Import: `import { RepoMap } from "@guynachshon/components/RepoMap";`
-- Copy the source: `npx @guynachshon/components add RepoMap`
+- Copy the source: `npx github:GuyNachshon/components add RepoMap`
 - Source: `src/RepoMap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

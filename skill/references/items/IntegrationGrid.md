@@ -4,7 +4,7 @@ A honeycomb-style wall of rounded logo tiles in three rows, with a larger white 
 
 - Group: Apps
 - Import: `import { IntegrationGrid } from "@guynachshon/components/IntegrationGrid";`
-- Copy the source: `npx @guynachshon/components add IntegrationGrid`
+- Copy the source: `npx github:GuyNachshon/components add IntegrationGrid`
 - Source: `src/IntegrationGrid.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

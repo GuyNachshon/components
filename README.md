@@ -15,17 +15,12 @@ Open the local URL printed by Vite. Every module has an editable, type-checked e
 
 The CLI copies editable `.tsx` files into your app, plus any required local helpers (`ui-kit.ts`, the shared visual identity, and, for agent controls, `agent-shared.ts`). Keep those helpers beside the copied components. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
 
-Once the package is published to GitHub Packages:
+Run it straight from GitHub, with no registry setup:
 
 ```sh
-# Configure once, using an account with read access to the private package.
-npm config set @guynachshon:registry https://npm.pkg.github.com --location=user
-npm login --scope=@guynachshon --registry=https://npm.pkg.github.com
-
-# Run in your React app.
-npx @guynachshon/components list
-npx @guynachshon/components add Button TextField
-npx @guynachshon/components add date-picker --dir components/ui
+npx github:GuyNachshon/components list
+npx github:GuyNachshon/components add Button TextField
+npx github:GuyNachshon/components add date-picker --dir components/ui
 ```
 
 The default output is `src/components/ui`. Import the copied source:
@@ -34,7 +29,7 @@ The default output is `src/components/ui`. Import the copied source:
 import { Button } from './components/ui/Button';
 ```
 
-**Before the first publication**, use the local archive. In this library run `npm pack`, then in your app:
+To try a local checkout instead, run `npm pack` in this library, then in your app:
 
 ```sh
 npx --yes --package /absolute/path/to/guynachshon-components-0.1.0.tgz components add Button TextField
@@ -44,11 +39,13 @@ The CLI does not install or change your app's dependencies. Your app needs React
 
 ## Install the shared library instead
 
-After the same private registry setup:
+Install from GitHub; npm builds `dist/` during install (the `prepare` script):
 
 ```sh
-npm install @guynachshon/components
+npm install github:GuyNachshon/components
 ```
+
+Pin a release with `#<tag>` or `#<commit>`. Once the package is published to GitHub Packages (`publishConfig` points there), `npm install @guynachshon/components` works too, after `npm config set @guynachshon:registry https://npm.pkg.github.com` and `npm login --scope=@guynachshon --registry=https://npm.pkg.github.com`.
 
 ```tsx
 'use client';
@@ -114,7 +111,7 @@ After creating/accessing the private repository and configuring package-write cr
 Four workflow components share the existing `--oz-*` theme variables and accept `className` / `style`. Add them with the same CLI:
 
 ```sh
-npx @guynachshon/components add FileUpload PromptComposer
+npx github:GuyNachshon/components add FileUpload PromptComposer
 ```
 
 The remote command requires the package to be published and your GitHub Packages registry authentication. Until then, use the local tarball command above after `npm pack`.

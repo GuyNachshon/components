@@ -4,7 +4,7 @@ A small dark label that appears on hover or keyboard focus of a control, with an
 
 - Group: Overlays
 - Import: `import { Tooltip } from "@guynachshon/components/Tooltip";`
-- Copy the source: `npx @guynachshon/components add Tooltip`
+- Copy the source: `npx github:GuyNachshon/components add Tooltip`
 - Source: `src/Tooltip.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

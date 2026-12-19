@@ -4,7 +4,7 @@ An animated agent card showing name, model, tools, task, running or done status,
 
 - Group: AI & models
 - Import: `import { InspectAgentCard } from "@guynachshon/components/InspectAgentCard";`
-- Copy the source: `npx @guynachshon/components add InspectAgentCard`
+- Copy the source: `npx github:GuyNachshon/components add InspectAgentCard`
 - Source: `src/InspectAgentCard.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

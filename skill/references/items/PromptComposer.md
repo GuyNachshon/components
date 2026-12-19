@@ -4,7 +4,7 @@ A chat input with a growing text area, toolbar and attachment slots, a send butt
 
 - Group: AI & models
 - Import: `import { PromptComposer } from "@guynachshon/components/PromptComposer";`
-- Copy the source: `npx @guynachshon/components add PromptComposer`
+- Copy the source: `npx github:GuyNachshon/components add PromptComposer`
 - Source: `src/PromptComposer.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

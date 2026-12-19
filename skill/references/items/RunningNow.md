@@ -4,7 +4,7 @@ A compact menu listing running tasks with step progress, a badge for those needi
 
 - Group: Agents
 - Import: `import { RunningNow } from "@guynachshon/components/RunningNow";`
-- Copy the source: `npx @guynachshon/components add RunningNow`
+- Copy the source: `npx github:GuyNachshon/components add RunningNow`
 - Source: `src/RunningNow.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

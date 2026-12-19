@@ -4,7 +4,7 @@ A card where an agent asks before acting, with a risk badge, preview, scope and 
 
 - Group: Oversight
 - Import: `import { PermissionRequest } from "@guynachshon/components/PermissionRequest";`
-- Copy the source: `npx @guynachshon/components add PermissionRequest`
+- Copy the source: `npx github:GuyNachshon/components add PermissionRequest`
 - Source: `src/PermissionRequest.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

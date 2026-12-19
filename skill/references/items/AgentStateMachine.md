@@ -4,7 +4,7 @@ A state diagram of an agent run with labeled transitions, visit counts and time 
 
 - Group: Agents
 - Import: `import { AgentStateMachine } from "@guynachshon/components/AgentStateMachine";`
-- Copy the source: `npx @guynachshon/components add AgentStateMachine`
+- Copy the source: `npx github:GuyNachshon/components add AgentStateMachine`
 - Source: `src/AgentStateMachine.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A job queue for agents showing queued, running and finished jobs with worker, pr
 
 - Group: Agents
 - Import: `import { AgentQueue } from "@guynachshon/components/AgentQueue";`
-- Copy the source: `npx @guynachshon/components add AgentQueue`
+- Copy the source: `npx github:GuyNachshon/components add AgentQueue`
 - Source: `src/AgentQueue.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A kanban board of task cards grouped into status columns, showing priority, labe
 
 - Group: Agents
 - Import: `import { TaskBoard } from "@guynachshon/components/TaskBoard";`
-- Copy the source: `npx @guynachshon/components add TaskBoard`
+- Copy the source: `npx github:GuyNachshon/components add TaskBoard`
 - Source: `src/TaskBoard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

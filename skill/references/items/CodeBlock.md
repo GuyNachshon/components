@@ -4,7 +4,7 @@ A code panel with a file name header, copy button, optional line numbers, highli
 
 - Group: Layout
 - Import: `import { CodeBlock } from "@guynachshon/components/CodeBlock";`
-- Copy the source: `npx @guynachshon/components add CodeBlock`
+- Copy the source: `npx github:GuyNachshon/components add CodeBlock`
 - Source: `src/CodeBlock.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

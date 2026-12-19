@@ -4,7 +4,7 @@ A square icon-only button in ghost, secondary, or primary styles, with optional 
 
 - Group: Inputs
 - Import: `import { IconButton } from "@guynachshon/components/IconButton";`
-- Copy the source: `npx @guynachshon/components add IconButton`
+- Copy the source: `npx github:GuyNachshon/components add IconButton`
 - Source: `src/IconButton.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A commit history list with agent and human authors, kind tags, file and line cou
 
 - Group: Oversight
 - Import: `import { CommitTrail } from "@guynachshon/components/CommitTrail";`
-- Copy the source: `npx @guynachshon/components add CommitTrail`
+- Copy the source: `npx github:GuyNachshon/components add CommitTrail`
 - Source: `src/CommitTrail.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

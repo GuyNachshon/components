@@ -4,7 +4,7 @@ A routing view where incoming messages are assigned to teams, agents or you, sho
 
 - Group: Agents
 - Import: `import { AgentMailroom } from "@guynachshon/components/AgentMailroom";`
-- Copy the source: `npx @guynachshon/components add AgentMailroom`
+- Copy the source: `npx github:GuyNachshon/components add AgentMailroom`
 - Source: `src/AgentMailroom.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A single card listing open decisions with two quick answers each, where answerin
 
 - Group: Oversight
 - Import: `import { DecisionInbox } from "@guynachshon/components/DecisionInbox";`
-- Copy the source: `npx @guynachshon/components add DecisionInbox`
+- Copy the source: `npx github:GuyNachshon/components add DecisionInbox`
 - Source: `src/DecisionInbox.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

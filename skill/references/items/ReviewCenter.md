@@ -4,7 +4,7 @@ A review queue where a person approves, rejects, edits or skips agent proposals,
 
 - Group: Oversight
 - Import: `import { ReviewCenter } from "@guynachshon/components/ReviewCenter";`
-- Copy the source: `npx @guynachshon/components add ReviewCenter`
+- Copy the source: `npx github:GuyNachshon/components add ReviewCenter`
 - Source: `src/ReviewCenter.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

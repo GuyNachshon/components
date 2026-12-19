@@ -4,7 +4,7 @@ A dated roadmap with one lane per workstream showing target and projected dates,
 
 - Group: Agents
 - Import: `import { AgentRoadmap } from "@guynachshon/components/AgentRoadmap";`
-- Copy the source: `npx @guynachshon/components add AgentRoadmap`
+- Copy the source: `npx github:GuyNachshon/components add AgentRoadmap`
 - Source: `src/AgentRoadmap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

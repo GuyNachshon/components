@@ -4,7 +4,7 @@ A decorative composer preview whose placeholder switches and an agent pill appea
 
 - Group: Agents
 - Import: `import { AgentMode } from "@guynachshon/components/AgentMode";`
-- Copy the source: `npx @guynachshon/components add AgentMode`
+- Copy the source: `npx github:GuyNachshon/components add AgentMode`
 - Source: `src/AgentMode.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

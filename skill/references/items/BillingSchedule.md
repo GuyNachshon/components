@@ -4,7 +4,7 @@ An editor for a billing schedule phase where you add product lines with price, r
 
 - Group: Charts & data
 - Import: `import { BillingSchedule } from "@guynachshon/components/BillingSchedule";`
-- Copy the source: `npx @guynachshon/components add BillingSchedule`
+- Copy the source: `npx github:GuyNachshon/components add BillingSchedule`
 - Source: `src/BillingSchedule.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A round-by-round vote board where several agents choose among options, showing e
 
 - Group: Agents
 - Import: `import { AgentConsensus } from "@guynachshon/components/AgentConsensus";`
-- Copy the source: `npx @guynachshon/components add AgentConsensus`
+- Copy the source: `npx github:GuyNachshon/components add AgentConsensus`
 - Source: `src/AgentConsensus.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

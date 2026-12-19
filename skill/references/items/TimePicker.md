@@ -4,7 +4,7 @@ A time of day field you can type into or open as a list of times at set interval
 
 - Group: Inputs
 - Import: `import { TimePicker } from "@guynachshon/components/TimePicker";`
-- Copy the source: `npx @guynachshon/components add TimePicker`
+- Copy the source: `npx github:GuyNachshon/components add TimePicker`
 - Source: `src/TimePicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

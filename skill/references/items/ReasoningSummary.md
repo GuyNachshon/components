@@ -4,7 +4,7 @@ A collapsible summary of an agent's reasoning, listing timed steps by kind with 
 
 - Group: AI & models
 - Import: `import { ReasoningSummary } from "@guynachshon/components/ReasoningSummary";`
-- Copy the source: `npx @guynachshon/components add ReasoningSummary`
+- Copy the source: `npx github:GuyNachshon/components add ReasoningSummary`
 - Source: `src/ReasoningSummary.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

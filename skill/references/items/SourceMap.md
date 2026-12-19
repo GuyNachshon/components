@@ -4,7 +4,7 @@ A viewer for fields extracted from documents that shows the source quote behind 
 
 - Group: AI & models
 - Import: `import { SourceMap } from "@guynachshon/components/SourceMap";`
-- Copy the source: `npx @guynachshon/components add SourceMap`
+- Copy the source: `npx github:GuyNachshon/components add SourceMap`
 - Source: `src/SourceMap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

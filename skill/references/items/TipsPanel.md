@@ -4,7 +4,7 @@ A white card of short tips, each with an action button that marks it done, a scr
 
 - Group: Apps
 - Import: `import { TipsPanel } from "@guynachshon/components/TipsPanel";`
-- Copy the source: `npx @guynachshon/components add TipsPanel`
+- Copy the source: `npx github:GuyNachshon/components add TipsPanel`
 - Source: `src/TipsPanel.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

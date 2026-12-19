@@ -4,7 +4,7 @@ A control bar for one agent run showing title and status with pause, resume and 
 
 - Group: Agents
 - Import: `import { AgentRunControls } from "@guynachshon/components/AgentRunControls";`
-- Copy the source: `npx @guynachshon/components add AgentRunControls`
+- Copy the source: `npx github:GuyNachshon/components add AgentRunControls`
 - Source: `src/AgentRunControls.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

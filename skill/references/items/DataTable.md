@@ -4,7 +4,7 @@ A spreadsheet-style table with sortable columns, editable cells, range selection
 
 - Group: Charts & data
 - Import: `import { DataTable } from "@guynachshon/components/DataTable";`
-- Copy the source: `npx @guynachshon/components add DataTable`
+- Copy the source: `npx github:GuyNachshon/components add DataTable`
 - Source: `src/DataTable.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

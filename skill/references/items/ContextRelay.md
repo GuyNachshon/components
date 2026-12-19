@@ -4,7 +4,7 @@ Lanes showing each agent instance's context usage against its limit, with tasks 
 
 - Group: AI & models
 - Import: `import { ContextRelay } from "@guynachshon/components/ContextRelay";`
-- Copy the source: `npx @guynachshon/components add ContextRelay`
+- Copy the source: `npx github:GuyNachshon/components add ContextRelay`
 - Source: `src/ContextRelay.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

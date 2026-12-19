@@ -4,7 +4,7 @@ A lane timeline of dependent spans that highlights the critical path, where edit
 
 - Group: Agents
 - Import: `import { CriticalPath } from "@guynachshon/components/CriticalPath";`
-- Copy the source: `npx @guynachshon/components add CriticalPath`
+- Copy the source: `npx github:GuyNachshon/components add CriticalPath`
 - Source: `src/CriticalPath.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

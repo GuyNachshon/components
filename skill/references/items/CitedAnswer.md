@@ -4,7 +4,7 @@ An answer paragraph with numbered inline citations; hovering or opening one prev
 
 - Group: AI & models
 - Import: `import { CitedAnswer } from "@guynachshon/components/CitedAnswer";`
-- Copy the source: `npx @guynachshon/components add CitedAnswer`
+- Copy the source: `npx github:GuyNachshon/components add CitedAnswer`
 - Source: `src/CitedAnswer.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

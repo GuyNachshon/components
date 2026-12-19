@@ -4,7 +4,7 @@ A live feed of messages between agents with questions, handoffs, spawns, attachm
 
 - Group: Agents
 - Import: `import { CollaborationStream } from "@guynachshon/components/CollaborationStream";`
-- Copy the source: `npx @guynachshon/components add CollaborationStream`
+- Copy the source: `npx github:GuyNachshon/components add CollaborationStream`
 - Source: `src/CollaborationStream.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

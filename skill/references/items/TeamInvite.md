@@ -4,7 +4,7 @@ A decorative animation of two connected teammates and an empty slot where a curs
 
 - Group: Agents
 - Import: `import { TeamInvite } from "@guynachshon/components/TeamInvite";`
-- Copy the source: `npx @guynachshon/components add TeamInvite`
+- Copy the source: `npx github:GuyNachshon/components add TeamInvite`
 - Source: `src/TeamInvite.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

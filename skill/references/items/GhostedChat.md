@@ -4,7 +4,7 @@ A small illustration of three unanswered outgoing messages, the last marked Read
 
 - Group: AI & models
 - Import: `import { GhostedChat } from "@guynachshon/components/GhostedChat";`
-- Copy the source: `npx @guynachshon/components add GhostedChat`
+- Copy the source: `npx github:GuyNachshon/components add GhostedChat`
 - Source: `src/GhostedChat.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

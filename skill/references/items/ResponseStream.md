@@ -4,7 +4,7 @@ A streaming model response with stop, continue, retry and copy controls, queued 
 
 - Group: AI & models
 - Import: `import { ResponseStream } from "@guynachshon/components/ResponseStream";`
-- Copy the source: `npx @guynachshon/components add ResponseStream`
+- Copy the source: `npx github:GuyNachshon/components add ResponseStream`
 - Source: `src/ResponseStream.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

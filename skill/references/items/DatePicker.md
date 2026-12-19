@@ -4,7 +4,7 @@ A date field that opens a month calendar to pick one day, with min and max limit
 
 - Group: Inputs
 - Import: `import { DatePicker } from "@guynachshon/components/DatePicker";`
-- Copy the source: `npx @guynachshon/components add DatePicker`
+- Copy the source: `npx github:GuyNachshon/components add DatePicker`
 - Source: `src/DatePicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

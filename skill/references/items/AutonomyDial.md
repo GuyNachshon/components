@@ -4,7 +4,7 @@ A dial for choosing how much an agent may do alone, with actions grouped by risk
 
 - Group: Oversight
 - Import: `import { AutonomyDial } from "@guynachshon/components/AutonomyDial";`
-- Copy the source: `npx @guynachshon/components add AutonomyDial`
+- Copy the source: `npx github:GuyNachshon/components add AutonomyDial`
 - Source: `src/AutonomyDial.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

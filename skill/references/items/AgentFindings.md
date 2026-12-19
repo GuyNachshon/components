@@ -4,7 +4,7 @@ A live feed of review findings from several agents, newest first with severity, 
 
 - Group: Agents
 - Import: `import { AgentFindings } from "@guynachshon/components/AgentFindings";`
-- Copy the source: `npx @guynachshon/components add AgentFindings`
+- Copy the source: `npx github:GuyNachshon/components add AgentFindings`
 - Source: `src/AgentFindings.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

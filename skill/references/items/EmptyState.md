@@ -4,7 +4,7 @@ A placeholder for an empty list, table, or panel, with an icon tile, title, desc
 
 - Group: Layout
 - Import: `import { EmptyState } from "@guynachshon/components/EmptyState";`
-- Copy the source: `npx @guynachshon/components add EmptyState`
+- Copy the source: `npx github:GuyNachshon/components add EmptyState`
 - Source: `src/EmptyState.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

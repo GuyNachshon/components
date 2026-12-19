@@ -4,7 +4,7 @@ A radar view of agents editing the same files, marking overlapping edits and lin
 
 - Group: Oversight
 - Import: `import { ConflictRadar } from "@guynachshon/components/ConflictRadar";`
-- Copy the source: `npx @guynachshon/components add ConflictRadar`
+- Copy the source: `npx github:GuyNachshon/components add ConflictRadar`
 - Source: `src/ConflictRadar.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

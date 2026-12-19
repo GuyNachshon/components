@@ -4,7 +4,7 @@ An editable plan card where you reorder, edit, add and remove an agent's steps a
 
 - Group: Agents
 - Import: `import { AgentPlanOriginal } from "@guynachshon/components/AgentPlanOriginal";`
-- Copy the source: `npx @guynachshon/components add AgentPlanOriginal`
+- Copy the source: `npx github:GuyNachshon/components add AgentPlanOriginal`
 - Source: `src/AgentPlanOriginal.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

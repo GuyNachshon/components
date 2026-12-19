@@ -4,7 +4,7 @@ A compact card splitting a total into labeled colored segments with values, a ch
 
 - Group: Charts & data
 - Import: `import { CompactBreakdown } from "@guynachshon/components/CompactBreakdown";`
-- Copy the source: `npx @guynachshon/components add CompactBreakdown`
+- Copy the source: `npx github:GuyNachshon/components add CompactBreakdown`
 - Source: `src/CompactBreakdown.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

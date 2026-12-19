@@ -4,7 +4,7 @@ A 3D row of covers where the front one faces you and others angle away with refl
 
 - Group: Effects
 - Import: `import { CoverFlow } from "@guynachshon/components/CoverFlow";`
-- Copy the source: `npx @guynachshon/components add CoverFlow`
+- Copy the source: `npx github:GuyNachshon/components add CoverFlow`
 - Source: `src/CoverFlow.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

@@ -4,7 +4,7 @@ A carousel of agent cards, each with a gradient cover, description, trigger, ord
 
 - Group: Agents
 - Import: `import { AgentGallery } from "@guynachshon/components/AgentGallery";`
-- Copy the source: `npx @guynachshon/components add AgentGallery`
+- Copy the source: `npx github:GuyNachshon/components add AgentGallery`
 - Source: `src/AgentGallery.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

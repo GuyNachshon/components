@@ -4,7 +4,7 @@ A weekly capacity planner grid where tasks are split across day and session slot
 
 - Group: Agents
 - Import: `import { ScheduledRuns } from "@guynachshon/components/ScheduledRuns";`
-- Copy the source: `npx @guynachshon/components add ScheduledRuns`
+- Copy the source: `npx github:GuyNachshon/components add ScheduledRuns`
 - Source: `src/ScheduledRuns.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

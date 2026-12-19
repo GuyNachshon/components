@@ -4,7 +4,7 @@ A field that turns typed or pasted values into removable chips, with validation 
 
 - Group: Inputs
 - Import: `import { TagInput } from "@guynachshon/components/TagInput";`
-- Copy the source: `npx @guynachshon/components add TagInput`
+- Copy the source: `npx github:GuyNachshon/components add TagInput`
 - Source: `src/TagInput.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

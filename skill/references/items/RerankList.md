@@ -4,7 +4,7 @@ A retrieval view listing candidate chunks per query by similarity, then reorderi
 
 - Group: AI & models
 - Import: `import { RerankList } from "@guynachshon/components/RerankList";`
-- Copy the source: `npx @guynachshon/components add RerankList`
+- Copy the source: `npx github:GuyNachshon/components add RerankList`
 - Source: `src/RerankList.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

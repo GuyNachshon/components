@@ -4,7 +4,7 @@ A usage bar chart over time with a hover breakdown tooltip, period totals, and a
 
 - Group: Charts & data
 - Import: `import { MeteringChart } from "@guynachshon/components/MeteringChart";`
-- Copy the source: `npx @guynachshon/components add MeteringChart`
+- Copy the source: `npx github:GuyNachshon/components add MeteringChart`
 - Source: `src/MeteringChart.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

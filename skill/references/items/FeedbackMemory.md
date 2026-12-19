@@ -4,7 +4,7 @@ A view of user feedback an agent has received and the rules it distilled from it
 
 - Group: Oversight
 - Import: `import { FeedbackMemory } from "@guynachshon/components/FeedbackMemory";`
-- Copy the source: `npx @guynachshon/components add FeedbackMemory`
+- Copy the source: `npx github:GuyNachshon/components add FeedbackMemory`
 - Source: `src/FeedbackMemory.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

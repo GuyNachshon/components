@@ -4,7 +4,7 @@ A time axis of workflow runs drawn as phases such as trigger, agent, approval an
 
 - Group: Agents
 - Import: `import { WorkflowRunTimeline } from "@guynachshon/components/WorkflowRunTimeline";`
-- Copy the source: `npx @guynachshon/components add WorkflowRunTimeline`
+- Copy the source: `npx github:GuyNachshon/components add WorkflowRunTimeline`
 - Source: `src/WorkflowRunTimeline.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

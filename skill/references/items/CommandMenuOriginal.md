@@ -4,7 +4,7 @@ A command palette with grouped, searchable commands, number shortcuts for sugges
 
 - Group: Overlays
 - Import: `import { CommandMenuOriginal } from "@guynachshon/components/CommandMenuOriginal";`
-- Copy the source: `npx @guynachshon/components add CommandMenuOriginal`
+- Copy the source: `npx github:GuyNachshon/components add CommandMenuOriginal`
 - Source: `src/CommandMenuOriginal.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A small status label with a soft tint, matching text and an optional leading dot
 
 - Group: Layout
 - Import: `import { Badge } from "@guynachshon/components/Badge";`
-- Copy the source: `npx @guynachshon/components add Badge`
+- Copy the source: `npx github:GuyNachshon/components add Badge`
 - Source: `src/Badge.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

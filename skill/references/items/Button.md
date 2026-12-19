@@ -4,7 +4,7 @@ A clickable button in dark, white, ghost and red variants, with hairline shadows
 
 - Group: Inputs
 - Import: `import { Button } from "@guynachshon/components/Button";`
-- Copy the source: `npx @guynachshon/components add Button`
+- Copy the source: `npx github:GuyNachshon/components add Button`
 - Source: `src/Button.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A dashboard of agent runs with a route-style progress bar, a latency chart with 
 
 - Group: Agents
 - Import: `import { AgentOverview } from "@guynachshon/components/AgentOverview";`
-- Copy the source: `npx @guynachshon/components add AgentOverview`
+- Copy the source: `npx github:GuyNachshon/components add AgentOverview`
 - Source: `src/AgentOverview.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

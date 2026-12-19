@@ -4,7 +4,7 @@ An agent-written email awaiting review, with a switchable recipient, removable a
 
 - Group: Apps
 - Import: `import { EmailDraft } from "@guynachshon/components/EmailDraft";`
-- Copy the source: `npx @guynachshon/components add EmailDraft`
+- Copy the source: `npx github:GuyNachshon/components add EmailDraft`
 - Source: `src/EmailDraft.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

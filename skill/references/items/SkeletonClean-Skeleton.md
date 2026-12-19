@@ -4,7 +4,7 @@ A clean-style gray placeholder shape for text, an avatar or a button while data 
 
 - Group: Layout
 - Import: `import { Skeleton } from "@guynachshon/components/SkeletonClean";`
-- Copy the source: `npx @guynachshon/components add SkeletonClean`
+- Copy the source: `npx github:GuyNachshon/components add SkeletonClean`
 - Source: `src/SkeletonClean.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ An account menu card showing the signed-in user, action rows with optional badge
 
 - Group: Overlays
 - Import: `import { ProfileMenu } from "@guynachshon/components/ProfileMenu";`
-- Copy the source: `npx @guynachshon/components add ProfileMenu`
+- Copy the source: `npx github:GuyNachshon/components add ProfileMenu`
 - Source: `src/ProfileMenu.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

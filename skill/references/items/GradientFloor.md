@@ -4,7 +4,7 @@ A drifting three-color gradient panel that fills its box and sits behind your co
 
 - Group: Effects
 - Import: `import { GradientFloor } from "@guynachshon/components/GradientFloor";`
-- Copy the source: `npx @guynachshon/components add GradientFloor`
+- Copy the source: `npx github:GuyNachshon/components add GradientFloor`
 - Source: `src/GradientFloor.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

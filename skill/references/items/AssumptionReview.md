@@ -4,7 +4,7 @@ A checklist of assumptions an agent made, each with a value and reason, where yo
 
 - Group: Oversight
 - Import: `import { AssumptionReview } from "@guynachshon/components/AssumptionReview";`
-- Copy the source: `npx @guynachshon/components add AssumptionReview`
+- Copy the source: `npx github:GuyNachshon/components add AssumptionReview`
 - Source: `src/AssumptionReview.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

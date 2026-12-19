@@ -4,7 +4,7 @@ A line, bar or sparkline chart for one or more series over labeled points, with 
 
 - Group: Charts & data
 - Import: `import { TrendChart } from "@guynachshon/components/TrendChart";`
-- Copy the source: `npx @guynachshon/components add TrendChart`
+- Copy the source: `npx github:GuyNachshon/components add TrendChart`
 - Source: `src/TrendChart.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

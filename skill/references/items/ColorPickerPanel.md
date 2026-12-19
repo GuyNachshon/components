@@ -4,7 +4,7 @@ The color card of ColorPicker on its own, without the swatch button, for a form 
 
 - Group: Inputs
 - Import: `import { ColorPickerPanel } from "@guynachshon/components/ColorPicker";`
-- Copy the source: `npx @guynachshon/components add ColorPicker`
+- Copy the source: `npx github:GuyNachshon/components add ColorPicker`
 - Source: `src/ColorPicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

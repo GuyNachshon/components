@@ -4,7 +4,7 @@ A decorative bright colored cloud with a white edge glow and eyes that float, bl
 
 - Group: Effects
 - Import: `import { GlowCloud } from "@guynachshon/components/GlowCloud";`
-- Copy the source: `npx @guynachshon/components add GlowCloud`
+- Copy the source: `npx github:GuyNachshon/components add GlowCloud`
 - Source: `src/GlowCloud.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

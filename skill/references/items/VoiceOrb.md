@@ -4,7 +4,7 @@ A particle sphere that animates for idle, listening, thinking and speaking state
 
 - Group: AI & models
 - Import: `import { VoiceOrb } from "@guynachshon/components/VoiceOrb";`
-- Copy the source: `npx @guynachshon/components add VoiceOrb`
+- Copy the source: `npx github:GuyNachshon/components add VoiceOrb`
 - Source: `src/VoiceOrb.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

@@ -4,7 +4,7 @@ A shared document where named agent cursors move through text, code and image bl
 
 - Group: Agents
 - Import: `import { AgentCursors } from "@guynachshon/components/AgentCursors";`
-- Copy the source: `npx @guynachshon/components add AgentCursors`
+- Copy the source: `npx github:GuyNachshon/components add AgentCursors`
 - Source: `src/AgentCursors.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

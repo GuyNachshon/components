@@ -4,7 +4,7 @@ A timing chart with one row per participant showing thinking, tool and waiting s
 
 - Group: Agents
 - Import: `import { AgentTiming } from "@guynachshon/components/AgentTiming";`
-- Copy the source: `npx @guynachshon/components add AgentTiming`
+- Copy the source: `npx github:GuyNachshon/components add AgentTiming`
 - Source: `src/AgentTiming.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

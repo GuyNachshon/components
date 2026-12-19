@@ -4,7 +4,7 @@ A workbench linking the user, an agent, its tools and files, showing the request
 
 - Group: Agents
 - Import: `import { AgentWorkbench } from "@guynachshon/components/AgentWorkbench";`
-- Copy the source: `npx @guynachshon/components add AgentWorkbench`
+- Copy the source: `npx github:GuyNachshon/components add AgentWorkbench`
 - Source: `src/AgentWorkbench.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

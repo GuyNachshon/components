@@ -4,7 +4,7 @@ An animated lavender-toned gradient background with a five-color palette, adjust
 
 - Group: Effects
 - Import: `import { IrisGradient } from "@guynachshon/components/IrisGradient";`
-- Copy the source: `npx @guynachshon/components add IrisGradient`
+- Copy the source: `npx github:GuyNachshon/components add IrisGradient`
 - Source: `src/IrisGradient.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

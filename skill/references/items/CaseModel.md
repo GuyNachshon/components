@@ -4,7 +4,7 @@ A multi-stage case board where agents, people, and tools complete tasks per stag
 
 - Group: Oversight
 - Import: `import { CaseModel } from "@guynachshon/components/CaseModel";`
-- Copy the source: `npx @guynachshon/components add CaseModel`
+- Copy the source: `npx github:GuyNachshon/components add CaseModel`
 - Source: `src/CaseModel.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

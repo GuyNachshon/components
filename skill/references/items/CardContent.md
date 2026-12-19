@@ -4,7 +4,7 @@ The padded body area of a Card, between its header and footer.
 
 - Group: Layout
 - Import: `import { CardContent } from "@guynachshon/components/Card";`
-- Copy the source: `npx @guynachshon/components add Card`
+- Copy the source: `npx github:GuyNachshon/components add Card`
 - Source: `src/Card.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

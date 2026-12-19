@@ -4,7 +4,7 @@ A row of toggle buttons where several or at most one can be on, shown as chips o
 
 - Group: Inputs
 - Import: `import { ToggleGroup } from "@guynachshon/components/ToggleGroup";`
-- Copy the source: `npx @guynachshon/components add ToggleGroup`
+- Copy the source: `npx github:GuyNachshon/components add ToggleGroup`
 - Source: `src/ToggleGroup.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

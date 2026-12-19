@@ -4,7 +4,7 @@ A card where an agent asks before acting, with a risk badge, detail rows, and ap
 
 - Group: Oversight
 - Import: `import { ApprovalCard } from "@guynachshon/components/ApprovalCard";`
-- Copy the source: `npx @guynachshon/components add ApprovalCard`
+- Copy the source: `npx github:GuyNachshon/components add ApprovalCard`
 - Source: `src/ApprovalCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

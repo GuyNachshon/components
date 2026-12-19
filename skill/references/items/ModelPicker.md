@@ -4,7 +4,7 @@ A dropdown for choosing a model, with toggles for thinking and web search and an
 
 - Group: AI & models
 - Import: `import { ModelPicker } from "@guynachshon/components/ModelPicker";`
-- Copy the source: `npx @guynachshon/components add ModelPicker`
+- Copy the source: `npx github:GuyNachshon/components add ModelPicker`
 - Source: `src/ModelPicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

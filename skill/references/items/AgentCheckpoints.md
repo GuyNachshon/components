@@ -4,7 +4,7 @@ A chronological list of agent run checkpoints with the current head marked and a
 
 - Group: Agents
 - Import: `import { AgentCheckpoints } from "@guynachshon/components/AgentCheckpoints";`
-- Copy the source: `npx @guynachshon/components add AgentCheckpoints`
+- Copy the source: `npx github:GuyNachshon/components add AgentCheckpoints`
 - Source: `src/AgentCheckpoints.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

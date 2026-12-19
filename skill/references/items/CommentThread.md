@@ -4,7 +4,7 @@ A comment with its replies in one card, where an assistant reply folds open for 
 
 - Group: Apps
 - Import: `import { CommentThread } from "@guynachshon/components/CommentThread";`
-- Copy the source: `npx @guynachshon/components add CommentThread`
+- Copy the source: `npx github:GuyNachshon/components add CommentThread`
 - Source: `src/CommentThread.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

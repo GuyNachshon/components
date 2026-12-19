@@ -4,7 +4,7 @@ An animated blue-green gradient background with a five-color palette, adjustable
 
 - Group: Effects
 - Import: `import { LagoonGradient } from "@guynachshon/components/LagoonGradient";`
-- Copy the source: `npx @guynachshon/components add LagoonGradient`
+- Copy the source: `npx github:GuyNachshon/components add LagoonGradient`
 - Source: `src/LagoonGradient.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

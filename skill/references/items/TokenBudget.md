@@ -4,7 +4,7 @@ A bar chart of token use per run against a budget limit, colored by model, with 
 
 - Group: AI & models
 - Import: `import { TokenBudget } from "@guynachshon/components/TokenBudget";`
-- Copy the source: `npx @guynachshon/components add TokenBudget`
+- Copy the source: `npx github:GuyNachshon/components add TokenBudget`
 - Source: `src/TokenBudget.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

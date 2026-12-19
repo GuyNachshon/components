@@ -4,7 +4,7 @@ A board of agents and sub-agents with status filter, live elapsed timers, recap 
 
 - Group: Agents
 - Import: `import { MissionControl } from "@guynachshon/components/MissionControl";`
-- Copy the source: `npx @guynachshon/components add MissionControl`
+- Copy the source: `npx github:GuyNachshon/components add MissionControl`
 - Source: `src/MissionControl.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A timeline of an agent's file edits during a run, showing added and removed line
 
 - Group: Oversight
 - Import: `import { DiffTimeline } from "@guynachshon/components/DiffTimeline";`
-- Copy the source: `npx @guynachshon/components add DiffTimeline`
+- Copy the source: `npx github:GuyNachshon/components add DiffTimeline`
 - Source: `src/DiffTimeline.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

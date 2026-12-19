@@ -4,7 +4,7 @@ A fine line grid backdrop that slowly drifts and fades toward the edges, optiona
 
 - Group: Effects
 - Import: `import { GridBackground } from "@guynachshon/components/GridBackground";`
-- Copy the source: `npx @guynachshon/components add GridBackground`
+- Copy the source: `npx github:GuyNachshon/components add GridBackground`
 - Source: `src/GridBackground.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

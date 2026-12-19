@@ -4,7 +4,7 @@ A branching step trail of an agent run with expandable substeps and durations, a
 
 - Group: Agents
 - Import: `import { AgentTrail } from "@guynachshon/components/AgentTrail";`
-- Copy the source: `npx @guynachshon/components add AgentTrail`
+- Copy the source: `npx github:GuyNachshon/components add AgentTrail`
 - Source: `src/AgentTrail.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

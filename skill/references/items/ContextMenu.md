@@ -4,7 +4,7 @@ A right-click menu opened at the pointer, or by long press or keyboard, with ico
 
 - Group: Overlays
 - Import: `import { ContextMenu } from "@guynachshon/components/ContextMenu";`
-- Copy the source: `npx @guynachshon/components add ContextMenu`
+- Copy the source: `npx github:GuyNachshon/components add ContextMenu`
 - Source: `src/ContextMenu.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A live monitor of one agent run listing steps with kind, state, duration, detail
 
 - Group: Agents
 - Import: `import { AgentMonitor } from "@guynachshon/components/AgentMonitor";`
-- Copy the source: `npx @guynachshon/components add AgentMonitor`
+- Copy the source: `npx github:GuyNachshon/components add AgentMonitor`
 - Source: `src/AgentMonitor.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

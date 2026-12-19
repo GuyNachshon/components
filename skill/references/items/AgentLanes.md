@@ -4,7 +4,7 @@ A swimlane timeline with one lane per agent, with tasks as time bars, handoff ar
 
 - Group: Agents
 - Import: `import { AgentLanes } from "@guynachshon/components/AgentLanes";`
-- Copy the source: `npx @guynachshon/components add AgentLanes`
+- Copy the source: `npx github:GuyNachshon/components add AgentLanes`
 - Source: `src/AgentLanes.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

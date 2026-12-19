@@ -4,7 +4,7 @@ An invoice and matching credit note with seller, buyer, grouped lines, tax and t
 
 - Group: Apps
 - Import: `import { InvoiceCredit } from "@guynachshon/components/InvoiceCredit";`
-- Copy the source: `npx @guynachshon/components add InvoiceCredit`
+- Copy the source: `npx github:GuyNachshon/components add InvoiceCredit`
 - Source: `src/InvoiceCredit.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A compact floating pill for a running agent that expands to show the current ste
 
 - Group: Agents
 - Import: `import { AgentIsland } from "@guynachshon/components/AgentIsland";`
-- Copy the source: `npx @guynachshon/components add AgentIsland`
+- Copy the source: `npx github:GuyNachshon/components add AgentIsland`
 - Source: `src/AgentIsland.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

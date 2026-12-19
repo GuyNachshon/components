@@ -4,7 +4,7 @@ Avatars that overlap, each cut out of the one before by a ring in the background
 
 - Group: Layout
 - Import: `import { AvatarGroup } from "@guynachshon/components/Avatar";`
-- Copy the source: `npx @guynachshon/components add Avatar`
+- Copy the source: `npx github:GuyNachshon/components add Avatar`
 - Source: `src/Avatar.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

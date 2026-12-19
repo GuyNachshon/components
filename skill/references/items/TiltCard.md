@@ -4,7 +4,7 @@ A card that tilts in 3D toward the pointer with an optional moving glare and hov
 
 - Group: Effects
 - Import: `import { TiltCard } from "@guynachshon/components/TiltCard";`
-- Copy the source: `npx @guynachshon/components add TiltCard`
+- Copy the source: `npx github:GuyNachshon/components add TiltCard`
 - Source: `src/TiltCard.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

@@ -4,7 +4,7 @@ A layout shell for a project flow diagram, drawing caller-supplied scene markup 
 
 - Group: Agents
 - Import: `import { ProjectFlow } from "@guynachshon/components/ProjectFlow";`
-- Copy the source: `npx @guynachshon/components add ProjectFlow`
+- Copy the source: `npx github:GuyNachshon/components add ProjectFlow`
 - Source: `src/ProjectFlow.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

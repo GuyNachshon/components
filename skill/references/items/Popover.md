@@ -4,7 +4,7 @@ A small floating card anchored to a trigger that opens on a chosen side, flips w
 
 - Group: Overlays
 - Import: `import { Popover } from "@guynachshon/components/Popover";`
-- Copy the source: `npx @guynachshon/components add Popover`
+- Copy the source: `npx github:GuyNachshon/components add Popover`
 - Source: `src/Popover.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

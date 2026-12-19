@@ -4,7 +4,7 @@ A map of which tools each agent can call, showing call history with inputs, outp
 
 - Group: Oversight
 - Import: `import { ToolAccessMap } from "@guynachshon/components/ToolAccessMap";`
-- Copy the source: `npx @guynachshon/components add ToolAccessMap`
+- Copy the source: `npx github:GuyNachshon/components add ToolAccessMap`
 - Source: `src/ToolAccessMap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

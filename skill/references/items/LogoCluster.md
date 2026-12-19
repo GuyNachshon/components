@@ -4,7 +4,7 @@ A square illustration where a center product mark appears first, then company lo
 
 - Group: Effects
 - Import: `import { LogoCluster } from "@guynachshon/components/LogoCluster";`
-- Copy the source: `npx @guynachshon/components add LogoCluster`
+- Copy the source: `npx github:GuyNachshon/components add LogoCluster`
 - Source: `src/LogoCluster.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

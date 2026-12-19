@@ -4,7 +4,7 @@ A wide slanted-track illustration of AI model makers as tiles with beams to a ce
 
 - Group: Effects
 - Import: `import { ModelOrbit } from "@guynachshon/components/ModelOrbit";`
-- Copy the source: `npx @guynachshon/components add ModelOrbit`
+- Copy the source: `npx github:GuyNachshon/components add ModelOrbit`
 - Source: `src/ModelOrbit.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

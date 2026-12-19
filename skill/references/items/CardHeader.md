@@ -4,7 +4,7 @@ The header row of a Card, with a title, description, optional icon and an action
 
 - Group: Layout
 - Import: `import { CardHeader } from "@guynachshon/components/Card";`
-- Copy the source: `npx @guynachshon/components add Card`
+- Copy the source: `npx github:GuyNachshon/components add Card`
 - Source: `src/Card.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

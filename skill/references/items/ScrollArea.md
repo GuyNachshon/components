@@ -4,7 +4,7 @@ A scrollable box with a slim custom scrollbar that appears on hover or scroll, a
 
 - Group: Layout
 - Import: `import { ScrollArea } from "@guynachshon/components/ScrollArea";`
-- Copy the source: `npx @guynachshon/components add ScrollArea`
+- Copy the source: `npx github:GuyNachshon/components add ScrollArea`
 - Source: `src/ScrollArea.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

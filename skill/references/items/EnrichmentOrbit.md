@@ -4,7 +4,7 @@ A small animated illustration of a product tile inside two rings, with comets ci
 
 - Group: Effects
 - Import: `import { EnrichmentOrbit } from "@guynachshon/components/EnrichmentOrbit";`
-- Copy the source: `npx @guynachshon/components add EnrichmentOrbit`
+- Copy the source: `npx github:GuyNachshon/components add EnrichmentOrbit`
 - Source: `src/EnrichmentOrbit.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

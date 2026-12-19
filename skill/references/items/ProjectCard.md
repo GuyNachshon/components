@@ -4,7 +4,7 @@ A project card with title, status badge, task progress, assignee avatars, and an
 
 - Group: Agents
 - Import: `import { ProjectCard } from "@guynachshon/components/ProjectCard";`
-- Copy the source: `npx @guynachshon/components add ProjectCard`
+- Copy the source: `npx github:GuyNachshon/components add ProjectCard`
 - Source: `src/ProjectCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

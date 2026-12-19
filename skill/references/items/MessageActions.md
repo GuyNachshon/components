@@ -4,7 +4,7 @@ A row of actions under an AI chat message: copy, regenerate with version switche
 
 - Group: Apps
 - Import: `import { MessageActions } from "@guynachshon/components/MessageText";`
-- Copy the source: `npx @guynachshon/components add MessageText`
+- Copy the source: `npx github:GuyNachshon/components add MessageText`
 - Source: `src/MessageText.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

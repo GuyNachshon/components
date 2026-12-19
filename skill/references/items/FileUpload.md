@@ -4,7 +4,7 @@ A file upload area with a file list and progress bars, where the app supplies th
 
 - Group: Inputs
 - Import: `import { FileUpload } from "@guynachshon/components/FileUpload";`
-- Copy the source: `npx @guynachshon/components add FileUpload`
+- Copy the source: `npx github:GuyNachshon/components add FileUpload`
 - Source: `src/FileUpload.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A decorative 3D-tilted chat composer preview whose rows are highlighted in turn,
 
 - Group: AI & models
 - Import: `import { InspectComposer } from "@guynachshon/components/InspectComposer";`
-- Copy the source: `npx @guynachshon/components add InspectComposer`
+- Copy the source: `npx github:GuyNachshon/components add InspectComposer`
 - Source: `src/InspectComposer.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

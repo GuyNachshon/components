@@ -4,7 +4,7 @@ A stack of toast notifications at a screen edge or corner, with auto dismiss, a 
 
 - Group: Overlays
 - Import: `import { Toaster } from "@guynachshon/components/Toaster";`
-- Copy the source: `npx @guynachshon/components add Toaster`
+- Copy the source: `npx github:GuyNachshon/components add Toaster`
 - Source: `src/Toaster.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

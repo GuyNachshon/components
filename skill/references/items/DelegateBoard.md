@@ -4,7 +4,7 @@ A board where tasks are dragged or keyboard-assigned to agents, showing agent qu
 
 - Group: Agents
 - Import: `import { DelegateBoard } from "@guynachshon/components/DelegateBoard";`
-- Copy the source: `npx @guynachshon/components add DelegateBoard`
+- Copy the source: `npx github:GuyNachshon/components add DelegateBoard`
 - Source: `src/DelegateBoard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

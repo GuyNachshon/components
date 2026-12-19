@@ -4,7 +4,7 @@ A searchable list of integrations where the user selects one and connects, disco
 
 - Group: Apps
 - Import: `import { IntegrationPicker } from "@guynachshon/components/IntegrationPicker";`
-- Copy the source: `npx @guynachshon/components add IntegrationPicker`
+- Copy the source: `npx github:GuyNachshon/components add IntegrationPicker`
 - Source: `src/IntegrationPicker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

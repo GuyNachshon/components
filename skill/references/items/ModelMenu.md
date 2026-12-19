@@ -4,7 +4,7 @@ A model picker card listing models with logos, where a highlight cycles through 
 
 - Group: Overlays
 - Import: `import { ModelMenu } from "@guynachshon/components/ModelMenu";`
-- Copy the source: `npx @guynachshon/components add ModelMenu`
+- Copy the source: `npx github:GuyNachshon/components add ModelMenu`
 - Source: `src/ModelMenu.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

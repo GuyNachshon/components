@@ -4,7 +4,7 @@ Placeholder blocks with a shared light sweep for loading states, plus a shimmeri
 
 - Group: Layout
 - Import: `import { Skeleton } from "@guynachshon/components/Skeleton";`
-- Copy the source: `npx @guynachshon/components add Skeleton`
+- Copy the source: `npx github:GuyNachshon/components add Skeleton`
 - Source: `src/Skeleton.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

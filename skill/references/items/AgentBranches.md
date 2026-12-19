@@ -4,7 +4,7 @@ A timeline of a lead agent and its spawned sub-agents, showing tasks as bars wit
 
 - Group: Agents
 - Import: `import { AgentBranches } from "@guynachshon/components/AgentBranches";`
-- Copy the source: `npx @guynachshon/components add AgentBranches`
+- Copy the source: `npx github:GuyNachshon/components add AgentBranches`
 - Source: `src/AgentBranches.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

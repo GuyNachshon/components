@@ -4,7 +4,7 @@ A searchable select with single or multiple choice, grouped options with hints a
 
 - Group: Inputs
 - Import: `import { Combobox } from "@guynachshon/components/Combobox";`
-- Copy the source: `npx @guynachshon/components add Combobox`
+- Copy the source: `npx github:GuyNachshon/components add Combobox`
 - Source: `src/Combobox.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

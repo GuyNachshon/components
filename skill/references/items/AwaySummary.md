@@ -4,7 +4,7 @@ A catch-up panel listing items that need you, failed items and finished work fro
 
 - Group: Agents
 - Import: `import { AwaySummary } from "@guynachshon/components/AwaySummary";`
-- Copy the source: `npx @guynachshon/components add AwaySummary`
+- Copy the source: `npx github:GuyNachshon/components add AwaySummary`
 - Source: `src/AwaySummary.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

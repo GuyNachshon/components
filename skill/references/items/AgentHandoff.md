@@ -4,7 +4,7 @@ A left to right board of agents with queues between them, showing tasks hand off
 
 - Group: Agents
 - Import: `import { AgentHandoff } from "@guynachshon/components/AgentHandoff";`
-- Copy the source: `npx @guynachshon/components add AgentHandoff`
+- Copy the source: `npx github:GuyNachshon/components add AgentHandoff`
 - Source: `src/AgentHandoff.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

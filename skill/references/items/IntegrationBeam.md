@@ -4,7 +4,7 @@ An animated scene with a product between two columns of three tool logos, joined
 
 - Group: Effects
 - Import: `import { IntegrationBeam } from "@guynachshon/components/IntegrationBeam";`
-- Copy the source: `npx @guynachshon/components add IntegrationBeam`
+- Copy the source: `npx github:GuyNachshon/components add IntegrationBeam`
 - Source: `src/IntegrationBeam.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

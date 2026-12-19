@@ -4,7 +4,7 @@ A row of pricing plan cards with prices that roll between options, feature lists
 
 - Group: Apps
 - Import: `import { PricingPlans } from "@guynachshon/components/PricingPlans";`
-- Copy the source: `npx @guynachshon/components add PricingPlans`
+- Copy the source: `npx github:GuyNachshon/components add PricingPlans`
 - Source: `src/PricingPlans.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

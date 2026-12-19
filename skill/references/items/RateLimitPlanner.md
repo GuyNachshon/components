@@ -4,7 +4,7 @@ A day schedule where the user adds and drags planned runs against a tokens-per-m
 
 - Group: Charts & data
 - Import: `import { RateLimitPlanner } from "@guynachshon/components/RateLimitPlanner";`
-- Copy the source: `npx @guynachshon/components add RateLimitPlanner`
+- Copy the source: `npx github:GuyNachshon/components add RateLimitPlanner`
 - Source: `src/RateLimitPlanner.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

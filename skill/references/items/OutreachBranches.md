@@ -4,7 +4,7 @@ A decorative diagram of one trunk line branching into three tiles with flowing l
 
 - Group: Apps
 - Import: `import { OutreachBranches } from "@guynachshon/components/OutreachBranches";`
-- Copy the source: `npx @guynachshon/components add OutreachBranches`
+- Copy the source: `npx github:GuyNachshon/components add OutreachBranches`
 - Source: `src/OutreachBranches.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

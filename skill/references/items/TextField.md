@@ -4,7 +4,7 @@ A single line input with label, hint, error, prefix and suffix, sizes, character
 
 - Group: Inputs
 - Import: `import { TextField } from "@guynachshon/components/TextField";`
-- Copy the source: `npx @guynachshon/components add TextField`
+- Copy the source: `npx github:GuyNachshon/components add TextField`
 - Source: `src/TextField.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

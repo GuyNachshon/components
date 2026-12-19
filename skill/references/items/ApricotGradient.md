@@ -4,7 +4,7 @@ A soft gradient background built from five caller-set colors, with a slot for co
 
 - Group: Effects
 - Import: `import { ApricotGradient } from "@guynachshon/components/ApricotGradient";`
-- Copy the source: `npx @guynachshon/components add ApricotGradient`
+- Copy the source: `npx github:GuyNachshon/components add ApricotGradient`
 - Source: `src/ApricotGradient.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

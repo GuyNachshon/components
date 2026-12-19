@@ -4,7 +4,7 @@ A dropdown field for picking one option from a list, with icons, descriptions, a
 
 - Group: Inputs
 - Import: `import { Select } from "@guynachshon/components/Select";`
-- Copy the source: `npx @guynachshon/components add Select`
+- Copy the source: `npx github:GuyNachshon/components add Select`
 - Source: `src/Select.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

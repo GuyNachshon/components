@@ -4,7 +4,7 @@ A chat message box with dictation, a model picker, an approval-mode picker, file
 
 - Group: AI & models
 - Import: `import { ChatComposer } from "@guynachshon/components/ChatComposer";`
-- Copy the source: `npx @guynachshon/components add ChatComposer`
+- Copy the source: `npx github:GuyNachshon/components add ChatComposer`
 - Source: `src/ChatComposer.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

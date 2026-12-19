@@ -4,7 +4,7 @@ A live voice conversation view with agent status, a turn by turn transcript, aud
 
 - Group: AI & models
 - Import: `import { VoiceSession } from "@guynachshon/components/VoiceSession";`
-- Copy the source: `npx @guynachshon/components add VoiceSession`
+- Copy the source: `npx github:GuyNachshon/components add VoiceSession`
 - Source: `src/VoiceSession.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

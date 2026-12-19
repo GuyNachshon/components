@@ -4,7 +4,7 @@ A model download panel with per-layer progress bars, speed and ETA, digest verif
 
 - Group: AI & models
 - Import: `import { ModelPull } from "@guynachshon/components/ModelPull";`
-- Copy the source: `npx @guynachshon/components add ModelPull`
+- Copy the source: `npx github:GuyNachshon/components add ModelPull`
 - Source: `src/ModelPull.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

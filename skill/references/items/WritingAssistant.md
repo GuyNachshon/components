@@ -4,7 +4,7 @@ A chat panel for a writing assistant with a greeting, suggestion chips, message 
 
 - Group: AI & models
 - Import: `import { WritingAssistant } from "@guynachshon/components/WritingAssistant";`
-- Copy the source: `npx @guynachshon/components add WritingAssistant`
+- Copy the source: `npx github:GuyNachshon/components add WritingAssistant`
 - Source: `src/WritingAssistant.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

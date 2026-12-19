@@ -4,7 +4,7 @@ A chart of p50 to p95 latency ranges per label against an optional target line, 
 
 - Group: Charts & data
 - Import: `import { LatencyRange } from "@guynachshon/components/LatencyRange";`
-- Copy the source: `npx @guynachshon/components add LatencyRange`
+- Copy the source: `npx github:GuyNachshon/components add LatencyRange`
 - Source: `src/LatencyRange.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

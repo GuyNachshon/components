@@ -4,7 +4,7 @@ A suggestion card with a reason and confidence signal, alternative options to pi
 
 - Group: Apps
 - Import: `import { SmartRecommendation } from "@guynachshon/components/SmartRecommendation";`
-- Copy the source: `npx @guynachshon/components add SmartRecommendation`
+- Copy the source: `npx github:GuyNachshon/components add SmartRecommendation`
 - Source: `src/SmartRecommendation.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

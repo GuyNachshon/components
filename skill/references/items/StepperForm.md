@@ -4,7 +4,7 @@ A multi step form with per step validation, next and back navigation, async subm
 
 - Group: Inputs
 - Import: `import { StepperForm } from "@guynachshon/components/StepperForm";`
-- Copy the source: `npx @guynachshon/components add StepperForm`
+- Copy the source: `npx github:GuyNachshon/components add StepperForm`
 - Source: `src/StepperForm.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

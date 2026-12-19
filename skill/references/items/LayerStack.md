@@ -4,7 +4,7 @@ An isometric stack of five layers beside a list of five entries; the chosen entr
 
 - Group: Layout
 - Import: `import { LayerStack } from "@guynachshon/components/LayerStack";`
-- Copy the source: `npx @guynachshon/components add LayerStack`
+- Copy the source: `npx github:GuyNachshon/components add LayerStack`
 - Source: `src/LayerStack.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

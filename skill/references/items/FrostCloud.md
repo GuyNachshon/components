@@ -4,7 +4,7 @@ A decorative frosted cloud with eyes that floats, blinks, follows the pointer, a
 
 - Group: Effects
 - Import: `import { FrostCloud } from "@guynachshon/components/FrostCloud";`
-- Copy the source: `npx @guynachshon/components add FrostCloud`
+- Copy the source: `npx github:GuyNachshon/components add FrostCloud`
 - Source: `src/FrostCloud.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

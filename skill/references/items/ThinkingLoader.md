@@ -4,7 +4,7 @@ A small chip showing a model is working, with a spinner and a label cycling thro
 
 - Group: AI & models
 - Import: `import { ThinkingLoader } from "@guynachshon/components/ThinkingLoader";`
-- Copy the source: `npx @guynachshon/components add ThinkingLoader`
+- Copy the source: `npx github:GuyNachshon/components add ThinkingLoader`
 - Source: `src/ThinkingLoader.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

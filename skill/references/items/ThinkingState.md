@@ -4,7 +4,7 @@ A collapsible list of an agent's activity steps, such as searches with source ch
 
 - Group: AI & models
 - Import: `import { ThinkingState } from "@guynachshon/components/ThinkingState";`
-- Copy the source: `npx @guynachshon/components add ThinkingState`
+- Copy the source: `npx github:GuyNachshon/components add ThinkingState`
 - Source: `src/ThinkingState.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A calendar with day, week and month views, navigation, a current time marker, an
 
 - Group: Inputs
 - Import: `import { Calendar } from "@guynachshon/components/Calendar";`
-- Copy the source: `npx @guynachshon/components add Calendar`
+- Copy the source: `npx github:GuyNachshon/components add Calendar`
 - Source: `src/Calendar.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

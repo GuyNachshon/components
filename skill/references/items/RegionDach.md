@@ -4,7 +4,7 @@ A map illustration of Germany, Austria and Switzerland with fading neighbors, a 
 
 - Group: Charts & data
 - Import: `import { RegionDach } from "@guynachshon/components/RegionDach";`
-- Copy the source: `npx @guynachshon/components add RegionDach`
+- Copy the source: `npx github:GuyNachshon/components add RegionDach`
 - Source: `src/RegionDach.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

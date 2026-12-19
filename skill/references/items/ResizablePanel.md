@@ -4,7 +4,7 @@ One pane inside a ResizablePanelGroup, with its default, minimum and maximum siz
 
 - Group: Layout
 - Import: `import { ResizablePanel } from "@guynachshon/components/ResizablePanelGroup";`
-- Copy the source: `npx @guynachshon/components add ResizablePanelGroup`
+- Copy the source: `npx github:GuyNachshon/components add ResizablePanelGroup`
 - Source: `src/ResizablePanelGroup.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

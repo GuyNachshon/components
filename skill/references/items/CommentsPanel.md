@@ -4,7 +4,7 @@ A side panel of comments with author and time, resolve toggles, a field to add c
 
 - Group: Apps
 - Import: `import { CommentsPanel } from "@guynachshon/components/CommentsPanel";`
-- Copy the source: `npx @guynachshon/components add CommentsPanel`
+- Copy the source: `npx github:GuyNachshon/components add CommentsPanel`
 - Source: `src/CommentsPanel.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

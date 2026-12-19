@@ -4,7 +4,7 @@ A sales dashboard with a switchable KPI chart for revenue, orders, or refunds ov
 
 - Group: Charts & data
 - Import: `import { MetricsDashboard } from "@guynachshon/components/MetricsDashboard";`
-- Copy the source: `npx @guynachshon/components add MetricsDashboard`
+- Copy the source: `npx github:GuyNachshon/components add MetricsDashboard`
 - Source: `src/MetricsDashboard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A grid of parallel worker tasks showing status, cost, and progress for a job, wi
 
 - Group: Agents
 - Import: `import { FanOutGrid } from "@guynachshon/components/FanOutGrid";`
-- Copy the source: `npx @guynachshon/components add FanOutGrid`
+- Copy the source: `npx github:GuyNachshon/components add FanOutGrid`
 - Source: `src/FanOutGrid.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A vertical drum of AI model names that rolls one model at a time and snaps to it
 
 - Group: Effects
 - Import: `import { ModelWheel } from "@guynachshon/components/ModelWheel";`
-- Copy the source: `npx @guynachshon/components add ModelWheel`
+- Copy the source: `npx github:GuyNachshon/components add ModelWheel`
 - Source: `src/ModelWheel.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

@@ -4,7 +4,7 @@ A token bar of context entries by kind against a limit, with a compact button th
 
 - Group: AI & models
 - Import: `import { ContextCompaction } from "@guynachshon/components/ContextCompaction";`
-- Copy the source: `npx @guynachshon/components add ContextCompaction`
+- Copy the source: `npx github:GuyNachshon/components add ContextCompaction`
 - Source: `src/ContextCompaction.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

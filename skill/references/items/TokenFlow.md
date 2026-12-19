@@ -4,7 +4,7 @@ A flow diagram of tokens moving from sources through models to outcomes such as 
 
 - Group: AI & models
 - Import: `import { TokenFlow } from "@guynachshon/components/TokenFlow";`
-- Copy the source: `npx @guynachshon/components add TokenFlow`
+- Copy the source: `npx github:GuyNachshon/components add TokenFlow`
 - Source: `src/TokenFlow.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

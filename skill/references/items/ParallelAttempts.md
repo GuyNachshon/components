@@ -4,7 +4,7 @@ A comparison of agents attempting the same task in parallel, showing status, pro
 
 - Group: Agents
 - Import: `import { ParallelAttempts } from "@guynachshon/components/ParallelAttempts";`
-- Copy the source: `npx @guynachshon/components add ParallelAttempts`
+- Copy the source: `npx github:GuyNachshon/components add ParallelAttempts`
 - Source: `src/ParallelAttempts.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

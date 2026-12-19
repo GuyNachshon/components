@@ -4,7 +4,7 @@ Text filled with a flowing animated gradient of up to four colors, with an optio
 
 - Group: Effects
 - Import: `import { GradientText } from "@guynachshon/components/GradientText";`
-- Copy the source: `npx @guynachshon/components add GradientText`
+- Copy the source: `npx github:GuyNachshon/components add GradientText`
 - Source: `src/GradientText.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

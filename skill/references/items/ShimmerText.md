@@ -4,7 +4,7 @@ A text label with a highlight band running through its letters, for an AI "Think
 
 - Group: Layout
 - Import: `import { ShimmerText } from "@guynachshon/components/Skeleton";`
-- Copy the source: `npx @guynachshon/components add Skeleton`
+- Copy the source: `npx github:GuyNachshon/components add Skeleton`
 - Source: `src/Skeleton.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

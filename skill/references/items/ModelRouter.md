@@ -4,7 +4,7 @@ An editor for routing traffic across models by strategy, showing each model's sh
 
 - Group: AI & models
 - Import: `import { ModelRouter } from "@guynachshon/components/ModelRouter";`
-- Copy the source: `npx @guynachshon/components add ModelRouter`
+- Copy the source: `npx github:GuyNachshon/components add ModelRouter`
 - Source: `src/ModelRouter.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

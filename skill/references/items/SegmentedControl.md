@@ -4,7 +4,7 @@ A control for choosing one of two to six options with a sliding indicator, in bu
 
 - Group: Inputs
 - Import: `import { SegmentedControl } from "@guynachshon/components/SegmentedControl";`
-- Copy the source: `npx @guynachshon/components add SegmentedControl`
+- Copy the source: `npx github:GuyNachshon/components add SegmentedControl`
 - Source: `src/SegmentedControl.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

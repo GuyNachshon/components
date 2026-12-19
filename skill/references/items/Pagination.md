@@ -4,7 +4,7 @@ A pager showing the visible range of total rows, previous and next buttons, page
 
 - Group: Layout
 - Import: `import { Pagination } from "@guynachshon/components/Pagination";`
-- Copy the source: `npx @guynachshon/components add Pagination`
+- Copy the source: `npx github:GuyNachshon/components add Pagination`
 - Source: `src/Pagination.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

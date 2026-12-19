@@ -4,7 +4,7 @@ A failure investigation tree of hypotheses with AND or OR gates, status per node
 
 - Group: Oversight
 - Import: `import { RootCauseTree } from "@guynachshon/components/RootCauseTree";`
-- Copy the source: `npx @guynachshon/components add RootCauseTree`
+- Copy the source: `npx github:GuyNachshon/components add RootCauseTree`
 - Source: `src/RootCauseTree.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A split layout of side by side or stacked panes with draggable, keyboard operabl
 
 - Group: Layout
 - Import: `import { ResizablePanelGroup } from "@guynachshon/components/ResizablePanelGroup";`
-- Copy the source: `npx @guynachshon/components add ResizablePanelGroup`
+- Copy the source: `npx github:GuyNachshon/components add ResizablePanelGroup`
 - Source: `src/ResizablePanelGroup.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

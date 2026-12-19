@@ -4,7 +4,7 @@ A permission request showing the action, its scope, the consequence and an optio
 
 - Group: Oversight
 - Import: `import { ApprovalRequest } from "@guynachshon/components/ApprovalRequest";`
-- Copy the source: `npx @guynachshon/components add ApprovalRequest`
+- Copy the source: `npx github:GuyNachshon/components add ApprovalRequest`
 - Source: `src/ApprovalRequest.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

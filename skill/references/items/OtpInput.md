@@ -4,7 +4,7 @@ A verification code field of separate cells with paste and autofill support, ver
 
 - Group: Inputs
 - Import: `import { OtpInput } from "@guynachshon/components/OtpInput";`
-- Copy the source: `npx @guynachshon/components add OtpInput`
+- Copy the source: `npx github:GuyNachshon/components add OtpInput`
 - Source: `src/OtpInput.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

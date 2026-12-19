@@ -4,7 +4,7 @@ A run view with steps in progress and a guidance box, where you queue notes for 
 
 - Group: Agents
 - Import: `import { AgentSteering } from "@guynachshon/components/AgentSteering";`
-- Copy the source: `npx @guynachshon/components add AgentSteering`
+- Copy the source: `npx github:GuyNachshon/components add AgentSteering`
 - Source: `src/AgentSteering.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

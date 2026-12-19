@@ -4,7 +4,7 @@ A timeline of an agent run that forks into branches at checkpoints after a failu
 
 - Group: Oversight
 - Import: `import { RewindBranches } from "@guynachshon/components/RewindBranches";`
-- Copy the source: `npx @guynachshon/components add RewindBranches`
+- Copy the source: `npx github:GuyNachshon/components add RewindBranches`
 - Source: `src/RewindBranches.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

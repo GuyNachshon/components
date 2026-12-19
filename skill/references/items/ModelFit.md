@@ -4,7 +4,7 @@ A list of models showing whether each fits in a machine's memory at a chosen qua
 
 - Group: AI & models
 - Import: `import { ModelFit } from "@guynachshon/components/ModelFit";`
-- Copy the source: `npx @guynachshon/components add ModelFit`
+- Copy the source: `npx github:GuyNachshon/components add ModelFit`
 - Source: `src/ModelFit.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

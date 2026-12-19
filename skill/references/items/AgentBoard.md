@@ -4,7 +4,7 @@ A board that links agents to projects and shows each agent's updates traveling a
 
 - Group: Agents
 - Import: `import { AgentBoard } from "@guynachshon/components/AgentBoard";`
-- Copy the source: `npx @guynachshon/components add AgentBoard`
+- Copy the source: `npx github:GuyNachshon/components add AgentBoard`
 - Source: `src/AgentBoard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

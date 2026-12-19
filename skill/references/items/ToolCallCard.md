@@ -4,7 +4,7 @@ A card for one agent tool call showing name, summary and status with a live time
 
 - Group: AI & models
 - Import: `import { ToolCallCard } from "@guynachshon/components/ToolCallCard";`
-- Copy the source: `npx @guynachshon/components add ToolCallCard`
+- Copy the source: `npx github:GuyNachshon/components add ToolCallCard`
 - Source: `src/ToolCallCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

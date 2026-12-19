@@ -4,7 +4,7 @@ A progress view of a research run with a question, sources being read, report se
 
 - Group: Agents
 - Import: `import { DeepResearchProgress } from "@guynachshon/components/DeepResearchProgress";`
-- Copy the source: `npx @guynachshon/components add DeepResearchProgress`
+- Copy the source: `npx github:GuyNachshon/components add DeepResearchProgress`
 - Source: `src/DeepResearchProgress.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

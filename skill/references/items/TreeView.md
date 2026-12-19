@@ -4,7 +4,7 @@ A nested list of folders and files or any hierarchy with expandable branches, si
 
 - Group: Layout
 - Import: `import { TreeView } from "@guynachshon/components/TreeView";`
-- Copy the source: `npx @guynachshon/components add TreeView`
+- Copy the source: `npx github:GuyNachshon/components add TreeView`
 - Source: `src/TreeView.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

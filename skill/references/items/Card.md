@@ -4,7 +4,7 @@ A white content card with a hairline border and soft shadow, built from a header
 
 - Group: Layout
 - Import: `import { Card } from "@guynachshon/components/Card";`
-- Copy the source: `npx @guynachshon/components add Card`
+- Copy the source: `npx github:GuyNachshon/components add Card`
 - Source: `src/Card.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

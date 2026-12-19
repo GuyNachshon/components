@@ -4,7 +4,7 @@ A looping animated illustration where a prompt types into a pill and branches to
 
 - Group: Agents
 - Import: `import { AgentTeam } from "@guynachshon/components/AgentTeam";`
-- Copy the source: `npx @guynachshon/components add AgentTeam`
+- Copy the source: `npx github:GuyNachshon/components add AgentTeam`
 - Source: `src/AgentTeam.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

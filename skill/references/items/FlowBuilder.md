@@ -4,7 +4,7 @@ A workflow editor for adding, ordering, and configuring steps from templates and
 
 - Group: Apps
 - Import: `import { FlowBuilder } from "@guynachshon/components/FlowBuilder";`
-- Copy the source: `npx @guynachshon/components add FlowBuilder`
+- Copy the source: `npx github:GuyNachshon/components add FlowBuilder`
 - Source: `src/FlowBuilder.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A data flow diagram of people, agents, stores and services with trust boundaries
 
 - Group: Oversight
 - Import: `import { ThreatModel } from "@guynachshon/components/ThreatModel";`
-- Copy the source: `npx @guynachshon/components add ThreatModel`
+- Copy the source: `npx github:GuyNachshon/components add ThreatModel`
 - Source: `src/ThreatModel.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

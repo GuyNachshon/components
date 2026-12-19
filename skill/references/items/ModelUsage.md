@@ -4,7 +4,7 @@ A chart of per-company model usage as stacked bars with a task breakdown, switch
 
 - Group: Charts & data
 - Import: `import { ModelUsage } from "@guynachshon/components/ModelUsage";`
-- Copy the source: `npx @guynachshon/components add ModelUsage`
+- Copy the source: `npx github:GuyNachshon/components add ModelUsage`
 - Source: `src/ModelUsage.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

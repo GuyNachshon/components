@@ -4,7 +4,7 @@ A diagram of a writer and critic agent iterating drafts across rounds, showing e
 
 - Group: Oversight
 - Import: `import { SelfReviewLoop } from "@guynachshon/components/SelfReviewLoop";`
-- Copy the source: `npx @guynachshon/components add SelfReviewLoop`
+- Copy the source: `npx github:GuyNachshon/components add SelfReviewLoop`
 - Source: `src/SelfReviewLoop.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

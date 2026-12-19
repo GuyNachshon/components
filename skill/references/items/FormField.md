@@ -4,7 +4,7 @@ A wrapper around any input adding a label, required or optional mark, hint, erro
 
 - Group: Inputs
 - Import: `import { FormField } from "@guynachshon/components/FormField";`
-- Copy the source: `npx @guynachshon/components add FormField`
+- Copy the source: `npx github:GuyNachshon/components add FormField`
 - Source: `src/FormField.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A compact queue card with a running job and waiting jobs showing progress and ti
 
 - Group: Agents
 - Import: `import { AgentTaskQueue } from "@guynachshon/components/AgentTaskQueue";`
-- Copy the source: `npx @guynachshon/components add AgentTaskQueue`
+- Copy the source: `npx github:GuyNachshon/components add AgentTaskQueue`
 - Source: `src/AgentTaskQueue.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

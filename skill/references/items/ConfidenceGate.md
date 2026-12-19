@@ -4,7 +4,7 @@ A chart of decisions plotted by confidence score against an adjustable threshold
 
 - Group: Oversight
 - Import: `import { ConfidenceGate } from "@guynachshon/components/ConfidenceGate";`
-- Copy the source: `npx @guynachshon/components add ConfidenceGate`
+- Copy the source: `npx github:GuyNachshon/components add ConfidenceGate`
 - Source: `src/ConfidenceGate.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

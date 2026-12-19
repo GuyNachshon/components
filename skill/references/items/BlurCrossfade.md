@@ -4,7 +4,7 @@ A wrapper that crossfades its content with a blur whenever its id changes, repla
 
 - Group: Effects
 - Import: `import { BlurCrossfade } from "@guynachshon/components/BlurCrossfade";`
-- Copy the source: `npx @guynachshon/components add BlurCrossfade`
+- Copy the source: `npx github:GuyNachshon/components add BlurCrossfade`
 - Source: `src/BlurCrossfade.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

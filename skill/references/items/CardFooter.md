@@ -4,7 +4,7 @@ A row at the bottom: a status or meta on the start, buttons on the end (give the
 
 - Group: Layout
 - Import: `import { CardFooter } from "@guynachshon/components/Card";`
-- Copy the source: `npx @guynachshon/components add Card`
+- Copy the source: `npx github:GuyNachshon/components add Card`
 - Source: `src/Card.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ A checklist card with a progress bar and checkable steps, optionally ticking ste
 
 - Group: Agents
 - Import: `import { ProgressTracker } from "@guynachshon/components/ProgressTracker";`
-- Copy the source: `npx @guynachshon/components add ProgressTracker`
+- Copy the source: `npx github:GuyNachshon/components add ProgressTracker`
 - Source: `src/ProgressTracker.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

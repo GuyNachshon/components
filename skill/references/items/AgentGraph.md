@@ -4,7 +4,7 @@ A graph of agents, tools and the user showing status, current work and cost, wit
 
 - Group: Agents
 - Import: `import { AgentGraph } from "@guynachshon/components/AgentGraph";`
-- Copy the source: `npx @guynachshon/components add AgentGraph`
+- Copy the source: `npx github:GuyNachshon/components add AgentGraph`
 - Source: `src/AgentGraph.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

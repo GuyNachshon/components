@@ -4,7 +4,7 @@ A plan usage panel showing consumption by category, limits, a period switch, dai
 
 - Group: Charts & data
 - Import: `import { UsageMeter } from "@guynachshon/components/UsageMeter";`
-- Copy the source: `npx @guynachshon/components add UsageMeter`
+- Copy the source: `npx github:GuyNachshon/components add UsageMeter`
 - Source: `src/UsageMeter.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

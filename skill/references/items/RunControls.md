@@ -4,7 +4,7 @@ A control panel for an agent run with a prompt box, chat or act mode, permission
 
 - Group: Agents
 - Import: `import { RunControls } from "@guynachshon/components/RunControls";`
-- Copy the source: `npx @guynachshon/components add RunControls`
+- Copy the source: `npx github:GuyNachshon/components add RunControls`
 - Source: `src/RunControls.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

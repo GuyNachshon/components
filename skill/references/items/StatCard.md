@@ -4,7 +4,7 @@ A metric card with a label and animated value, a change indicator that can treat
 
 - Group: Charts & data
 - Import: `import { StatCard } from "@guynachshon/components/StatCard";`
-- Copy the source: `npx @guynachshon/components add StatCard`
+- Copy the source: `npx github:GuyNachshon/components add StatCard`
 - Source: `src/StatCard.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

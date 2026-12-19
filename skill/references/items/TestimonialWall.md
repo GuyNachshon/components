@@ -4,7 +4,7 @@ A landing page wall of quote cards with avatars and star ratings in endlessly sc
 
 - Group: Effects
 - Import: `import { TestimonialWall } from "@guynachshon/components/TestimonialWall";`
-- Copy the source: `npx @guynachshon/components add TestimonialWall`
+- Copy the source: `npx github:GuyNachshon/components add TestimonialWall`
 - Source: `src/TestimonialWall.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

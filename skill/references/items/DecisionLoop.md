@@ -4,7 +4,7 @@ An animated loop where events pass through a model score, rules, and a threshold
 
 - Group: Oversight
 - Import: `import { DecisionLoop } from "@guynachshon/components/DecisionLoop";`
-- Copy the source: `npx @guynachshon/components add DecisionLoop`
+- Copy the source: `npx github:GuyNachshon/components add DecisionLoop`
 - Source: `src/DecisionLoop.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

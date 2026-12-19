@@ -4,7 +4,7 @@ A waterfall of a trace's nested agent, model and tool spans on a time axis, with
 
 - Group: Oversight
 - Import: `import { TraceWaterfall } from "@guynachshon/components/TraceWaterfall";`
-- Copy the source: `npx @guynachshon/components add TraceWaterfall`
+- Copy the source: `npx github:GuyNachshon/components add TraceWaterfall`
 - Source: `src/TraceWaterfall.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

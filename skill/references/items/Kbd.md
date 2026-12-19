@@ -4,7 +4,7 @@ A keyboard key chip for shortcuts, showing one key or a combo like Command K, wh
 
 - Group: Layout
 - Import: `import { Kbd } from "@guynachshon/components/Kbd";`
-- Copy the source: `npx @guynachshon/components add Kbd`
+- Copy the source: `npx github:GuyNachshon/components add Kbd`
 - Source: `src/Kbd.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

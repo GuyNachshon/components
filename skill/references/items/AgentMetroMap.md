@@ -4,7 +4,7 @@ A transit-style map of a workflow where stations are steps and colored lines are
 
 - Group: Agents
 - Import: `import { AgentMetroMap } from "@guynachshon/components/AgentMetroMap";`
-- Copy the source: `npx @guynachshon/components add AgentMetroMap`
+- Copy the source: `npx github:GuyNachshon/components add AgentMetroMap`
 - Source: `src/AgentMetroMap.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

@@ -4,7 +4,7 @@ An odometer-style number where each digit rolls up or down to its new value, for
 
 - Group: Charts & data
 - Import: `import { NumberTicker } from "@guynachshon/components/NumberTicker";`
-- Copy the source: `npx @guynachshon/components add NumberTicker`
+- Copy the source: `npx github:GuyNachshon/components add NumberTicker`
 - Source: `src/NumberTicker.tsx`
 - Theming: fixed colors; does not read the `--oz-` tokens
 

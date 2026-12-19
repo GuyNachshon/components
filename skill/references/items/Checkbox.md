@@ -4,7 +4,7 @@ A checkbox with a label, optional hint, an indeterminate state, an error message
 
 - Group: Inputs
 - Import: `import { Checkbox } from "@guynachshon/components/Checkbox";`
-- Copy the source: `npx @guynachshon/components add Checkbox`
+- Copy the source: `npx github:GuyNachshon/components add Checkbox`
 - Source: `src/Checkbox.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

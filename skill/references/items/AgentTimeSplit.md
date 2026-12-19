@@ -4,7 +4,7 @@ A segmented bar and legend splitting a run's time into categories such as planni
 
 - Group: Agents
 - Import: `import { AgentTimeSplit } from "@guynachshon/components/AgentTimeSplit";`
-- Copy the source: `npx @guynachshon/components add AgentTimeSplit`
+- Copy the source: `npx github:GuyNachshon/components add AgentTimeSplit`
 - Source: `src/AgentTimeSplit.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

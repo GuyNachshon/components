@@ -4,7 +4,7 @@ A labeled on or off toggle for settings that apply immediately, with an optional
 
 - Group: Inputs
 - Import: `import { Switch } from "@guynachshon/components/Switch";`
-- Copy the source: `npx @guynachshon/components add Switch`
+- Copy the source: `npx github:GuyNachshon/components add Switch`
 - Source: `src/Switch.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

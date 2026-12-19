@@ -4,7 +4,7 @@ A file-browser style view of agents and sub-agents with status, tokens and cost,
 
 - Group: Agents
 - Import: `import { AgentFinder } from "@guynachshon/components/AgentFinder";`
-- Copy the source: `npx @guynachshon/components add AgentFinder`
+- Copy the source: `npx github:GuyNachshon/components add AgentFinder`
 - Source: `src/AgentFinder.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

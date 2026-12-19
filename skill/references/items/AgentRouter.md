@@ -4,7 +4,7 @@ A routing view where incoming requests are scored against agents and people, sho
 
 - Group: Agents
 - Import: `import { AgentRouter } from "@guynachshon/components/AgentRouter";`
-- Copy the source: `npx @guynachshon/components add AgentRouter`
+- Copy the source: `npx github:GuyNachshon/components add AgentRouter`
 - Source: `src/AgentRouter.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

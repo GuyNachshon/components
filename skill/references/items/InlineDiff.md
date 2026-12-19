@@ -4,7 +4,7 @@ An inline text review that marks suggested insertions and deletions, letting the
 
 - Group: Oversight
 - Import: `import { InlineDiff } from "@guynachshon/components/InlineDiff";`
-- Copy the source: `npx @guynachshon/components add InlineDiff`
+- Copy the source: `npx github:GuyNachshon/components add InlineDiff`
 - Source: `src/InlineDiff.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 

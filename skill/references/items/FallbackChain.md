@@ -4,7 +4,7 @@ A chain of request attempts across providers or models showing each failure or s
 
 - Group: AI & models
 - Import: `import { FallbackChain } from "@guynachshon/components/FallbackChain";`
-- Copy the source: `npx @guynachshon/components add FallbackChain`
+- Copy the source: `npx github:GuyNachshon/components add FallbackChain`
 - Source: `src/FallbackChain.tsx`
 - Theming: reads the `--oz-` tokens (see DESIGN.md)
 
