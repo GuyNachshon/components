@@ -1,0 +1,29 @@
+# CardContent
+
+The padded body area of a Card, between its header and footer.
+
+- Group: Layout
+- Import: `import { CardContent } from "@guynachshon/components/Card";`
+- Copy the source: `npx @guynachshon/components add Card`
+- Source: `src/Card.tsx`
+- Theming: reads the `--oz-` tokens (see DESIGN.md)
+
+## Props
+
+| Name | Type | Default | Description |
+| --- | --- | --- | --- |
+
+`*` required. Also takes every native `<div>` attribute (`onClick`, `aria-*`, `ref`, …), passed to the root.
+
+## Example
+
+From the gallery. The data is a shape to copy: replace it with the app's own.
+
+```tsx
+"use client";
+import { Card, CardHeader, CardContent } from '@guynachshon/components/Card';
+
+export default function Example() {
+  return (<Card><CardHeader title="Weekly report" description="Everything your team shipped." /><CardContent>12 updates are ready to review.</CardContent></Card>);
+}
+```

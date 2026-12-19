@@ -1,6 +1,6 @@
 # @guynachshon/components
 
-88 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
+256 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
 
 ## Run the gallery
 
@@ -81,6 +81,10 @@ Action callbacks are real application boundaries. Email sending/discarding, deci
 `CommentThread.onReply(text, message)` provides a stable ID: persist that message ID when updating `messages` to avoid duplicate replies. Incoming messages take precedence over matching local replies. `ProgressTracker` accepts updated step completion values while preserving local changes across equivalent parent rerenders. Use a React `key` when switching between different drafts or independent component sessions so local editing state resets intentionally.
 
 Design geometry, motion timing, icon paths, and ordinary English UI labels remain implementation defaults. This is not a full localization framework or a newly unified design system.
+
+## Agent skill and design system
+
+`skill/` is an agent skill for using the library: [SKILL.md](skill/SKILL.md) (which component fits where, wiring, commands), [DESIGN.md](skill/DESIGN.md) (the design system and `--oz-` tokens), a review [checklist](skill/checklist.md), always-on [rules](skill/INSTRUCTIONS.md) for `AGENTS.md` or `CLAUDE.md`, and a [catalog](skill/references/catalog.md) with one reference per component. Copy the folder into `.claude/skills/` to use it. The references are generated from the exported props types; run `node scripts/build-skill.mjs` after changing a component, and `npm test` fails while they are stale.
 
 ## Development and checks
 
