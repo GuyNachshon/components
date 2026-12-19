@@ -2,7 +2,9 @@ import {test,expect} from '@playwright/test';
 import {mkdirSync} from 'node:fs';
 test('finder opens folders and files, switches views, searches and invokes actions',async({page})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
- await page.setViewportSize({width:1600,height:1100});await page.goto('/#AgentFinder');
+ // Row entry animations make Playwright retry and force-scroll; that late scroll event closes the context menu on slow CI.
+ await page.emulateMedia({reducedMotion:'reduce'});
+await page.setViewportSize({width:1600,height:1100});await page.goto('/#AgentFinder');
  const preview=page.locator('[data-example="AgentFinder"]'),finder=preview.locator('.ui-afdc');
  await expect(finder.getByRole('option')).toHaveCount(3);
  await finder.getByRole('option',{name:/Researcher, Running/}).click();
