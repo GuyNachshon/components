@@ -45,7 +45,7 @@ Install from GitHub; npm builds `dist/` during install (the `prepare` script):
 npm install github:GuyNachshon/components
 ```
 
-Pin a release with `#<tag>` or `#<commit>`. Once the package is published to GitHub Packages (`publishConfig` points there), `npm install @guynachshon/components` works too, after `npm config set @guynachshon:registry https://npm.pkg.github.com` and `npm login --scope=@guynachshon --registry=https://npm.pkg.github.com`.
+Pin a release with `#<tag>` or `#<commit>`. npm 11 warns that the `prepare` script isn't covered by `allowScripts`; if your npm blocks it, run `npm install-scripts approve @guynachshon/components` and install again. Once the package is published to GitHub Packages (`publishConfig` points there), `npm install @guynachshon/components` works too, after `npm config set @guynachshon:registry https://npm.pkg.github.com` and `npm login --scope=@guynachshon --registry=https://npm.pkg.github.com`.
 
 ```tsx
 'use client';
