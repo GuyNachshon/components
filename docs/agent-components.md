@@ -13,12 +13,12 @@ These are targeted HCI references, not a systematic literature review or a psych
 
 | Component | Interaction goal | Implemented boundary |
 | --- | --- | --- |
-| AgentPlan | Make intended work inspectable before execution | Details expand inline; optional work is app-controlled; no fabricated progress. |
 | ApprovalRequest | Make the action and scope visible at the decision point | Consequences remain visible; acknowledgement is optional; callbacks include an immutable request identity. |
 | AssumptionReview | Let people correct an agent's interpretation directly | Corrections remain editable after failure; the app supplies confirmed values. |
 | AgentRunControls | Keep direct control available in the agent workflow | A sent request is distinct from a confirmed transition; unavailable actions are disabled. |
-| AgentHandoff | Make a change of responsible party explicit | The destination and transferred context are inspectable before acceptance. |
-| AgentResult | Help people inspect what was and was not checked | Explicit failed/unverified states and limitations alongside supplied evidence. |
+| AgentTransferRequest | Make a change of responsible party explicit | The destination and transferred context are inspectable before acceptance. |
+| AgentHandoff | Original connected workflow board | Ordered agent cards and handoff queues; assignment and context restoration are controlled by the app. |
+| AgentActivityLog | Original branching activity timeline | Events, parallel threads, merges, and approval decisions come from caller data. |
 
 ## Implementation constraints
 
@@ -29,3 +29,5 @@ Parents must change identity when a proposal changes scope, and enforce authoriz
 Requests that resolve without a corresponding app-state update stay marked as submitted. Run controls wait for authoritative status changes. This deliberately avoids claiming that a resolved network request means an agent has paused or stopped.
 
 Gallery examples use local state only and never invoke an actual model, publish content, or transfer data. English control labels are not yet fully localized. Native controls and disclosure elements support keyboard input; broader assistive-technology and cross-browser verification remains future work.
+
+AgentHandoff supports Shift+Enter on a task card to pick it up, then Enter on a later agent to assign it; Escape cancels. Pointer cancellation never assigns. The earlier confirmation-card API moved to AgentTransferRequest. The original board matches handoffs to unique task titles and connects adjacent agents only.

@@ -1,0 +1,6 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './combobox-original.js';
+export interface ComboboxOption {value:string;label:string;hint?:string;keywords?:string;group?:string;icon?:ReactNode;avatar?:string|boolean;color?:string}
+export interface ComboboxProps {options:ComboboxOption[];multiple?:boolean;/** Selected IDs remain an array in single-select mode. */value?:string[];defaultValue?:string[];onChange?:(values:string[],options:ComboboxOption[])=>void;placeholder?:string;creatable?:boolean;/** Synchronous factory; persistence is caller-owned. */onCreate?:(text:string)=>ComboboxOption;createLabel?:(text:string)=>string;maxVisibleTags?:number;label?:string;defaultOpen?:boolean;emptyText?:string;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Original=render as unknown as ComponentType<ComboboxProps>;
+export function Combobox({motion=true,className,...props}:ComboboxProps){return <><style href="oz-combobox-motion" precedence="default">{`.ui-cbxc.oz-motion-off *,.ui-cbxc.oz-motion-off *::before,.ui-cbxc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Original {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

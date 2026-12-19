@@ -1,0 +1,7 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./integration-settings-original.js';
+export interface IntegrationSettingsValues {enabled:boolean;siteUrl:string;timeZone:string;apiKey:string|null}
+export interface IntegrationSettingsProps {name:string;logo?:ReactNode;count?:number;meta?:string;defaultValues?:Partial<IntegrationSettingsValues>;/** Replace saved values and reset the local draft when this object changes. */values?:Partial<IntegrationSettingsValues>;siteHint?:string;/** Caller-provided time zone labels/identifiers; no fixed daylight-saving offsets are assumed. */timeZones:readonly string[];onGenerateKey?:()=>Promise<string>;onSave?:(values:IntegrationSettingsValues)=>void|Promise<void>;onToggle?:(enabled:boolean)=>void|Promise<void>;onError?:(error:unknown)=>void;motion?:boolean;className?:string;style?:CSSProperties & Record<`--${string}`,string|number>}
+const Original=render as unknown as ComponentType<IntegrationSettingsProps>;
+/** Original integration settings form. Changes are committed only after caller callbacks succeed. */
+export function IntegrationSettings(props:IntegrationSettingsProps){return <><style href="oz-integration-settings-motion" precedence="default">{`.ui-isc[data-motion="off"] *, .ui-isc[data-motion="off"] *::before, .ui-isc[data-motion="off"] *::after{animation:none!important;transition:none!important}.ui-isc button:disabled{cursor:not-allowed;opacity:.5}`}</style><Original {...props}/></>}

@@ -125,6 +125,7 @@ export function ToggleGroup<T extends string = string>(props: ToggleGroupProps<T
   return (
     <div
       ref={group}
+      style={props.style}
       role="group"
       aria-label={ariaLabel}
       aria-labelledby={ariaLabelledby}

@@ -1,0 +1,1 @@
+import{test,expect}from'@playwright/test';test('Original stat card triggers caller report action',async({page})=>{await page.goto('/#StatCard');await page.locator('.ui-statc').getByRole('button').click();await expect(page.locator('output')).toHaveText('Review report requested');});

@@ -1,0 +1,3 @@
+import{test}from'node:test';import assert from'node:assert/strict';import{createElement}from'react';import{renderToString}from'react-dom/server';import{AgentStateMachine}from'../dist/AgentStateMachine.js';
+test('state machine supports caller empty content',()=>{assert.match(renderToString(createElement(AgentStateMachine,{states:[],transitions:[],empty:'No lifecycle'})),/No lifecycle/);});
+test('state machine filters dangling transitions and formats real durations',()=>{const s=renderToString(createElement(AgentStateMachine,{states:[{id:'a',label:'Review',time:42}],transitions:[{from:'a',to:'missing',label:'Broken'}],formatTime:n=>`${n} ticks`,motion:false}));assert.match(s,/42 ticks/);assert.doesNotMatch(s,/Broken|NaN/);assert.match(s,/oz-motion-off/);});

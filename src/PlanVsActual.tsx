@@ -1,0 +1,6 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./plan-vs-actual-original.js';
+export interface PlannedStep{id:string;title:string;/** Planned duration in milliseconds. */plan:number;/** Actual times relative to run start, in milliseconds. */start?:number;end?:number;deps?:string[];cost?:number;planCost?:number;icon?:ReactNode}
+export interface PlanVsActualProps{/** Unique IDs and acyclic dependencies referencing other steps. */steps:PlannedStep[];/** Milliseconds since run start. Forecasts derive from supplied duration/dependencies. */now:number;task?:string;title?:string;formatTime?:(milliseconds:number)=>string;formatCost?:(cost:number)=>string;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number}}
+const Plan=render as unknown as ComponentType<PlanVsActualProps>;
+export function PlanVsActual({motion=true,className,...props}:PlanVsActualProps){return <><style href="oz-plan-vs-actual-motion" precedence="default">{`.ui-pvac.oz-motion-off *,.ui-pvac.oz-motion-off *::before,.ui-pvac.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Plan {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>}

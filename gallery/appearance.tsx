@@ -1,4 +1,3 @@
 import { createContext, useContext } from 'react';
-import type { ComponentAppearance } from '../src/appearance.js';
-export const PreviewAppearance = createContext<ComponentAppearance>({});
+export const PreviewAppearance = createContext<{ motion?: boolean }>({});
 export const usePreviewAppearance = () => useContext(PreviewAppearance);

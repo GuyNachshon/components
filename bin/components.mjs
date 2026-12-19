@@ -46,7 +46,7 @@ async function main(args) {
   const helpers = new Set();
   for (let index = 0; index < pending.length; index++) {
     const source = await readFile(pending[index], 'utf8');
-    for (const match of source.matchAll(/from ['"]\.\/([a-z][a-z0-9-]*)\.js['"]/g)) {
+    for (const match of source.matchAll(/\bfrom\s*['"]\.\/([a-z][a-z0-9-]*)\.js['"]/g)) {
       const file = match[1] + '.ts';
       if (helpers.has(file)) continue;
       helpers.add(file);

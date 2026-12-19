@@ -1,6 +1,6 @@
 # @guynachshon/components
 
-86 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
+88 React 19 component modules with TypeScript props, self-contained CSS, and a searchable local gallery. Works with standard React apps and Next.js. Tailwind is optional.
 
 ## Run the gallery
 
@@ -13,7 +13,7 @@ Open the local URL printed by Vite. Every module has an editable, type-checked e
 
 ## Add editable components with npx
 
-The CLI copies editable `.tsx` files into your app, plus any required local helpers (`appearance.ts` and, for agent controls, `agent-shared.ts`). Keep those helpers beside the copied components. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
+The CLI copies editable `.tsx` files into your app, plus any required local helpers (`ui-kit.ts`, the shared visual identity, and, for agent controls, `agent-shared.ts`). Keep those helpers beside the copied components. Use PascalCase or kebab-case names. It refuses to overwrite existing files; choose a different directory to compare an update. It also copies the required copyright/license notice.
 
 Once the package is published to GitHub Packages:
 
@@ -95,7 +95,7 @@ npm run test:consumers
 
 Browser tests use installed Google Chrome locally and Playwright Chromium in CI. Run `npx playwright install chromium` for CI. The tests cover all gallery modules, representative keyboard controls, mobile overflow, failed actions, clipboard failure, source extraction, CLI overwrite protection, and server rendering. Consumer fixtures install the actual archive before building Vite and Next.js.
 
-The original downloads remain untouched locally under `components/`. See [the inventory](docs/inventory.md) for the 47 compiled-only candidates excluded from the library. `node scripts/recover.mjs` extracts into a new `.recovered/` directory and refuses an existing output directory; it cannot overwrite maintained sources. Raw downloads and the original acquisition script are excluded from Git and the npm archive.
+The original downloads remain untouched locally under `components/`. See [the inventory](docs/inventory.md) for recovery status. `node scripts/recover.mjs` extracts into a new `.recovered/` directory and refuses an existing output directory; it cannot overwrite maintained sources. Raw downloads and the original acquisition script are excluded from Git and the npm archive.
 
 ## Private release
 
@@ -107,10 +107,10 @@ After creating/accessing the private repository and configuring package-write cr
 
 ### Workflow components
 
-Five workflow components share the existing `--oz-*` theme variables and accept `className` / `style`. Add them with the same CLI:
+Four workflow components share the existing `--oz-*` theme variables and accept `className` / `style`. Add them with the same CLI:
 
 ```sh
-npx @guynachshon/components add FileUpload CommandMenu PromptComposer ActivityTimeline SourceList
+npx @guynachshon/components add FileUpload PromptComposer
 ```
 
 The remote command requires the package to be published and your GitHub Packages registry authentication. Until then, use the local tarball command above after `npm pack`.
@@ -118,50 +118,46 @@ The remote command requires the package to be published and your GitHub Packages
 | Component | App contract |
 | --- | --- |
 | `FileUpload` | Supply `files` and `onFiles(File[])`. The app owns uploading, IDs, progress, cancellation, and persistence. Optional `onRetry` / `onRemove` can return promises. The picker checks `accept` and `maxSize` for both drops and selection; validate again on your server. Failed batches add nothing automatically. |
-| `CommandMenu` | Supply `open`, `onOpenChange`, and items with unique IDs and `onSelect`. Search includes labels, groups, and keywords. Arrow keys skip disabled commands; Enter selects; Escape closes and returns focus. The menu stays open on failure. While a command is pending, selection and dismissal are locked to prevent duplicate actions. Group adjacent items with the same group label. Shortcut labels are display-only; opening shortcuts belong to the app. |
 | `PromptComposer` | Supply `value`, `onValueChange`, and `onSend`. Enter sends; Shift+Enter adds a line; IME composition does not send. The component never clears your controlled draft. After successful sending, the app decides whether to clear it, preserving any text typed while waiting. Use `running` / `onStop` for generation cancellation; `toolbar` and `attachments` accept your own controls. |
-| `ActivityTimeline` | Supply events with stable IDs, title, status, optional preformatted time / ISO `dateTime`, and expandable details. No simulated progress or timers. |
-| `SourceList` | Supply sources with stable IDs, title, optional link, metadata, and preview content. HTTP(S), root-relative, dot-relative, and fragment links are supported; unsupported schemes render as text. Links navigate in the same tab. |
 
 Examples are available in the gallery. These components do not require Tailwind, an AI SDK, an upload service, or any runtime dependency beyond React.
 
 ### Agents and AI
 
-Six additional components support reviewing and directing an agent's work. They share the existing visual tokens and do not depend on an AI provider or SDK.
+Four additional components support reviewing and directing an agent's work. They share the existing visual tokens and do not depend on an AI provider or SDK.
 
 | Component | Behavior and app contract |
 | --- | --- |
-| `AgentPlan` | A reviewable sequence with expandable details and optional steps. `onStart` receives the plan ID and included step IDs. Required steps are always included. The app owns selection and execution status. |
 | `ApprovalRequest` | Shows the destination/scope, consequences, optional acknowledgement, and approve-once/deny actions. Supply a new `requestId` whenever the requested action or scope changes. Authorization must still be enforced by your backend. |
 | `AssumptionReview` | Confirm or correct inferred requirements. Failed saves preserve the draft; successful resolution is rendered from app-owned assumptions. Changing an assumption's ID, value, or status replaces that row's editor with the new authoritative data. |
 | `AgentRunControls` | Pause/resume/stop/retry controls appropriate to the supplied run status. `canPause` defaults to false. Callback completion means the request was sent, not that the run stopped. Update `status` from backend acknowledgement. |
-| `AgentHandoff` | Shows the source, destination, reason, and exact context being transferred. Accept/decline callbacks receive the handoff ID; the app confirms the resulting status. Use a new ID when the handoff context changes. |
-| `AgentResult` | Separates the outcome, checks, evidence, and limitations. No confidence scores or inferred success. Artifact and action slots accept your application's links and controls. |
+| `AgentTransferRequest` | Shows the source, destination, reason, and exact context being transferred. Accept/decline callbacks receive the handoff ID; the app confirms the resulting status. Use a new ID when the handoff context changes. |
 
 All decision callbacks may be synchronous or asynchronous. Failed requests remain retryable; successful requests lock until the app supplies the appropriate new identity/status. Components do not repeatedly send requests while awaiting acknowledgement. Run controls remount their request state when `runId` or `status` changes. Plans reset when `planId` changes; approvals and handoffs reset when their IDs change. Remount a component to retry an acknowledged request if your backend reports that no state transition occurred. Unmounting or replacing an identity does not cancel an already-dispatched backend request.
 
-The CLI automatically copies `agent-shared.ts` and `appearance.ts` beside these six components. A matching existing helper is reused; a modified helper is never overwritten. For a manual copy, include the helper too. The helper contains the common styles and async request handling, keeping those behaviors consistent across the agent components.
+The CLI automatically copies `agent-shared.ts` and `ui-kit.ts` beside these four components. A matching existing helper is reused; a modified helper is never overwritten. For a manual copy, include the helper too. The helper contains the common styles and async request handling, keeping those behaviors consistent across the agent components.
 
 Research rationale and limitations: [Agent component design notes](docs/agent-components.md).
 
 ### Visual base and configuration
 
-The 75 recovered modules retain their source CSS (with the upstream token prefix renamed). `npm run audit:visual` compares every recovered CSS block against the local originals in `components/` and writes `docs/visual-audit.json`. This checks styles, not pixel equivalence: gallery content, fonts, viewport, and interaction state also affect appearance.
+The 77 recovered modules retain their source CSS (with the upstream token prefix renamed). `npm run audit:visual` compares every recovered CSS block against the local originals in `components/` and writes `docs/visual-audit.json`. This checks styles, not pixel equivalence: gallery content, fonts, viewport, and interaction state also affect appearance.
 
-All eleven original additions now default to a richer treatment inspired by the original illustrations: layered paper and tiles, fine connectors, soft depth, restrained accent color, and short entrance/press motion. Their functional base remains available:
+Every component shares one visual identity from `ui-kit.ts`: hairline-bordered surfaces, 13/20 type, 28px buttons with a black primary action, the same focus ring, and motion that respects reduced-motion settings. Motion can be turned off per component with the `motion` prop.
 
-```tsx
-<AgentPlan
-  {...planProps}
-  appearance="rich"           // or "minimal"
-  accentColor="#6774e8"
-  motion={true}               // false disables decorative animation
-  illustration={false}        // omit for default artwork, or pass your own ReactNode
-/>
-```
-
-These optional props apply to `AgentPlan`, `ApprovalRequest`, `AssumptionReview`, `AgentRunControls`, `AgentHandoff`, `AgentResult`, `FileUpload`, `CommandMenu`, `PromptComposer`, `ActivityTimeline`, and `SourceList`. Compact controls keep their primary task prominent: the command menu, composer, and timeline show artwork only when you supply it. `ComponentAppearance` is exported as a TypeScript type. System reduced-motion preferences always override decorative animation. Artwork never represents backend progress or completion.
+These optional props apply to `ApprovalRequest`, `AssumptionReview`, `AgentRunControls`, `AgentTransferRequest`, `FileUpload`, `CommandMenu`, `PromptComposer`, `ActivityTimeline`, and `SourceList`. Compact controls keep their primary task prominent: the command menu, composer, and timeline show artwork only when you supply it. `ComponentAppearance` is exported as a TypeScript type. System reduced-motion preferences always override decorative animation. Artwork never represents backend progress or completion.
 
 The recovered components keep their own APIs and existing motion behavior. Customize their documented props and CSS variables through `style`; the gallery's **Customize source variables** panel lists the variables found in each original. Motion in those components follows their existing reduced-motion handling; the new `motion` prop is not silently added to those APIs. The panel applies preview-only CSS overrides; copy those variables into your component's `style` prop when using them in an app.
 
-Source installation includes `appearance.ts` whenever needed and also `agent-shared.ts` for agent controls. Keep helpers beside the copied components. The CLI discovers helper imports, reuses identical files, and refuses to overwrite edited helpers. All appearance configuration remains local; no font, icon, or image CDN is required.
+Source installation includes `ui-kit.ts` whenever needed and also `agent-shared.ts` for agent controls. Keep helpers beside the copied components. The CLI discovers helper imports, reuses identical files, and refuses to overwrite edited helpers. All appearance configuration remains local; no font, icon, or image CDN is required.
+
+### Restored original agent components
+
+- **AgentHandoff** is the original connected board: ordered agent cards, animated connections, task queues, lost-context inspection/restoration, and task assignment. Pass `agents`, `tasks`, and `handoffs`; `onAssign(task, agent)` and `onRestore(handoff, item)` request changes that your app persists. Handoff task titles must be unique, and queues connect adjacent agents in the supplied order. Costs use USD by default; override `formatCost` for your currency/locale.
+- **AgentActivityLog** is the original branching event log: agents, grouped events, parallel threads, merges, tool/document chips, running/failed states, quotes, and controlled approval decisions. Pass `entries`, optional `agents`, and `onAnswer(entry, answer)`. Your app sets the entry's `answer` after handling it.
+- Both expose `style` (including CSS variables), `className`, and `motion`. OS reduced motion is honored. Neither generates fake jobs, costs, results, or backend activity.
+- The earlier transfer-confirmation component is now **AgentTransferRequest**. Existing uses of `AgentHandoff` with `from`, `to`, `context`, and `onDecide` should change their import and JSX name to `AgentTransferRequest`.
+
+The original compiled implementations are isolated in generated helpers with typed public interfaces. `node scripts/recover-inline.mjs` regenerates these two helpers from the local originals. The source installer copies the helpers automatically.
+
+The gallery's **Original references** collection contains the other 164 recovered standalone demos, with original layout styles and sample data. These previews are explicitly marked **API pending**, have no install command, and are excluded from the npm package. They are design references, not production-ready components. `node scripts/recover-reference-gallery.mjs` regenerates them from local assets.

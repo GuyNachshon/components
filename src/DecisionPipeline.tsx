@@ -1,0 +1,9 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './decision-pipeline-original.js';
+export interface DecisionPipelineStep {id:string;label:string;kind:'extract'|'check'|'infer'|'route';ask?:string}
+export interface DecisionPipelineResult {value:ReactNode;ask?:string;wire?:string;missing?:boolean;score?:number;ms?:number;cost?:number}
+export interface DecisionPipelineRun {id:string;title:string;text?:string;source?:{name:string;logo?:ReactNode};results:Record<string,DecisionPipelineResult>;action:{label:string;via?:string;logo?:ReactNode;person?:boolean;status:string}}
+export interface DecisionPipelineProps {steps:DecisionPipelineStep[];runs:DecisionPipelineRun[];currentIndex?:number;defaultCurrentIndex?:number;onCurrentChange?:(index:number,run:DecisionPipelineRun)=>void;/** Stage 0 is input, 1..steps.length are steps, and the last stage is the action. Omit for a completed run. */progress?:{stage:number;state:'working'|'transferring'};playing?:boolean;onPlayingChange?:(playing:boolean)=>void;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Pipeline=render as unknown as ComponentType<DecisionPipelineProps>;
+/** Original extraction/check/inference/action pipeline. Costs are supplied USD amounts; timing values are milliseconds. */
+export function DecisionPipeline({motion=true,className,...props}:DecisionPipelineProps){return <><style href="oz-decision-pipeline-motion" precedence="default">{`.ui-dppc.oz-motion-off *,.ui-dppc.oz-motion-off *::before,.ui-dppc.oz-motion-off *::after{animation:none!important;transition:none!important}.ui-dppc.oz-motion-off [data-leave]{display:none}`}</style><Pipeline {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

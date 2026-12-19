@@ -17,4 +17,4 @@ Reviewed all 75 recovered modules against their props, defaults, event handlers,
 
 This review does not certify every interaction or every browser. Automated checks cover server rendering of all examples, browser mounting of all 75 modules, representative inputs/keyboard behavior, mobile layout, and targeted failure/update regressions. The decorative scenes are illustrations with configurable content; they do not perform data synchronization, send messages, or create meetings. Geometry, animation timing, ordinary English control labels, and geographic shape data remain defaults. A full localization system and exhaustive accessibility audit were not part of this change.
 
-The 47 compiled-only candidates listed in inventory.md have no editable source in the supplied downloads and are not shipped. Production integration callbacks and backend persistence remain the consuming app's responsibility.
+The 11 compiled-only candidates listed in inventory.md have no editable source in the supplied downloads and are not shipped. Production integration callbacks and backend persistence remain the consuming app's responsibility.

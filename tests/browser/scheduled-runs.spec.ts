@@ -1,0 +1,2 @@
+import{test,expect}from'@playwright/test';
+test('manual-to-auto planning reports actual calculated placements',async({page})=>{await page.goto('/#ScheduledRuns');await page.locator('.ui-srn').getByRole('radio',{name:'Auto',exact:true}).click();await expect(page.getByText('Planned 2 placements',{exact:true})).toBeVisible({timeout:10000});await expect(page.locator('.ui-srn [data-chip]')).toHaveCount(2);});

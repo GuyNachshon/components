@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('self review visualizes caller supplied completion and score',async({page})=>{await page.goto('/#SelfReviewLoop');const root=page.locator('.ui-srlc');await expect(root).toHaveAttribute('data-state','working');await page.getByRole('button',{name:'Record review result'}).click();await expect(root).toHaveAttribute('data-state','passed');await expect(root.getByRole('status')).toHaveText('Passed in 2 rounds');await expect(root.locator('.ui-srlc__score b')).toHaveText('92')});

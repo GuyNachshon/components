@@ -1,0 +1,2 @@
+import {test,expect} from '@playwright/test';
+test('trace reflects measured running and completed timing',async({page})=>{await page.goto('/#InferenceTrace');const root=page.locator('.ui-itrc');await expect(root.getByRole('status')).toHaveText('Generating');await expect(root.locator('[data-kind="decode"]')).toHaveAttribute('data-state','running');await page.getByRole('button',{name:'Record completion'}).click();await expect(root.getByRole('status')).toHaveText('Done in 1.50 s');await expect(root.locator('[data-kind="decode"]')).toHaveAttribute('data-state','done');});

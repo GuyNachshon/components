@@ -1,0 +1,2 @@
+import{test,expect}from'@playwright/test';
+test('Best score does not auto-select; caller confirms picked result',async({page})=>{await page.goto('/#ParallelAttempts');const root=page.locator('.ui-pac');await expect(root.getByRole('radio',{checked:true})).toHaveCount(0);await root.getByRole('radio',{name:/Use Concise draft/}).click();await expect(page.getByText('Selected concise',{exact:true})).toBeVisible();await expect(root.getByRole('radio',{name:/Using Concise draft/})).toBeChecked();});

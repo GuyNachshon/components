@@ -1,0 +1,7 @@
+"use client";
+import type{ComponentType,CSSProperties,ReactNode}from'react';import{render}from'./handoff-relay-original.js';
+export interface RelayAgent{id:string;name:string;role?:string;model?:string;color?:string;logo?:ReactNode;logoFill?:string}
+export interface RelayEvent{at:number;agent?:string;to?:string;detail?:string;cost?:number;end?:'done'|'failed'}
+export interface HandoffRelayProps{agents:RelayAgent[];events:RelayEvent[];task?:string;title?:string;/** Consumer elapsed milliseconds. Defaults to a static initial state. */time?:number;/** Explicit replay of supplied historical events. */replay?:boolean;speed?:number;/** Fires for a single handoff transition; timeline jumps skip intermediate notifications. */onHandoff?:(from:RelayAgent,to:RelayAgent)=>void;onFinish?:()=>void;formatCost?:(cost:number)=>string;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number}}
+const Original=render as unknown as ComponentType<HandoffRelayProps&{autoPlay:boolean}>;
+export function HandoffRelay({motion=true,replay=false,time,className,...props}:HandoffRelayProps){return <><style href="oz-handoff-relay-motion" precedence="default">{`.ui-hrc.oz-motion-off *{animation:none!important;transition:none!important}`}</style><Original {...props} motion={motion} time={replay?time:time??0} autoPlay={replay} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>}

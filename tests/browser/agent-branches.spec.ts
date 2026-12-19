@@ -1,0 +1,26 @@
+import { test, expect } from '@playwright/test';
+import { mkdirSync } from 'node:fs';
+test('branches preserves original lane composition and responds to controlled time', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto('/#AgentBranches');
+  const preview = page.locator('[data-example="AgentBranches"]');
+  await expect(preview.locator('.ui-abrc__frame')).toBeVisible();
+  await expect(preview.locator('.ui-abrc__context-list li')).toHaveCount(4);
+  await expect(preview.locator('.ui-abrc__lines')).toBeVisible();
+  expect(await preview.locator('.ui-abrc__lines path').count()).toBeGreaterThan(4);
+  await expect(preview.getByRole('button', { name: 'Market research, working' })).toBeVisible();
+  await preview.getByRole('slider', {name:'Run time'}).fill('45');
+  await expect(preview.locator('.ui-abrc__clock')).toHaveText('0:45 / 1:00');
+  await expect(preview.getByRole('status', {name:'Displayed run time'})).toHaveText('Displayed: 45s');
+  await preview.getByRole('slider', {name:'Run time'}).fill('24');
+  await preview.getByRole('button', { name: 'Market research, working' }).focus();
+  await expect(preview.locator('.ui-abrc__track')).toHaveAttribute('data-hot','');
+  await expect(preview.locator('.ui-abrc__lane[data-faded]')).not.toHaveCount(0);
+  await preview.getByRole('slider', {name:'Run time'}).focus();
+  await expect(preview.locator('.ui-abrc__track')).not.toHaveAttribute('data-hot');
+  mkdirSync('artifacts/component-review', { recursive:true });
+  await preview.screenshot({ path:'artifacts/component-review/AgentBranches.png', animations:'disabled' });
+  expect(errors).toEqual([]);
+});

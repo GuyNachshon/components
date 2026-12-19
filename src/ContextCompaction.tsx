@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './context-compaction-original.js';
+export interface ContextApp {name:string;icon?:ReactNode;path?:string;color?:string;tile?:string;}
+export interface CompactionEntry {id:string;kind:'system'|'tools'|'user'|'assistant'|'tool'|'file'|'summary';tokens:number;label?:string;apps?:ContextApp[];total?:number;/** IDs of entries replaced by this summary animate into it on a prop update. */replaces?:string[];before?:number;count?:number;}
+export interface ContextCompactionProps {entries:CompactionEntry[];limit:number;threshold?:number;compacting?:string[];title?:string;model?:string;/** Requests compaction; the caller supplies resulting entries and busy IDs. */onCompact?:()=>void;rows?:number;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number};}
+const Context=render as unknown as ComponentType<ContextCompactionProps>;
+export function ContextCompaction({motion=true,className,...props}:ContextCompactionProps){return <><style href="oz-context-compaction-motion" precedence="default">{`.ui-cpxc.oz-motion-off *,.ui-cpxc.oz-motion-off *::before,.ui-cpxc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Context {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createElement} from 'react';import {renderToStaticMarkup} from 'react-dom/server';import {LagoonGradient} from '../dist/LagoonGradient.js';
+const render=props=>renderToStaticMarkup(createElement(LagoonGradient,props));
+test('lagoon gradient renders caller content above the background',()=>{const html=render({children:'Caller headline',colors:['#f5fafa','#b5e6e0','#5cc6bb','#1a8aa0','#8fbff5'],className:'hero'});assert.match(html,/Caller headline/);assert.match(html,/class="[^"]*ui-lgr[^"]*hero/);assert.match(html,/--ui-lgr-deep:#1a8aa0/);});
+test('lagoon gradient ships no demo fixture or sample markup',()=>{const html=render({});assert.doesNotMatch(html,/lagoon-gradient-demo/);assert.doesNotMatch(html,/Your headline|Caller content/);assert.doesNotMatch(html,/<div class="ui-lgr-content"/);});

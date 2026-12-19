@@ -1,0 +1,5 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './run-window-original.js';
+export interface RunWindowProps {/** All range, start, end, now and step values are minutes after midnight. */range:[number,number];start:number;end:number;now?:number;step?:number;onChange?:(start:number,end:number)=>void;agent?:{id:string;name?:string};label?:string;title?:string;icon?:ReactNode;actionLabel?:string;onAction?:()=>void;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Window=render as unknown as ComponentType<RunWindowProps>;
+export function RunWindow({motion=true,className,...props}:RunWindowProps){return <><style href="oz-run-window-motion" precedence="default">{`.ui-rwnc.oz-motion-off *,.ui-rwnc.oz-motion-off *::before,.ui-rwnc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Window {...props} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

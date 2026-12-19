@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import React from 'react';import{renderToStaticMarkup}from'react-dom/server';import{AgentFinder}from'../dist/AgentFinder.js';
+const view=props=>renderToStaticMarkup(React.createElement(AgentFinder,props));
+test('finder accepts custom empty state and title',()=>{const html=view({agents:[],title:'My agents',empty:'Nothing assigned'});assert.match(html,/Nothing assigned/);assert.match(html,/My agents – Finder/);});
+test('finder shows supplied hierarchy and calculated usage without fixtures',()=>{const html=view({agents:[{id:'a',name:'Custom planner',tokens:20,cost:3,children:[{id:'b',name:'Child',tokens:5,cost:2}]}],formatCost:n=>`${n} credits`});assert.match(html,/Custom planner/);assert.match(html,/5 credits/);assert.doesNotMatch(html,/Launch v2.4/);});
+test('finder supports initial list view with real status data',()=>{const html=view({defaultView:'list',agents:[{id:'a',name:'Custom worker',status:'failed',model:'Local model'}]});assert.match(html,/role="treegrid"/);assert.match(html,/Custom worker, Failed, Local model/);assert.match(html,/data-view="list"/);});

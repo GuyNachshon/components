@@ -1,0 +1,7 @@
+"use client";
+import type{ComponentType,CSSProperties}from'react';import{render}from'./dropzone-original.js';
+export interface DropzoneUpload {id:string;name:string;size:number;status:'uploading'|'done'|'error';progress:number;error?:string;file:File}
+export interface DropzoneProps {/** Filename extensions, with or without a leading dot. */accept?:readonly string[];maxSize?:number;/** Resolves only when the destination has accepted the file. Report progress from 0 to 1. Required to enable file selection. */onUpload?:(file:File,onProgress:(progress:number)=>void)=>Promise<void>;onChange?:(uploads:DropzoneUpload[])=>void;/** Removing a row does not cancel its upload; cancel the corresponding transfer here if needed. */onRemove?:(file:File|undefined)=>void;hint?:string;motion?:boolean;className?:string;style?:CSSProperties & Record<`--${string}`,string|number>}
+const Original=render as unknown as ComponentType<DropzoneProps>;
+/** Original animated file uploader. Progress and completion come exclusively from the upload handler. */
+export function Dropzone(props:DropzoneProps){return <><style href="oz-dropzone-motion" precedence="default">{`.ui-dzc[data-motion="off"] *, .ui-dzc[data-motion="off"] *::before, .ui-dzc[data-motion="off"] *::after{animation:none!important;transition:none!important}.ui-dzc .ui-dzc__area:disabled{opacity:.55;cursor:not-allowed}`}</style><Original {...props}/></>}

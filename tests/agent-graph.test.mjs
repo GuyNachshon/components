@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import React from 'react';import{renderToStaticMarkup}from'react-dom/server';import{AgentGraph}from'../dist/AgentGraph.js';
+const view=props=>renderToStaticMarkup(React.createElement(AgentGraph,{now:1000,...props}));
+test('graph supports empty consumer data without sample agents',()=>{const html=view({nodes:[],title:'Empty run'});assert.match(html,/Empty run/);assert.match(html,/0 agents and 0 tools/);assert.doesNotMatch(html,/Coordinator/);});
+test('graph reports supplied nodes, calls and consumer currency formatting',()=>{const html=view({nodes:[{id:'a',name:'Custom',kind:'agent',cost:5},{id:'t',name:'Lookup',kind:'tool'}],calls:[{id:'c',from:'a',to:'t',at:500,status:'ok'}],formatCost:n=>`${n} credits`});assert.match(html,/5 credits/);assert.match(html,/Calls in the last minute: Lookup 1/);});
+test('graph ignores unknown self and future call records for activity counts',()=>{const html=view({nodes:[{id:'a',name:'Custom',kind:'agent'}],calls:[{id:'x',from:'a',to:'missing',at:500},{id:'self',from:'a',to:'a',at:500}]});assert.match(html,/<b>0<\/b> calls\/min/);});

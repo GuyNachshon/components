@@ -1,0 +1,35 @@
+import { test, expect } from '@playwright/test';
+
+test('AgentBoard preserves original graph and controlled actions', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.setViewportSize({ width: 1800, height: 1100 });
+  await page.goto('/#AgentBoard');
+  const board = page.locator('.ui-agbc');
+  await expect(board).toBeVisible();
+  await expect(board.locator('.ui-agbc__agent')).toHaveCount(3);
+  await expect(board.locator('.ui-agbc__project')).toHaveCount(3);
+  await expect(board.locator('.ui-agbc__output')).toHaveCount(2);
+  await expect(board.locator('.ui-agbc__wire')).toHaveCount(6);
+  await expect(board.locator('svg.ui-agbc__wires').first()).toBeVisible();
+  await board.getByRole('button', { name: /^Researcher:/ }).focus();
+  await expect(board.locator('.ui-agbc__stage')).toHaveAttribute('data-trace', '');
+  await page.keyboard.press('Enter');
+  await expect(page.getByText('agent: researcher', { exact: true })).toBeVisible();
+  await board.getByRole('button', { name: 'Review', exact: true }).click();
+  await expect(page.getByText('Reviewed Billing API', { exact: true })).toBeVisible();
+  await expect(board.getByRole('button', { name: 'Review', exact: true })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Add update', exact: true }).click();
+  await expect(board).toContainText('Validated the next change');
+  await expect(board).toContainText('Change 4', { timeout: 5000 });
+  await page.getByRole('button', { name: 'Reset board', exact: true }).click();
+  await expect(board.getByRole('button', { name: 'Review', exact: true })).toBeVisible();
+  await page.mouse.move(0, 0);
+  await expect(board.locator('[data-leave]')).toHaveCount(0);
+  await expect.poll(() => board.evaluate(el => el.getAnimations({ subtree: true }).filter(animation => Number.isFinite(animation.effect?.getComputedTiming().iterations) && animation.playState === 'running').length)).toBe(0);
+  await board.screenshot({ path: '/tmp/agent-board-desktop.png', animations: 'disabled' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(board).toBeVisible();
+  await board.screenshot({ path: '/tmp/agent-board-mobile.png', animations: 'disabled' });
+  expect(errors).toEqual([]);
+});

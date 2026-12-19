@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './deep-research-progress-original.js';
+export interface ResearchSource {id:string;domain:string;title?:string;status:'queued'|'reading'|'read'|'skipped';sections?:string[];quote?:string;mark?:string;logo?:ReactNode;color?:string;full?:boolean;}
+export interface ResearchSection {id:string;title:string;status:'queued'|'writing'|'done';words?:number;cites?:string[];summary?:string;deeper?:boolean;}
+export interface DeepResearchProgressProps {question?:string;sources:ResearchSource[];sections:ResearchSection[];agent?:{id:string;name:string;model?:string;logo?:ReactNode};/** Elapsed seconds, supplied by the caller. */elapsed?:number;status?:'running'|'done'|'stopped';onStop?:()=>void;onDeeper?:(sectionId:string)=>void;onOpen?:()=>void;rows?:number;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number};}
+const Progress=render as unknown as ComponentType<DeepResearchProgressProps>;
+export function DeepResearchProgress({motion=true,className,...props}:DeepResearchProgressProps){return <><style href="oz-deep-research-motion" precedence="default">{`.ui-rshc.oz-motion-off *,.ui-rshc.oz-motion-off *::before,.ui-rshc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Progress {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

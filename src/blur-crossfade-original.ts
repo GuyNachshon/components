@@ -1,0 +1,20 @@
+// @ts-nocheck
+// Generated from the supplied bundle; public props are typed in BlurCrossfade.tsx.
+"use client";
+import * as n from 'react';
+import * as r from 'react/jsx-runtime';
+var i = () => typeof window < `u` && window.matchMedia?.(`(prefers-reduced-motion: reduce)`).matches;
+function a({ id: e, children: t, duration: a = 420, blur: s = 10, morph: c = `height`, as: l = `div`, className: u, style: d }) { let f = (0, n.useRef)(null), p = (0, n.useRef)(null), [m, h] = (0, n.useState)(null), g = (0, n.useRef)(e), _ = (0, n.useRef)(t), v = (0, n.useRef)({ w: 0, h: 0 }), y = (0, n.useRef)(!1), b = (0, n.useRef)(0), x = (0, n.useRef)(0); (0, n.useLayoutEffect)(() => { let n = f.current, r = p.current; if (e === g.current || !n || !r) {
+    _.current = t;
+    return;
+} g.current = e; let o = _.current; _.current = t, window.clearTimeout(b.current); let s = { w: r.offsetWidth, h: r.offsetHeight }; if (i() || a <= 0) {
+    h(null), n.style.height = n.style.width = n.style.transition = ``, n.removeAttribute(`data-busy`), y.current = !1, v.current = s;
+    return;
+} let l = n.getBoundingClientRect(), u = y.current ? { w: l.width, h: l.height } : v.current; if (h({ id: g.current, node: o, n: ++x.current, w: v.current.w, h: v.current.h }), v.current = s, y.current = !0, n.setAttribute(`data-busy`, ``), c !== `none`) {
+    n.style.transition = `none`, n.style.height = `${u.h}px`, c === `both` && (n.style.width = `${u.w}px`), n.offsetHeight;
+    let e = `${a}ms cubic-bezier(0.22, 1, 0.36, 1)`;
+    n.style.transition = c === `both` ? `height ${e}, width ${e}` : `height ${e}`, n.style.height = `${s.h}px`, c === `both` && (n.style.width = `${s.w}px`);
+} b.current = window.setTimeout(() => { n.style.height = n.style.width = n.style.transition = ``, n.removeAttribute(`data-busy`), y.current = !1, h(null); }, a + 30); }), (0, n.useEffect)(() => { let e = p.current; if (!e || typeof ResizeObserver > `u`)
+    return; let t = new ResizeObserver(() => { y.current || (v.current = { w: e.offsetWidth, h: e.offsetHeight }); }); return t.observe(e), v.current = { w: e.offsetWidth, h: e.offsetHeight }, () => t.disconnect(); }, [e]), (0, n.useEffect)(() => () => window.clearTimeout(b.current), []); let S = { "--ui-bx-duration": `${a}ms`, "--ui-bx-blur": `${s}px`, ...d }, C = l; return (0, r.jsxs)(r.Fragment, { children: [(0, r.jsx)(`style`, { href: `ui-blur-crossfade`, precedence: `default`, children: o }), (0, r.jsxs)(l, { ref: f, className: [`ui-bx`, `ui-bx--${c}`, u].filter(Boolean).join(` `), style: S, children: [(0, r.jsx)(C, { ref: p, className: `ui-bx__layer${m ? ` ui-bx__layer--in` : ``}`, children: t }, `c-${e}`), m && (0, r.jsx)(C, { className: `ui-bx__layer ui-bx__layer--out`, "aria-hidden": `true`, inert: !0, style: { width: m.w || void 0 }, children: m.node }, `x-${m.id}-${m.n}`)] })] }); }
+var o = `.ui-bx{--ui-bx-duration: 420ms;--ui-bx-blur: 10px;--ui-bx-ease: cubic-bezier(0.22, 1, 0.36, 1);position: relative;display: block}.ui-bx--both{display: inline-block;vertical-align: top}.ui-bx[data-busy]{overflow: hidden}.ui-bx__layer{display: block}.ui-bx--both > .ui-bx__layer{width: max-content}.ui-bx__layer--out{position: absolute;top: 0;left: 0;pointer-events: none}.ui-bx--height > .ui-bx__layer--out, .ui-bx--none > .ui-bx__layer--out{right: 0}.ui-bx--both > .ui-bx__layer--out{left: 50%;translate: -50% 0}.ui-bx--both > .ui-bx__layer--in{margin-left: 50%;translate: -50% 0}.ui-bx__layer--in{animation: ui-bx-in var(--ui-bx-duration) var(--ui-bx-ease) both}.ui-bx__layer--out{animation: ui-bx-out calc(var(--ui-bx-duration) * 0.8) ease-in both}@keyframes ui-bx-in{from{opacity: 0;filter: blur(var(--ui-bx-blur));transform: scale(0.98)}to{opacity: 1;filter: blur(0);transform: scale(1)}}@keyframes ui-bx-out{from{opacity: 1;filter: blur(0);transform: scale(1)}to{opacity: 0;filter: blur(var(--ui-bx-blur));transform: scale(1.02)}}@media (prefers-reduced-motion: reduce){.ui-bx__layer--in, .ui-bx__layer--out{animation: none}.ui-bx__layer--out{display: none}}:where(.dark, [data-theme="dark"]) .ui-bx{color: inherit}`;
+export { a as render };

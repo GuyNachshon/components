@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './handoff-swimlanes-original.js';
+export interface HandoffSwimlane {id:string;name:string;kind?:'agent'|'person'|'tool';role?:string;description?:string;color?:string;logo?:ReactNode}
+export interface HandoffSwimlaneTask {id:string;lane:string;title:string;detail?:string;duration?:string;kind?:'task'|'gate'|'start'|'end';status?:'queued'|'active'|'waiting'|'done'|'failed'|'skipped';/** Parent task IDs. Omit to follow the previous task; [] starts an independent path. */after?:string[]}
+export interface HandoffSwimlanesProps {lanes:HandoffSwimlane[];tasks:HandoffSwimlaneTask[];title?:string;onSelect?:(task:HandoffSwimlaneTask|null)=>void;onApprove?:(task:HandoffSwimlaneTask)=>void;onReject?:(task:HandoffSwimlaneTask)=>void;laneHeight?:number;fitHeight?:number;motion?:boolean;className?:string;style?:CSSProperties & {[variable:`--${string}`]:string|number}}
+const Swimlanes=render as unknown as ComponentType<HandoffSwimlanesProps>;
+export function HandoffSwimlanes({motion=true,className,...props}:HandoffSwimlanesProps){return <><style href="oz-handoff-swimlanes-motion" precedence="default">{`.ui-hsc.oz-motion-off *,.ui-hsc.oz-motion-off *::before,.ui-hsc.oz-motion-off *::after{animation:none!important;transition:none!important}`}</style><Swimlanes {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

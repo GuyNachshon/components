@@ -1,0 +1,10 @@
+import {test,expect} from '@playwright/test';
+test('Monitor supports fold, step details and consumer run controls',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));await page.setViewportSize({width:1600,height:1000});await page.goto('/#AgentMonitor');const monitor=page.locator('.ui-agmc');await expect(monitor).toBeVisible();await monitor.screenshot({path:'/tmp/agent-monitor-desktop.png',animations:'disabled'});
+ await monitor.getByRole('button',{name:'Read project notes – details',exact:true}).click();await expect(monitor.getByRole('dialog',{name:'Read project notes',exact:true})).toContainText('3 documents reviewed');await page.keyboard.press('Escape');
+ await monitor.getByRole('button',{name:'Pause',exact:true}).click();await expect(monitor).toHaveAttribute('data-status','paused');await monitor.getByRole('button',{name:'Resume',exact:true}).click();await expect(monitor).toHaveAttribute('data-status','running');
+ await monitor.getByRole('button',{name:'Fold away',exact:true}).click();await expect(monitor).toHaveAttribute('data-folded','');await monitor.getByRole('button',{name:/Builder: Running.*open/}).click();await expect(monitor).not.toHaveAttribute('data-folded','');
+ await page.getByRole('button',{name:'Request review',exact:true}).click();await monitor.getByRole('button',{name:/Allow/}).click();await expect(monitor).toHaveAttribute('data-status','running');await page.getByRole('button',{name:'Show failure',exact:true}).click();await monitor.getByRole('button',{name:'Try again',exact:true}).click();await expect(monitor).toHaveAttribute('data-status','running');
+ await monitor.getByRole('button',{name:'Log',exact:true}).click();await expect(page.getByText('Opened the recorded run log.',{exact:true})).toBeVisible();await page.getByRole('button',{name:'Finish run',exact:true}).click();await expect(monitor).toHaveAttribute('data-status','finished');
+ await page.setViewportSize({width:390,height:844});await monitor.screenshot({path:'/tmp/agent-monitor-mobile.png',animations:'disabled'});expect(errors).toEqual([]);
+});

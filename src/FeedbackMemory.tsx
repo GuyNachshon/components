@@ -1,0 +1,7 @@
+"use client";
+import type {ComponentType,CSSProperties,ReactNode} from 'react';import {render} from './feedback-memory-original.js';
+export interface MemoryFeedback {id:string;text:string;author?:string;at?:string;source?:{label:string;icon?:ReactNode};/** Undefined means learning; a missing rule ID means the rule was discarded. */rule?:string;}
+export interface FeedbackRule {id:string;text:string;state:'new'|'kept';topic?:string;used?:number;color?:string;}
+export interface FeedbackMemoryProps {feedback:MemoryFeedback[];rules:FeedbackRule[];agent?:{id:string;name:string;color?:string};title?:string;limit?:number;/** Caller updates rules after persistence. */onKeep?:(ruleId:string)=>void;onForget?:(ruleId:string)=>void;motion?:boolean;className?:string;style?:CSSProperties&{[variable:`--${string}`]:string|number};}
+const Memory=render as unknown as ComponentType<FeedbackMemoryProps>;
+export function FeedbackMemory({motion=true,className,...props}:FeedbackMemoryProps){return <><style href="oz-feedback-memory-motion" precedence="default">{`.ui-fbmc.oz-motion-off *,.ui-fbmc.oz-motion-off *::before,.ui-fbmc.oz-motion-off *::after{animation:none!important;transition:none!important}.ui-fbmc.oz-motion-off [data-leaving],.ui-fbmc.oz-motion-off [data-gone],.ui-fbmc.oz-motion-off .ui-fbmc__spark{display:none}`}</style><Memory {...props} motion={motion} className={[className,!motion&&'oz-motion-off'].filter(Boolean).join(' ')}/></>;}

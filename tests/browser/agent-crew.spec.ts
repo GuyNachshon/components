@@ -1,0 +1,35 @@
+import {test,expect} from '@playwright/test';
+import {mkdirSync} from 'node:fs';
+test('crew hierarchy, details, steering, project selection and handoff work',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.setViewportSize({width:1600,height:1200});await page.goto('/#AgentCrew');
+ const preview=page.locator('[data-example="AgentCrew"]'),crew=preview.locator('.ui-acrc');
+ await expect(crew.locator('.ui-acrc__node')).toHaveCount(5);
+ await expect(crew.locator('path.ui-acrc__link')).toHaveCount(4);
+ await crew.locator('.ui-acrc__node').first().focus();await page.keyboard.press('ArrowDown');await page.keyboard.press('Enter');
+ await expect(preview.getByRole('status')).toHaveText('Selected: Researcher');
+ const dialog=page.getByRole('dialog',{name:'Researcher – details'});
+ await expect(dialog).toBeVisible();await dialog.getByRole('button',{name:'Pause',exact:true}).click();
+ await expect(preview.getByRole('status')).toHaveText('pause: Researcher');
+ await expect(crew.locator('.ui-acrc__node[data-status="paused"]')).toHaveCount(1);
+ await dialog.getByRole('button',{name:'Message',exact:true}).click();await dialog.getByRole('textbox',{name:'Message to Researcher'}).fill('Check the newest sources');await dialog.getByRole('button',{name:'Send',exact:true}).click();
+ await expect(preview.getByRole('status')).toHaveText('message: Researcher — Check the newest sources');
+ await dialog.getByRole('button',{name:'Close',exact:true}).click();
+ await crew.getByRole('button',{name:'Launch report',exact:true}).click();await crew.getByRole('option',{name:'Support review'}).click();
+ await expect(preview.getByRole('status')).toHaveText('Project: support');
+ await preview.getByRole('button',{name:'Hand sources to writer'}).click();
+ await expect(crew.locator('.ui-acrc__sr')).toHaveText('Researcher handed to Writer: Sources ready');
+ await expect(crew.locator('.ui-acrc__light')).toHaveCount(0,{timeout:10000});
+ await preview.getByRole('checkbox',{name:'Animate handoffs'}).uncheck();
+ await preview.getByRole('button',{name:'Hand sources to writer'}).click();
+ await expect(crew.locator('.ui-acrc__light, .ui-acrc__got')).toHaveCount(0);
+ await expect(crew.locator('.ui-acrc__act[data-live]').first()).not.toHaveCSS('-webkit-text-fill-color','rgba(0, 0, 0, 0)');
+ mkdirSync('artifacts/component-review',{recursive:true});await crew.screenshot({path:'artifacts/component-review/AgentCrew.png',animations:'disabled'});
+ await page.setViewportSize({width:390,height:844});await expect(crew).toBeVisible();await crew.screenshot({path:'artifacts/component-review/AgentCrew-mobile.png',animations:'disabled'});
+ expect(errors).toEqual([]);
+});
+test('crew original reference renders as comparison baseline',async({page})=>{
+ await page.setViewportSize({width:1600,height:1200});
+ await page.route('**/examples/AgentCrew.tsx',route=>route.fulfill({contentType:'application/javascript',body:"import Original from '/originals/AgentCrew.jsx';export default Original;"}));
+ await page.goto('/#AgentCrew');const crew=page.locator('[data-example="AgentCrew"] .ui-acrc');await expect(crew).toBeVisible();await expect(crew.locator('path.ui-acrc__link').first()).toBeAttached();mkdirSync('artifacts/component-review',{recursive:true});await crew.screenshot({path:'artifacts/component-review/AgentCrew-original.png',animations:'disabled'});
+});

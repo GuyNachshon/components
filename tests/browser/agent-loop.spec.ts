@@ -1,0 +1,10 @@
+import {test,expect} from '@playwright/test';
+test('Loop exposes step, loop and artifact details and reflects consumer updates',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));await page.setViewportSize({width:1800,height:1200});await page.goto('/#AgentLoop');const loop=page.locator('.ui-alpc');await expect(loop).toBeVisible();await expect(loop.locator('.ui-alpc__step')).toHaveCount(4);
+ await expect.poll(()=>loop.evaluate(el=>el.getAnimations({subtree:true}).filter(a=>Number.isFinite(a.effect?.getComputedTiming().iterations)&&a.playState==='running').length)).toBe(0);await loop.screenshot({path:'/tmp/agent-loop-desktop.png',animations:'disabled'});
+ const build=loop.getByRole('button',{name:/Build, step 2/});await build.focus();await page.keyboard.press('Enter');const detail=loop.getByRole('dialog',{name:'Build',exact:true});await expect(detail).toBeVisible();await expect(page.getByText('Step: Build',{exact:true})).toBeVisible();await page.keyboard.press('Escape');await expect(detail).toHaveCount(0);await expect(build).toBeFocused();
+ await loop.getByRole('button',{name:/Fix layout: Test back to Build/}).click();await expect(loop.getByRole('dialog',{name:'Fix layout',exact:true})).toContainText('The narrow layout clipped');await page.keyboard.press('Escape');
+ await loop.getByRole('button',{name:/Layout checks, from Test/}).click();await expect(loop.getByRole('dialog',{name:'Layout checks',exact:true})).toContainText('FAIL narrow navigation');await page.keyboard.press('Escape');
+ await page.getByRole('button',{name:'Mark checks complete',exact:true}).click();await expect(loop.locator('.ui-alpc__badge')).toHaveAttribute('data-state','done');await page.getByRole('button',{name:'Reset loop',exact:true}).click();await expect(loop.locator('.ui-alpc__badge')).toHaveAttribute('data-state','failed');
+ await page.setViewportSize({width:390,height:844});await expect(loop.locator('.ui-alpc__canvas')).toHaveAttribute('data-stacked','');await loop.screenshot({path:'/tmp/agent-loop-mobile.png',animations:'disabled'});expect(errors).toEqual([]);
+});
